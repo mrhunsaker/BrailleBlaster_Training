@@ -99,7 +99,8 @@ If you have access to source material in more than one format — for instance, 
 
 ### Tips and pitfalls
 
-**Tip:** If your agency has any influence over how source material is authored — commissioning custom worksheets from in-house staff, for instance — this lesson is worth revisiting from the *opposite* direction: which formats would make transcription faster and more reliable downstream? Markdown and well-structured LaTeX are often better authoring targets than a word processor document, precisely because their structure can't drift into "looks right but isn't" the way visual word-processor formatting can.
+> [!TIP]
+> If your agency has any influence over how source material is authored — commissioning custom worksheets from in-house staff, for instance — this lesson is worth revisiting from the *opposite* direction: which formats would make transcription faster and more reliable downstream? Markdown and well-structured LaTeX are often better authoring targets than a word processor document, precisely because their structure can't drift into "looks right but isn't" the way visual word-processor formatting can.
 
 A common pitfall specific to LaTeX: assuming that because *some* LaTeX opened perfectly last time, *all* LaTeX will. LaTeX's flexibility (custom packages, macros, unusual notation) means import fidelity varies file to file far more than it does for the other formats in this lesson. Build the TeX4HT fallback into the standard workflow rather than treating it as a rare exception.
 
@@ -141,7 +142,8 @@ Have learners take one short document and produce it in two different source for
 
 ### Tips and pitfalls
 
-**Tip:** For a class of newer transcribers, this lesson works best as a short closing discussion rather than a technical deep dive — the goal is a working mental model ("there's a shared conversion engine under a lot of this, and that's why 'convert to HTML first' keeps coming up as advice"), not command-line fluency. Save deeper Pandoc mechanics for transcribers who go on to take a more technical, IT-adjacent role within your agency.
+> [!TIP]
+> For a class of newer transcribers, this lesson works best as a short closing discussion rather than a technical deep dive — the goal is a working mental model ("there's a shared conversion engine under a lot of this, and that's why 'convert to HTML first' keeps coming up as advice"), not command-line fluency. Save deeper Pandoc mechanics for transcribers who go on to take a more technical, IT-adjacent role within your agency.
 
 ### Check for understanding
 
@@ -186,7 +188,8 @@ Take a one-page excerpt containing a short boxed "fun fact" sidebar, four lines 
 
 ### Tips and pitfalls
 
-**Tip:** Deep lists are a good moment to revisit the "Reduce Fraction"-style lesson from [Lesson 10](../lessons/10-spatial-number-lines.md): just because BrailleBlaster *can* represent eleven levels of nesting doesn't mean every source document's apparent nesting is meaningful at that depth. Encourage learners to sanity-check unusually deep outline structure against the actual print original before reproducing every visual indent level as a distinct braille list level — a print document's visual indentation sometimes reflects word-processor formatting habits rather than a genuinely eleven-deep logical structure.
+> [!TIP]
+> Deep lists are a good moment to revisit the "Reduce Fraction"-style lesson from [Lesson 10](../lessons/10-spatial-number-lines.md): just because BrailleBlaster *can* represent eleven levels of nesting doesn't mean every source document's apparent nesting is meaningful at that depth. Encourage learners to sanity-check unusually deep outline structure against the actual print original before reproducing every visual indent level as a distinct braille list level — a print document's visual indentation sometimes reflects word-processor formatting habits rather than a genuinely eleven-deep logical structure.
 
 ### Check for understanding
 
@@ -226,7 +229,8 @@ Provide learners a one-page excerpt combining a boxed sidebar, a short two-chara
 
 ### Tips and pitfalls
 
-**Tip:** This is a good chapter for a short discussion rather than a hands-on exercise, especially for a class of brand-new transcribers. Frame it as "here's where the field is heading and why," not "here's a tool you need to master today." Save the hands-on eBraille workflow for a later, dedicated session once BrailleBlaster's eBraille export tools are part of your agency's regular production process.
+> [!TIP]
+> This is a good chapter for a short discussion rather than a hands-on exercise, especially for a class of brand-new transcribers. Frame it as "here's where the field is heading and why," not "here's a tool you need to master today." Save the hands-on eBraille workflow for a later, dedicated session once BrailleBlaster's eBraille export tools are part of your agency's regular production process.
 
 A pitfall worth naming explicitly: don't let learners walk away thinking eBraille *replaces* BRF or embossed braille. It solves a different problem — reflowable digital reading on refreshable displays — and exists alongside, not instead of, page-fixed embossed output.
 
