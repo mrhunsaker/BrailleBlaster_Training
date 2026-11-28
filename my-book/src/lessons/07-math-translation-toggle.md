@@ -74,7 +74,8 @@ The same logic extends to other symbols that mean different things in the two co
 3. If the document's translation is UEB with Nemeth math, and the expression should be transcribed in Nemeth code, select the (now math-flagged) text again and choose **Math > Nemeth Block** or **Math > Nemeth Inline**, depending on whether the material is a displayed equation or an inline reference.
 4. Check the **Braille View** to confirm the indicators appear correctly on either side of the passage.
 
-> \*\*Note:\*\* Turn on the Math toolbar before teaching this lesson — \*\*View > Toolbar > Math\*\* — so the Nemeth Block/Inline and related buttons are visible on screen rather than buried in menus. Math tools are one of the few toolbar groups \*not\* shown by default.
+> [!NOTE]
+> Turn on the Math toolbar before teaching this lesson — \*\*View > Toolbar > Math\*\* — so the Nemeth Block/Inline and related buttons are visible on screen rather than buried in menus. Math tools are one of the few toolbar groups \*not\* shown by default.
 
 ---
 
