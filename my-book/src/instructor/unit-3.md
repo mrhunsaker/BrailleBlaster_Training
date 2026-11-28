@@ -36,7 +36,8 @@ Open a sample NIMAS textbook chapter and, before making any changes, use the Boo
 
 ### Tips and pitfalls
 
-**Tip:** New transcribers sometimes treat a NIMAS file's automatic formatting as fully trustworthy simply because it's structured markup rather than a "messy" Word document. Correct that assumption early: NIMAS gives you a much better *starting point* than an unstructured file, not a finished product. The review habits from [Lesson 2](../lessons/02-opening-word-documents.md) still apply — they're just applied to a smaller set of remaining issues.
+> [!TIP]
+> New transcribers sometimes treat a NIMAS file's automatic formatting as fully trustworthy simply because it's structured markup rather than a "messy" Word document. Correct that assumption early: NIMAS gives you a much better *starting point* than an unstructured file, not a finished product. The review habits from [Lesson 2](../lessons/02-opening-word-documents.md) still apply — they're just applied to a smaller set of remaining issues.
 
 A common pitfall: skipping the Publisher's Production Notes because they seem like optional reading. They frequently contain exactly the kind of context (how a particular recurring feature was intended to be handled) that prevents a transcriber from re-deriving a formatting decision from scratch, or getting it wrong.
 
@@ -88,7 +89,8 @@ Set up a short practice document end to end:
 
 ### Tips and pitfalls
 
-**Tip:** Page numbering is one of the few areas where getting the *concept* right (print vs. braille pagination as two independent tracks) matters more than memorizing every dialog tab. Spend real time up front making sure learners can explain, in their own words, why a print page 5 might correspond to braille pages "5," "b5," and "c5" — once that clicks, the individual dialog tabs are mostly just "where do I make this specific change," which is easy to look up.
+> [!TIP]
+> Page numbering is one of the few areas where getting the *concept* right (print vs. braille pagination as two independent tracks) matters more than memorizing every dialog tab. Spend real time up front making sure learners can explain, in their own words, why a print page 5 might correspond to braille pages "5," "b5," and "c5" — once that clicks, the individual dialog tabs are mostly just "where do I make this specific change," which is easy to look up.
 
 A frequent pitfall: setting a running head without checking it against the longest print page number the document will actually use, only to find it doesn't fit once a three-digit page number appears later in the book. Check the extremes, not just the first page, before finalizing.
 
