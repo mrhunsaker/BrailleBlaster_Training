@@ -99,7 +99,8 @@ When double emphasis occurs (bold italics, bold highlighting), §5.1.5 notes it'
 
 To remove emphasis, highlight the same text and apply the same emphasis command again — it toggles off. For a large passage with mixed emphasis, use **Emphasis > Remove Emphasis from Section** (`Ctrl+Shift+R`) to strip everything from the selection in one step, rather than hunting for each individually formatted run.
 
-> \*\*Note:\*\* Two cleanup tools are worth learning alongside the basics, because braille conventions actually call for removing certain print emphasis rather than preserving it: \*\*Emphasis > Remove All Emphasis from Headings\*\* and \*\*Emphasis > Remove All Emphasis from List Prefixes\*\*. Braille headings and list markers are not usually bolded even when their print counterparts are — these tools sweep the whole document in one pass instead of requiring a manual check of every heading and list item.
+> [!NOTE]
+> Two cleanup tools are worth learning alongside the basics, because braille conventions actually call for removing certain print emphasis rather than preserving it: \*\*Emphasis > Remove All Emphasis from Headings\*\* and \*\*Emphasis > Remove All Emphasis from List Prefixes\*\*. Braille headings and list markers are not usually bolded even when their print counterparts are — these tools sweep the whole document in one pass instead of requiring a manual check of every heading and list item.
 
 ---
 
