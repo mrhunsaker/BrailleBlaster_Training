@@ -93,7 +93,8 @@ Replace All is powerful because it acts everywhere the search matches. A teacher
 5. Click **Close Formatting** to return to the main Find and Replace window; the formatting condition now appears as text under the Find (and/or Replace) field.
 6. Run **Find**, **Replace**, or **Replace All** as with a plain text search — the results are now filtered by the formatting condition as well as by any text entered.
 
-> \*\*Note:\*\* Click \*\*Reset\*\* to clear all selected formatting conditions and checkboxes at once. The most recently searched text itself is preserved in the Find Text and Replace With fields even after a Reset, so you can re-scope a search without retyping the search term.
+> [!NOTE]
+> Click \*\*Reset\*\* to clear all selected formatting conditions and checkboxes at once. The most recently searched text itself is preserved in the Find Text and Replace With fields even after a Reset, so you can re-scope a search without retyping the search term.
 
 ---
 
