@@ -97,7 +97,8 @@ A teacher should understand the distinction:
 2. Choose the embosser profile, the number of copies, and the page range (All, or a specific range).
 3. Click **OK** to send the job to the embosser, or **Cancel** to back out without embossing.
 
-> \*\*Note:\*\* BrailleBlaster prints the \*Print View\* when you use \*\*File > Print\*\*, and embosses the \*Braille View\* when you use \*\*File > Emboss\*\* — these are two different output paths for two different audiences (a sighted proofreader vs. a braille reader), and it's easy for a new transcriber to reach for the wrong one when they mean "get this out of the computer."
+> [!NOTE]
+> BrailleBlaster prints the \*Print View\* when you use \*\*File > Print\*\*, and embosses the \*Braille View\* when you use \*\*File > Emboss\*\* — these are two different output paths for two different audiences (a sighted proofreader vs. a braille reader), and it's easy for a new transcriber to reach for the wrong one when they mean "get this out of the computer."
 
 ---
 
