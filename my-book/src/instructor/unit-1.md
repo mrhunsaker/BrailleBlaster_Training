@@ -70,7 +70,8 @@ Bring two versions of the same short document into a training session: one built
 
 ### Tips and pitfalls
 
-**Tip:** This exercise — the same document, built two ways — is one of the most effective demonstrations in the entire curriculum, because it's the one place where "invisible structure" becomes visible through its consequences. Learners who see it once rarely forget it.
+> [!TIP]
+> This exercise — the same document, built two ways — is one of the most effective demonstrations in the entire curriculum, because it's the one place where "invisible structure" becomes visible through its consequences. Learners who see it once rarely forget it.
 
 A common pitfall for learners moving fast: correcting the *visible* symptom (making a paragraph bold again after it lost its bolding) instead of the *structural* cause (applying the correct heading style, which then handles emphasis appropriately as part of that style). Keep steering learners back to "what is this, structurally?" rather than "how do I make it look right again?"
 
@@ -123,9 +124,11 @@ Walk through the decisions out loud:
 
 ### Tips and pitfalls
 
-**Tip:** New transcribers often try to apply emphasis and then type — that is, they turn on Bold and expect everything they type next to be bold, the way a word processor works. BrailleBlaster's Emphasis tools work the opposite way: select existing text first, then apply the emphasis. This single habit change is worth drilling before moving on.
+> [!TIP]
+> New transcribers often try to apply emphasis and then type — that is, they turn on Bold and expect everything they type next to be bold, the way a word processor works. BrailleBlaster's Emphasis tools work the opposite way: select existing text first, then apply the emphasis. This single habit change is worth drilling before moving on.
 
-**Tip:** Ask learners to open the **Braille View** side-by-side with the **Print View** for this entire chapter. Seeing the emphasis indicators actually appear and disappear in braille as they toggle bold/italics/underline on and off does more to build intuition than any amount of explanation.
+> [!TIP]
+> Ask learners to open the **Braille View** side-by-side with the **Print View** for this entire chapter. Seeing the emphasis indicators actually appear and disappear in braille as they toggle bold/italics/underline on and off does more to build intuition than any amount of explanation.
 
 A common early mistake is treating every instance of print bold as worth preserving. Encourage learners to ask "would a braille reader lose meaning without this?" — chapter titles restated in bold within running text, decorative bolding, and inconsistent publisher styling are all candidates for being dropped rather than dutifully reproduced.
 
@@ -177,9 +180,11 @@ Take a short print excerpt with a heading, two paragraphs of body text, and a th
 
 ### Tips and pitfalls
 
-**Tip:** Learners coming from word processors expect "formatting" to mean fonts and colors. Spend a minute up front reframing styles as *structural* — you're telling BrailleBlaster what kind of thing this text *is* (a heading, a list, a quotation), not how it should merely look. The visual result follows from that identity, per BANA rules, rather than being something you dial in by hand.
+> [!TIP]
+> Learners coming from word processors expect "formatting" to mean fonts and colors. Spend a minute up front reframing styles as *structural* — you're telling BrailleBlaster what kind of thing this text *is* (a heading, a list, a quotation), not how it should merely look. The visual result follows from that identity, per BANA rules, rather than being something you dial in by hand.
 
-**Tip:** The CONTAINER concept in Breadcrumbs is one of the more confusing ideas for new transcribers, because it isn't visible in the Print View at all — it only shows up in Breadcrumbs. Make a habit of keeping Breadcrumbs on during the entire styles unit.
+> [!TIP]
+> The CONTAINER concept in Breadcrumbs is one of the more confusing ideas for new transcribers, because it isn't visible in the Print View at all — it only shows up in Breadcrumbs. Make a habit of keeping Breadcrumbs on during the entire styles unit.
 
 A frequent pitfall: applying a list style to text that isn't actually a structured list in the source (for example, a run of short sentences that merely *look* list-like because they're short). Encourage learners to ask whether the print material is doing something structural (enumeration, sequence, parallel items) before reaching for the List style.
 
@@ -297,7 +302,8 @@ x + 5 = 12
 
 ### Tips and pitfalls
 
-**Tip:** This is a good moment to explicitly separate two different decisions learners are making at once: (1) *is this math?* (the `Ctrl+M` toggle) and (2) *how should the boundary be marked?* (Block vs. Inline). Learners sometimes reach for Nemeth Block/Inline before flagging the math translation at all — walk through the two-step order every time until it's automatic.
+> [!TIP]
+> This is a good moment to explicitly separate two different decisions learners are making at once: (1) *is this math?* (the `Ctrl+M` toggle) and (2) *how should the boundary be marked?* (Block vs. Inline). Learners sometimes reach for Nemeth Block/Inline before flagging the math translation at all — walk through the two-step order every time until it's automatic.
 
 A common pitfall: forgetting that Nemeth Block/Inline only matters when Nemeth material appears *within* a UEB document. If the whole document's translation setting is a Nemeth-based table already, these indicators generally aren't needed, because there's no code-switch for the reader to navigate. This is worth flagging so learners don't apply indicators reflexively regardless of context.
 
@@ -351,11 +357,13 @@ This example is worth using precisely because it's the kind of structure a trans
 
 ### Tips and pitfalls
 
-**Tip:** Some learners try to type ASCII Math directly into the Print View from the very first lesson, skipping the Hub entirely, because they've read about ASCII Math syntax online. That's a legitimate long-term goal — experienced transcribers often do work faster typing directly — but for anyone still building fluency, starting with the Hub (especially the Examples tab) builds correct habits and avoids silent syntax errors that only show up as garbled braille.
+> [!TIP]
+> Some learners try to type ASCII Math directly into the Print View from the very first lesson, skipping the Hub entirely, because they've read about ASCII Math syntax online. That's a legitimate long-term goal — experienced transcribers often do work faster typing directly — but for anyone still building fluency, starting with the Hub (especially the Examples tab) builds correct habits and avoids silent syntax errors that only show up as garbled braille.
 
 A common early mistake is not noticing that entered math is highlighted pink and mistaking a plain, un-flagged equation for a completed one. Make it routine to check the Print View highlighting immediately after every Hub insertion.
 
-**Tip:** The Hub can be expanded to fill the whole screen (**Settings > Full Screen** inside the Hub window), and its font size can be increased or decreased with the Plus/Minus buttons next to the Font Size control. For a training room with a projector, maximizing the Hub before demonstrating a complex symbol search makes it far easier for learners at the back of the room to follow along.
+> [!TIP]
+> The Hub can be expanded to fill the whole screen (**Settings > Full Screen** inside the Hub window), and its font size can be increased or decreased with the Plus/Minus buttons next to the Font Size control. For a training room with a projector, maximizing the Hub before demonstrating a complex symbol search makes it far easier for learners at the back of the room to follow along.
 
 ### Check for understanding
 
@@ -405,7 +413,8 @@ Long division is a natural first Spatial Math Editor exercise because it's insta
 
 ### Tips and pitfalls
 
-**Tip:** Because the Spatial Math Editor is a separate window, learners sometimes go looking for spatial math edits inside the ordinary Print View and conclude the tool is broken when nothing happens. Reinforce, early and often: place the cursor near the spatial math *first*, then open the Editor — the Editor reads what's under the cursor and lets you revise it there, not in the main document view.
+> [!TIP]
+> Because the Spatial Math Editor is a separate window, learners sometimes go looking for spatial math edits inside the ordinary Print View and conclude the tool is broken when nothing happens. Reinforce, early and often: place the cursor near the spatial math *first*, then open the Editor — the Editor reads what's under the cursor and lets you revise it there, not in the main document view.
 
 A common pitfall with matrices specifically: not anticipating page-width overflow until the document is nearly finished. For matrices with many columns or long cell contents, check the **Wide Overflow Style** setting early, rather than discovering a matrix doesn't fit the braille page only at final proofing.
 
@@ -458,7 +467,8 @@ Reproduce a simple print number line: a line from 0 to 1, counted by quarters, w
 
 ### Tips and pitfalls
 
-**Tip:** Reduce Fraction is the setting most likely to produce a *technically working but pedagogically wrong* result — the braille will translate cleanly either way, but if the print lesson's entire point was showing unreduced equivalent fractions, silently reducing them changes what the material teaches. This is a good moment to remind learners that transcription decisions can affect meaning even when nothing is "broken" in a technical sense.
+> [!TIP]
+> Reduce Fraction is the setting most likely to produce a *technically working but pedagogically wrong* result — the braille will translate cleanly either way, but if the print lesson's entire point was showing unreduced equivalent fractions, silently reducing them changes what the material teaches. This is a good moment to remind learners that transcription decisions can affect meaning even when nothing is "broken" in a technical sense.
 
 A frequent early mistake is entering Line Start/Line End/Count By values that aren't mathematically consistent with each other (an increment that doesn't evenly divide the range), which can produce an unexpected or malformed line. If the number line doesn't come out as expected, re-check that the numbers entered actually describe a sensible sequence before assuming a tool problem.
 
@@ -505,7 +515,8 @@ Take one short sentence and walk it through three settings while the class watch
 
 ### Tips and pitfalls
 
-**Tip:** Connect back to [Lesson 3](../lessons/03-typeface-emphasis.md)'s closing point about judgment. The Relaxer is a tool for a considered instructional accommodation. It is not a way to avoid learning standard contracted braille.
+> [!TIP]
+> Connect back to [Lesson 3](../lessons/03-typeface-emphasis.md)'s closing point about judgment. The Relaxer is a tool for a considered instructional accommodation. It is not a way to avoid learning standard contracted braille.
 
 A common misunderstanding is to treat the Relaxer like a switch for individual contractions. It is not. The learner's program decides the unit, and every earlier unit comes with it. Another is to confuse it with **Settings > Translation Settings**, which changes the document's code and grade directly.
 
@@ -557,7 +568,8 @@ Return to the poorly-formatted Word document scenario from [Lesson 2](../lessons
 
 ### Tips and pitfalls
 
-**Tip:** **Replace All** is fast and, used carelessly, is exactly how a document ends up with a batch error repeated fifty times instead of corrected once. Teach learners to run **Find** first, scroll through a few results to confirm the pattern really is what they think it is, and only then use Replace or Replace All.
+> [!TIP]
+> **Replace All** is fast and, used carelessly, is exactly how a document ends up with a batch error repeated fifty times instead of corrected once. Teach learners to run **Find** first, scroll through a few results to confirm the pattern really is what they think it is, and only then use Replace or Replace All.
 
 A common pitfall with formatting-based searches: forgetting that only one style or attribute can be added to a condition at a time, and expecting a combined "Heading 1 AND Bold" search to work as one query. Plan formatting corrections as a short sequence of single-condition passes instead.
 
@@ -605,11 +617,13 @@ Before a learner embosses anything for the first time, have them walk through th
 
 ### Tips and pitfalls
 
-**Tip:** The distinction between Text only and Text with margins trips up more new transcribers than almost anything else in this lesson, because the visible symptom of getting it wrong — margins that are doubled, or missing entirely — looks like a translation problem rather than an embosser-profile problem. If margins look wrong on a physical embossed page but look correct in the Braille Preview, the embosser profile setting is the first thing to check, not the document's styles.
+> [!TIP]
+> The distinction between Text only and Text with margins trips up more new transcribers than almost anything else in this lesson, because the visible symptom of getting it wrong — margins that are doubled, or missing entirely — looks like a translation problem rather than an embosser-profile problem. If margins look wrong on a physical embossed page but look correct in the Braille Preview, the embosser profile setting is the first thing to check, not the document's styles.
 
 A frequent early mistake is reflexively clicking **Make Default** the first time page properties are set, before an agency's actual house standard has been confirmed — which then silently applies non-standard settings to every future document until someone notices. Encourage learners to use **OK** (current document only) until settings are deliberately finalized.
 
-**Tip:** Frame Advanced embosser options explicitly as a *last resort*, not a first stop. New transcribers troubleshooting a bad emboss sometimes head straight for Advanced options because they look like "the technical settings," when the actual problem is far more often a wrong Manufacturer/Model selection or a physical connection issue. Teach the diagnostic order above as a habit, not just a reference list.
+> [!TIP]
+> Frame Advanced embosser options explicitly as a *last resort*, not a first stop. New transcribers troubleshooting a bad emboss sometimes head straight for Advanced options because they look like "the technical settings," when the actual problem is far more often a wrong Manufacturer/Model selection or a physical connection issue. Teach the diagnostic order above as a habit, not just a reference list.
 
 ### Check for understanding
 
