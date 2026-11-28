@@ -96,7 +96,8 @@ When a document arrives with structure that was faked visually rather than built
 4. **Watch for inconsistency, not just absence.** A poorly-formatted document is often *inconsistently* fake-structured: some "headings" are done with bold-and-larger-font, others with all-caps, others with manual centering. Don't assume the same fix pattern applies throughout; verify each section.
 5. **When in doubt, treat it as prose and add structure deliberately**, the same way you would if you were transcribing directly from a printed page rather than an electronic file. BrailleBlaster's ability to read Word's internal structure is a shortcut when that structure is real — it isn't a substitute for reading the document.
 
-> \*\*Note:\*\* If a .docx file behaves unpredictably on open — content missing, structure garbled beyond what fake-formatting alone would explain — it's sometimes faster to convert it to a plainer intermediate format (HTML, for instance, using Word's own "Save As") and reopen that, since a simpler format leaves less room for BrailleBlaster to misinterpret. This is the same idea used for stubborn LaTeX files (see [Lesson 8](08-ascii-math-hub.md)'s math workflow, and [Lesson 17](17-what-pandoc-does.md) on Pandoc).
+> [!NOTE]
+> If a .docx file behaves unpredictably on open — content missing, structure garbled beyond what fake-formatting alone would explain — it's sometimes faster to convert it to a plainer intermediate format (HTML, for instance, using Word's own "Save As") and reopen that, since a simpler format leaves less room for BrailleBlaster to misinterpret. This is the same idea used for stubborn LaTeX files (see [Lesson 8](08-ascii-math-hub.md)'s math workflow, and [Lesson 17](17-what-pandoc-does.md) on Pandoc).
 
 ---
 
