@@ -16,7 +16,11 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 **ASCII Math** is a compact linear text notation for equations. BrailleBlaster uses it as an intermediate form for math before translating into a braille math code. **Where used:** Lessons 8, 17; Lab 3.
 
+**ASCII Math Hub** is BrailleBlaster's interface for entering and editing linear mathematical notation, including expressions that contain nested structures. **Where used:** Lessons 8–10, 29; Labs 3, 7.
+
 ## B
+
+**2 Page View** is the Braille Preview display that shows facing braille pages together for layout inspection. **Where used:** Lessons 1, 13, 21, 23–26, 30–32.
 
 **BANA** is the Braille Authority of North America, which publishes braille transcription standards and guidance, including Braille Formats 2016. **Where used:** Lessons 3–6, 18, 21–27, 29–32, 43.
 
@@ -27,6 +31,8 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 **Body Text** is the default paragraph style in BrailleBlaster, with a first-line indent and a defined runover margin. Pasted text commonly arrives in this style. **Where used:** Lessons 1, 4–6.
 
 **BOM (byte-order mark)** is the invisible Unicode character U+FEFF, sometimes written at the beginning of a UTF-8 file to signal byte order or encoding. **Where used:** Lesson 41.
+
+**Book Tree** is the navigation pane that displays the document's structure and lets the transcriber move among its elements. **Where used:** Lesson 1.
 
 **Box style** is a structural style for boxed or set-off material; it preserves the relationship of the content as a unit rather than simulating a box with spaces. **Where used:** Lesson 18; Lab 9.
 
@@ -74,6 +80,8 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 **DOCX** is the Office Open XML word-processing package format used by Microsoft Word and other compatible applications. **Where used:** Lessons 2, 14–16, 35–36, 39; Lab 1.
 
+**Don't Split** is a Style Option that keeps a selected group of elements on one braille page when they fit, even when the elements use different styles. **Where used:** Lesson 26.
+
 **DTBook** is the XML vocabulary used for the content documents in a NIMAS file set. **Where used:** Lessons 20, 37–39.
 
 ## E
@@ -106,6 +114,8 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 **Heading hierarchy** is the ordered structure of document headings that communicates section relationships and supports navigation. **Where used:** Lessons 5, 32, 35, 43; Lab 1; seeded-error exercise E01.
 
+**Heading Map** is the structural view of a document's heading levels, used to check whether headings form a coherent hierarchy. **Where used:** Lesson 5; Lessons 32, 35.
+
 **HTML** is the markup language used to structure content for display in web browsers. **Where used:** Lessons 34, 38–39, 40, 42.
 
 ## I
@@ -137,6 +147,10 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 **Line Marker** is a number-line option used to identify labeled locations along the line. **Where used:** Lesson 10.
 
 **Line number** is a sequential identifier added to lines of text, often for legal, technical, or instructional material. **Where used:** Lesson 30; Capstone.
+
+**List Level** styles represent the hierarchy of a nested list. The level and number of levels in the list determine which style is appropriate. **Where used:** Lessons 6, 18; Lab 9.
+
+**Loadout** is a saved arrangement of BrailleBlaster views and tools that can be recalled for a particular workflow. **Where used:** Lessons 1, 4.
 
 **Lua writer (bbx.lua)** is BrailleBlaster's writer script that converts the structure read by Pandoc into BrailleBlaster's XML representation. Unsupported structures may be omitted or altered. **Where used:** Lessons 17, 33, 38.
 
@@ -184,6 +198,8 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 **OpenDocument** is an open family of office-document formats, including ODT for text documents and ODS for spreadsheets. **Where used:** Lessons 14, 16, 36, 39.
 
+**Ordinal page number** is the sequential position of a page in the document, distinct from its print page number or braille page number. **Where used:** Lesson 1.
+
 ## P
 
 **P-page** is a page-number type used for preliminary pages. It is distinct from Normal and T-page numbering. **Where used:** Lessons 21, 23–24.
@@ -193,6 +209,8 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 **Page Change List** is the review list used to inspect and manage page-number changes in BrailleBlaster. **Where used:** Lesson 21.
 
 **Page geometry** is the physical layout of a page, including paper size, margins, orientation, and usable braille area. **Where used:** Lessons 13, 21, 26, 45, 50; Lab 5; Capstone.
+
+**Page Properties** is the BrailleBlaster settings area for paper size, margins, cells per line, lines per page, and interpoint configuration. **Where used:** Lessons 13, 45, 50; Lab 5; Capstone.
 
 **Page Side** is a Style Option that places an element on a left (even) or right (odd) braille page. **Where used:** Lessons 26, 45.
 
@@ -252,6 +270,8 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 **Style ID** is the internal identifier for a Word style, generally without spaces and represented in the document's XML. **Where used:** Lessons 35, 39.
 
+**Style Levels** controls how many levels of styles are displayed in the Styles interface. **Where used:** Lesson 4.
+
 **Style name** is the human-readable name assigned to a style and used by BrailleBlaster when matching imported Word styles. **Where used:** Lessons 4–6, 35, 39.
 
 **Style View** shows which style is applied to each block of text in BrailleBlaster. **Where used:** Lessons 1, 4–6.
@@ -291,6 +311,8 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 **Unicode** is a character-encoding standard that assigns code points to characters across writing systems and symbol sets. **Where used:** Lessons 37, 41.
 
 **Unicode braille** is the Unicode block Braille Patterns (U+2800–U+28FF), in which each braille cell is represented by a character. **Where used:** Lesson 41.
+
+**Unwrap Element** removes a container style while retaining the content inside it. **Where used:** Lesson 4.
 
 ## V
 
