@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import posixpath
 from pathlib import Path, PurePosixPath
 from typing import Iterable
 
@@ -401,7 +402,7 @@ def main() -> None:
                 if path_part.startswith(("http:", "https:", "mailto:")):
                     return match.group(0)
                 resolved = (PurePosixPath(rel_from_src).parent / path_part)
-                normalized = str(PurePosixPath(resolved))
+                normalized = posixpath.normpath(str(resolved))
                 if normalized not in artifact_map:
                     return match.group(0)
                 docx_name, xlsx_name, _ = artifact_map[normalized]
