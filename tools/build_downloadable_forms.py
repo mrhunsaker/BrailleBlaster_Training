@@ -26,6 +26,7 @@ from openpyxl.utils import get_column_letter
 ROOT = Path(__file__).resolve().parents[1]
 BOOK_SRC = ROOT / "my-book" / "src"
 DOWNLOADS = BOOK_SRC / "downloads"
+SOURCE_BACKUPS = ROOT / "tools" / ".form_sources"
 
 # These pages contain records, forms, checklists, rubrics, or worksheets that
 # learners/instructors are expected to complete. Their Markdown is the source
@@ -365,8 +366,21 @@ def title_and_headings(markdown: str, fallback: str) -> tuple[str, list[str]]:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--render", action="store_true", help="Also replace form pages with download indexes and redirect cross-links.")
+    parser.add_argument("--restore", action="store_true", help="Restore source Markdown after the site build.")
     args = parser.parse_args()
+    if args.restore:
+        restored = 0
+        for rel in FORM_PAGES:
+            backup = SOURCE_BACKUPS / rel
+            if backup.exists():
+                target = BOOK_SRC / rel
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(backup.read_text(encoding="utf-8"), encoding="utf-8")
+                restored += 1
+        print(f"Restored {restored} original form source pages.")
+        return
     DOWNLOADS.mkdir(parents=True, exist_ok=True)
+    SOURCE_BACKUPS.mkdir(parents=True, exist_ok=True)
     artifact_map: dict[str, tuple[str, str | None, str]] = {}
     source_cache: dict[str, str] = {}
 
@@ -375,7 +389,13 @@ def main() -> None:
         if not source.exists():
             print(f"SKIP missing form source: {rel}")
             continue
-        markdown = source.read_text(encoding="utf-8")
+        backup = SOURCE_BACKUPS / rel
+        if backup.exists():
+            markdown = backup.read_text(encoding="utf-8")
+        else:
+            markdown = source.read_text(encoding="utf-8")
+            backup.parent.mkdir(parents=True, exist_ok=True)
+            backup.write_text(markdown, encoding="utf-8")
         source_cache[rel] = markdown
         title, headings = title_and_headings(markdown, Path(rel).stem.replace("-", " ").title())
         slug = slug_for(rel)
