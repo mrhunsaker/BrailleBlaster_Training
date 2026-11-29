@@ -53,6 +53,7 @@ FORM_PAGES = [
     "supplemental-practice/production-challenges/production-handoff-checklist.md",
     "supplemental-practice/production-challenges/production-qa-scorecard.md",
     "supplemental-practice/production-challenges/production-worklog-template.md",
+    "supplemental-practice/production-challenges/capstone-production-brief.md",
     "supplemental-practice/production-challenges/pagination-volume-planning-lab.md",
     "supplemental-practice/seeded-errors/error-log-template.md",
     "supplemental-practice/source-files/ebraille-review-checklist.md",
@@ -64,6 +65,7 @@ FORM_PAGES = [
     "supplemental-practice/student-assignments/instructor-led-practical-assessment.md",
     "supplemental-practice/student-assignments/practical-assessment-results-record.md",
     "supplemental-practice/student-assignments/production-handoff-template.md",
+    "supplemental-practice/student-assignments/peer-review-protocol.md",
     "supplemental-practice/student-assignments/project-review-record.md",
     "supplemental-practice/graphics-practice/description-rubric.md",
 ]
