@@ -1,105 +1,249 @@
-# Glossary
+# Glossary and Course-Term Finder
 
-**ASCII Math** is a compact linear text notation for equations. BrailleBlaster uses it as the intermediate form for math before translating into a braille math code. See [Lesson 8](../lessons/08-ascii-math-hub.md).
+This glossary covers terminology used across the 54-lesson course, its integrated labs, supplemental practice, and capstone. Entries are alphabetized. Each definition is followed by a **Where used** locator naming the lesson, lab, or capstone section where the term is introduced or applied. These locators are deliberately plain text rather than links: use the course contents to find the cited material.
 
-**BANA** is the Braille Authority of North America, publisher of *Braille Formats 2016*, the standard that BrailleBlaster's styles follow.
+**Course sequence:** Lessons 1–32 form the core sequence. Lessons 33–54 are a just-in-time handbook; consult them when their subject is relevant. Labs and capstone locations are practice or integration points, not additional numbered lessons.
 
-**BBX** is BrailleBlaster's default save format, a BrailleBlaster XML file.
+## A
 
-**BBZ** is a zipped NIMAS file set. Saving a NIMAS ZIP produces a BBZ, which keeps the images with the document.
+**Accessibility** is the degree to which a document, workflow, or product can be used by people with differing abilities, including people who use braille or assistive technology. **Where used:** Lessons 27, 32, 46, 51; Capstone.
 
-**Body Text** is the default style: an indented paragraph with 3-1 margins. Pasted text arrives as Body Text.
+**Accessible EPUB** is an EPUB package designed so its content and navigation can be used with assistive technologies. **Where used:** Lessons 19, 39, 51.
 
-**Braille ASCII** is the character set used in BRF files. It maps each of the 64 six-dot braille patterns to a printable ASCII character, so braille can travel as text. For the letters *a* to *z* it is the capital letter. See [Lesson 41](../lessons/41-text-encoding-and-braille-characters.md).
+**Agency style sheet** is a project-specific record of formatting, code, terminology, and production decisions that keeps work consistent across transcribers. **Where used:** Lesson 48; Capstone.
 
-**Braille Formats 2016** is the BANA reference standard for braille layout: margins, headings, lists, typeforms, tables, and more.
+**Alt text** is a concise text alternative that communicates the purpose or essential information of an image in a digital document. **Where used:** Lessons 27, 46, 51.
 
-**Braille Preview** shows the document as it would appear when embossed, in 2 Page View. See [Lesson 1](../lessons/01-navigating-the-interface.md).
+**ASCII Math** is a compact linear text notation for equations. BrailleBlaster uses it as an intermediate form for math before translating into a braille math code. **Where used:** Lessons 8, 17; Lab 3.
 
-**Braille View** shows the braille translation of the document as you work.
+## B
 
-**Breadcrumbs** is a bar that lists every style wrapping the text at the cursor, outermost container first.
+**BANA** is the Braille Authority of North America, which publishes braille transcription standards and guidance, including Braille Formats 2016. **Where used:** Lessons 3–6, 18, 21–27, 29–32, 43.
 
-**BRF (Braille Ready File)** is a fixed-page, embosser-ready braille file. It is the traditional end product of a transcription.
+**BBX** is BrailleBlaster's native XML-based document format and its default save format. **Where used:** Lessons 1, 20, 33, 54; Capstone.
 
-**Byte-order mark (BOM)** is the invisible character U+FEFF, written as the bytes `EF BB BF` at the start of some UTF-8 files. See [Lesson 41](../lessons/41-text-encoding-and-braille-characters.md).
+**BBZ** is a zipped NIMAS file set. Saving a NIMAS ZIP produces a BBZ package that keeps the document's related files, including images, together. **Where used:** Lessons 1, 20, 38–39.
 
-**Cell-5 heading** and **Cell-7 heading** are block headings that start in cell 5 or cell 7. See [Lesson 5](../lessons/05-heading-levels.md).
+**Body Text** is the default paragraph style in BrailleBlaster, with a first-line indent and a defined runover margin. Pasted text commonly arrives in this style. **Where used:** Lessons 1, 4–6.
 
-**Centered heading** is the highest-level block heading format, centered on the line.
+**BOM (byte-order mark)** is the invisible Unicode character U+FEFF, sometimes written at the beginning of a UTF-8 file to signal byte order or encoding. **Where used:** Lesson 41.
 
-**Checksum** is a short fingerprint of a file's contents, used to confirm that two copies are identical. See [Lesson 49](../lessons/49-file-management-and-student-privacy.md).
+**Braille ASCII** is a character encoding that maps the 64 six-dot braille patterns to printable ASCII characters, commonly used in BRF files. **Where used:** Lessons 13, 41, 44.
 
-**Container style** is a style that holds several elements as one unit, such as a List, Poetry, or Box. Breadcrumbs mark it with the word CONTAINER.
+**Braille Formats 2016** is BANA's reference standard for braille transcription layout and formatting, including headings, lists, emphasis, tables, and other structures. **Where used:** Lessons 3–6, 18, 21–27, 29–32, 43; Capstone.
 
-**Contraction Relaxer** is a tool for selectively reducing contractions, usually for instruction. See [Lesson 11](../lessons/11-contraction-relaxer.md).
+**Braille Preview** shows the document in its embossed-page layout, including pagination and page geometry. **Where used:** Lessons 1, 13, 21, 23–26, 30–32, 45, 50; Labs 5–6; Capstone.
 
-**Debug menu** is a menu in BrailleBlaster 3.x that is hidden until you press `Ctrl+Shift+` ` . In the source examined it holds the TOC Builder, T-Page Generator, Volume Manager, and Alphabetic Reference tools.
+**Braille View** displays the braille translation of the document during editing. It is used to inspect translation, spacing, margins, and line behavior. **Where used:** Lessons 1, 4–12, 21–32; Capstone.
 
-**Direct translation** passes selected text through as ASCII braille instead of applying the UEB translation.
+**Breadcrumbs** is the bar that lists the styles wrapping the text at the cursor, from the outermost container inward. **Where used:** Lesson 4.
 
-**DTBook** is the XML vocabulary used for the content files of a NIMAS file set. See [Lesson 38](../lessons/38-dtbook-nimas-and-mathml.md).
+**BRF (Braille Ready File)** is a fixed-page braille file intended for embossing or use by a braille reader. **Where used:** Lessons 13, 19, 41, 44, 50; Capstone.
 
-**eBraille** is a reflowable, EPUB 3-compatible digital braille format maintained by the DAISY Consortium. See [Lesson 19](../lessons/19-ebraille.md).
+## C
 
-**Embosser profile** is a saved configuration that tells BrailleBlaster which device to send braille to and how to handle margins.
+**Capstone** is the culminating transcription project that integrates source assessment, conversion, formatting, translation review, production planning, and quality assurance. **Where used:** Capstone; Lesson 54.
 
-**Intake ticket** is a short form that travels with a job from request to delivery, recording the reader, source, code, format, and estimate. See [Lesson 48](../lessons/48-job-intake-and-the-agency-style-sheet.md).
+**Cell-5 heading** and **Cell-7 heading** are block-heading formats whose first line begins in cell 5 or cell 7, respectively. **Where used:** Lesson 5.
 
-**Interpoint** is double-sided embossing, producing braille on both sides of the page.
+**Centered heading** is a high-level block heading centered on the line. **Where used:** Lesson 5.
 
-**Liblouis** is the open-source translation engine BrailleBlaster uses to turn text into braille.
+**Checksum** is a calculated fingerprint of file contents used to determine whether two copies are identical. **Where used:** Lesson 49; Capstone.
 
-**Lua writer (`bbx.lua`)** is BrailleBlaster's own script that turns the structure Pandoc reads into BrailleBlaster's XML. What it does not recognize is dropped. See [Lesson 33](../lessons/33-what-makes-a-good-source.md).
+**Container style** is a style that groups several elements as one structural unit, such as a list, poetry block, or box. **Where used:** Lessons 4, 6, 18.
 
-**Math Translation Toggle** (`Ctrl+M`) marks selected text for math translation instead of literary translation.
+**Conversion** is the transformation of a source document from one file format or structural representation to another. Conversion does not guarantee that layout, semantics, or braille output are correct. **Where used:** Lessons 14–20, 33–42; Labs 1–4; Capstone.
 
-**MathML** is an XML vocabulary for mathematics. *Presentation MathML* describes how an equation is laid out. See [Lesson 38](../lessons/38-dtbook-nimas-and-mathml.md).
+**Contraction Relaxer** is a BrailleBlaster tool for selectively reducing contractions in a document, commonly for instructional or reader-specific purposes. **Where used:** Lesson 11; Lab 7.
 
-**Namespace** is an address that says which vocabulary an XML element belongs to. See [Lesson 37](../lessons/37-reading-xml.md).
+## D
 
-**Nemeth Code** is a braille code for math and science notation. It can be the primary math code or be embedded in UEB with Nemeth Block and Inline indicators.
+**DAISY** is the Digital Accessible Information System consortium and standards ecosystem associated with accessible publishing formats, including eBraille. **Where used:** Lessons 19, 39.
 
-**NIMAS** is the National Instructional Materials Accessibility Standard, an XML-based source format for accessible instructional materials. See [Lesson 20](../lessons/20-nimas-production-files.md).
+**Debug menu** is a hidden menu in BrailleBlaster 3.x that exposes tools not presented in the ordinary menus. Tools found there may be experimental or undocumented and require verification. **Where used:** Lessons 23–24, 31.
 
-**No Translate** is a text attribute that tells BrailleBlaster not to translate the marked text.
+**Direct translation** passes selected text through as ASCII braille rather than applying the ordinary literary braille translation. **Where used:** Lessons 28–29.
 
-**OCR (optical character recognition)** turns a picture of text into text, with characteristic errors. See [Lesson 42](../lessons/42-pdfs-scans-and-ocr.md).
+**DOCX** is the Office Open XML word-processing package format used by Microsoft Word and other compatible applications. **Where used:** Lessons 2, 14–16, 35–36, 39; Lab 1.
 
-**Package** is a zip file with a map. DOCX, ODT, EPUB, eBraille, BBZ, and NIMAS zips are all packages. See [Lesson 39](../lessons/39-inside-the-packages.md).
+**DTBook** is the XML vocabulary used for the content documents in a NIMAS file set. **Where used:** Lessons 20, 37–39.
 
-**Pandoc** is an open-source document converter that underlies part of BrailleBlaster's support for formats such as LaTeX. See [Lesson 17](../lessons/17-what-pandoc-does.md).
+## E
 
-**P-page** and **T-page** are page-number types for preliminary pages and transcriber-generated pages, distinct from Normal numbering.
+**eBraille** is a reflowable, EPUB 3-compatible digital braille format maintained through the DAISY standards process. **Where used:** Lessons 19, 39; Source-File Practice Pack.
 
-**Print View** is the view where you type, paste, and edit the text.
+**Embosser** is a device that produces hard-copy braille on paper. **Where used:** Lessons 13, 45, 50; Lab 5; Capstone.
 
-**Production note** is a publisher note in a NIMAS file, intended to help with physical production, which you may keep, hide, or remove.
+**Embosser profile** is a saved configuration describing the selected embosser and relevant device or page settings. **Where used:** Lessons 13, 50.
 
-**Running head** is text repeated at the top of braille pages to orient the reader. See [Lesson 21](../lessons/21-running-heads-and-page-numbers.md).
+**Emphasis** is print or braille formatting that marks text as bold, italic, underlined, or otherwise distinguished. The transcriber must determine whether emphasis is semantic or merely visual. **Where used:** Lessons 3, 18, 31, 43; seeded-error exercise E03; Capstone.
 
-**Runover** is a second or later line of a wrapped paragraph or list item.
+**EPUB** is a packaged, reflowable digital publication format. An EPUB contains content documents, navigation, metadata, and package information. **Where used:** Lessons 15, 19, 39; Lab 2.
 
-**Spine** is the list in an EPUB or eBraille package file that gives the reading order. See [Lesson 39](../lessons/39-inside-the-packages.md).
+## F
 
-**Style ID and style name** are the two labels a Word style has. The ID has no spaces and appears in `document.xml`. The name is shown in Word and is what BrailleBlaster matches. See [Lesson 39](../lessons/39-inside-the-packages.md).
+**FERPA** is the Family Educational Rights and Privacy Act, a United States law governing access to and disclosure of student education records. **Where used:** Lesson 49; instructor delivery resources.
 
-**Style View** shows which style is applied to each block of text.
+**Find and Replace** is an editing function that locates text or patterns and substitutes specified content. Broad replacements require careful scoping and verification. **Where used:** Lesson 12; Lab 8; seeded-error exercise E04.
 
-**Tagged PDF** is a PDF that carries a hidden structure of headings, lists, and reading order. Most PDFs are not tagged. See [Lesson 42](../lessons/42-pdfs-scans-and-ocr.md).
+**Fixed-page format** is a representation in which page boundaries and line placement are explicit rather than reflowing to fit the display. BRF is a common fixed-page braille format. **Where used:** Lessons 13, 19, 41, 44.
 
-**Transcriber-defined typeform** is one of five slots (1 to 5) for print formatting that has no standard braille symbol, such as highlighting or color. Each one must be defined for the reader on the Special Symbols page.
+## G
 
-**Transcriber's Note (TN)** is text added by the transcriber, not the author, to explain something to the braille reader. See [Lesson 22](../lessons/22-transcribers-notes.md).
+**Glossary** is an alphabetized list of terms and definitions. In BrailleBlaster, Glossary styles control the indentation and runover for one or more hierarchy levels. **Where used:** Lesson 31; Glossary and Index Sample; Capstone.
 
-**TVI** is a teacher of students with visual impairments.
+**Guide words** are the first and last entry words shown on a reference page to help readers locate entries. They depend on final pagination and therefore must be added after layout is stable. **Where used:** Lesson 31.
 
-**UEB (Unified English Braille)** is BrailleBlaster's default literary braille code.
+## H
 
-**Uncontracted (Grade 1)** translation turns contractions off for the selected text.
+**Heading hierarchy** is the ordered structure of document headings that communicates section relationships and supports navigation. **Where used:** Lessons 5, 32, 35, 43; Lab 1; seeded-error exercise E01.
 
-**Unicode braille** is the Unicode block *Braille Patterns* (U+2800 to U+28FF), which holds every braille cell as one character. See [Lesson 41](../lessons/41-text-encoding-and-braille-characters.md).
+**HTML** is the markup language used to structure content for display in web browsers. **Where used:** Lessons 34, 38–39, 40, 42.
 
-**Well-formed** describes an XML file that obeys the seven syntax rules. *Valid* is stronger: the file also follows its DTD or schema. See [Lesson 37](../lessons/37-reading-xml.md).
+## I
 
-**XPath** is a small query language for asking questions of an XML file. See [Lesson 37](../lessons/37-reading-xml.md).
+**Image description** is text that communicates the relevant content, function, or relationships conveyed by an image. It may be a short alternative or an extended description, depending on the image and task. **Where used:** Lessons 27, 46–47; Graphics and Image-Description Practice; Capstone.
+
+**Import** is the process of bringing an external file into BrailleBlaster for conversion or editing. Imported content must be checked for lost structure, altered formatting, and translation problems. **Where used:** Lessons 2, 14–20; Labs 1–4; Capstone.
+
+**Index** is an alphabetized reference that points readers to topics and their locations in a larger work. BrailleBlaster Index styles represent entry and subentry hierarchy. **Where used:** Lesson 31; Glossary and Index Sample.
+
+**Interpoint** is double-sided embossing, with braille cells embossed on both sides of a sheet. **Where used:** Lessons 13, 45, 50.
+
+**Intake ticket** is a short job record that travels with a transcription request and captures essential information such as the reader, source, braille code, format, and estimate. **Where used:** Lesson 48; Job Aids; Capstone.
+
+## L
+
+**LaTeX** is a document preparation system and markup language widely used for technical and mathematical documents. **Where used:** Lessons 15, 17, 40; Lab 3; Pandoc Cookbook.
+
+**Liblouis** is the open-source braille translation engine used by BrailleBlaster to translate text into braille. **Where used:** Lessons 1, 7–11, 28–29, 41.
+
+**Line number** is a sequential identifier added to lines of text, often for legal, technical, or instructional material. **Where used:** Lesson 30; Capstone.
+
+**Lua writer (bbx.lua)** is BrailleBlaster's writer script that converts the structure read by Pandoc into BrailleBlaster's XML representation. Unsupported structures may be omitted or altered. **Where used:** Lessons 17, 33, 38.
+
+## M
+
+**Markdown** is a lightweight markup syntax for headings, lists, emphasis, links, code, and other document structures. **Where used:** Lessons 14, 34; Pandoc Cookbook.
+
+**MathML** is an XML vocabulary for representing mathematics. Presentation MathML describes how an equation is laid out. **Where used:** Lessons 8–10, 15, 17, 37–38; Labs 3–4.
+
+**Math Translation Toggle (Ctrl+M)** marks selected text for math translation rather than ordinary literary translation. **Where used:** Lesson 7; Labs 3, 7.
+
+**Metadata** is descriptive information about a document or package, such as title, author, language, identifier, and publication details. **Where used:** Lessons 19–20, 37–39, 48.
+
+**Multivolume work** is a publication divided into two or more physical or logical volumes because of size, pagination, or production requirements. **Where used:** Lessons 23, 45; Multivolume Textbook Challenge; Capstone.
+
+## N
+
+**Namespace** identifies the vocabulary to which an XML element or attribute belongs, preventing names from different vocabularies from being confused. **Where used:** Lesson 37.
+
+**Nemeth Code** is a braille code for mathematics and science notation. It may be used as the primary math code or within UEB using Nemeth Block and Inline indicators, as required by the project. **Where used:** Lessons 7–10, 29, 38, 43; Math and Technical Practice.
+
+**NIMAC** is the National Instructional Materials Access Center, which receives and manages NIMAS files for eligible U.S. students. **Where used:** Lessons 20, 38, 47.
+
+**NIMAS** is the National Instructional Materials Accessibility Standard, an XML-based source format for accessible instructional materials. **Where used:** Lessons 15, 20, 33, 38–39; Lab 4; Capstone.
+
+**No Translate** is a text attribute that tells BrailleBlaster not to translate the marked text. **Where used:** Lessons 28–29.
+
+## O
+
+**OCR (optical character recognition)** is the process of converting text in an image or scan into machine-readable text. OCR output commonly contains recognition errors and requires review. **Where used:** Lesson 42; Error Gallery; Capstone.
+
+**ODT** is the OpenDocument Text word-processing format used by LibreOffice and other compatible applications. **Where used:** Lessons 14, 16, 36, 39; Lab 2.
+
+**OpenDocument** is an open family of office-document formats, including ODT for text documents and ODS for spreadsheets. **Where used:** Lessons 14, 16, 36, 39.
+
+## P
+
+**Package** is a file, often a ZIP archive, that contains a set of related documents and metadata. DOCX, EPUB, eBraille, and NIMAS ZIP files are package-based formats. **Where used:** Lesson 39.
+
+**Page geometry** is the physical layout of a page, including paper size, margins, orientation, and usable braille area. **Where used:** Lessons 13, 21, 26, 45, 50; Lab 5; Capstone.
+
+**Pandoc** is an open-source document converter used in parts of BrailleBlaster's import and conversion workflow. **Where used:** Lessons 15–17, 33–34, 38, 40; Labs 2–4; Pandoc Cookbook.
+
+**P-page** is a page-number type used for preliminary pages. It is distinct from Normal and T-page numbering. **Where used:** Lessons 21, 23–24.
+
+**PDF** is the Portable Document Format, designed to preserve page appearance across systems. A PDF may contain selectable text, scanned images, or tagged structure. **Where used:** Lesson 42; Lesson 54; Capstone.
+
+**PEF (Portable Embosser Format)** is an XML-based format for representing braille pages for embossing. **Where used:** Lessons 13, 19, 41, 44, 50.
+
+**Poetry style** is a structural style for verse, preserving line groupings and indentation rather than treating the passage as ordinary prose. **Where used:** Lesson 18.
+
+**Print View** is the editing view in which the transcriber types, pastes, and edits the print-oriented content. **Where used:** Lesson 1.
+
+**Production handoff** is the transfer of a completed or partially completed job, with its files, status, decisions, and outstanding issues, to another worker or production stage. **Where used:** Lessons 48, 54; Production Workflow Challenges; Capstone.
+
+**Production note** is a note supplied by a publisher in a NIMAS source, generally intended to guide physical production. The transcriber decides whether to retain, hide, or remove it according to the project requirements. **Where used:** Lessons 20, 38; seeded-error exercise E10.
+
+## Q
+
+**Quality assurance (QA)** is the planned checking process used to determine whether a document meets its technical, formatting, translation, and project requirements. **Where used:** Lessons 32, 43, 49, 51, 54; Capstone.
+
+## R
+
+**Remediation** is targeted instruction or corrective work used to address a demonstrated skill gap before reassessment. **Where used:** Instructor assessment resources; competency portfolio and practical assessment.
+
+**Runover** is the position or line used by the second and subsequent lines of a wrapped paragraph, list item, or reference entry. **Where used:** Lessons 4–6, 18, 25–26, 30–31.
+
+**Running head** is text repeated at the top of braille pages to orient the reader, commonly identifying the work or section. **Where used:** Lessons 21, 23, 26; Lab 6; seeded-error exercise E08; Capstone.
+
+## S
+
+**Semantic structure** is the meaning-bearing organization of a document—such as headings, lists, tables, notes, and figures—rather than its visual appearance alone. **Where used:** Lessons 4–6, 14–18, 32–39, 43, 51.
+
+**Skip Number Lines** is a BrailleBlaster page-control feature that skips designated lines, such as running heads and guide words, when applying line numbering. **Where used:** Lessons 26, 30–31.
+
+**Source file** is the original document or collection of files supplied for transcription. It should be preserved separately from working copies so conversion and editing decisions remain traceable. **Where used:** Lessons 2, 14–20, 33, 39, 42, 48–49; Labs 1–4; Capstone.
+
+**Spine** is the ordered list in an EPUB package that establishes the reading sequence of its content documents. **Where used:** Lesson 39.
+
+**Style ID** is the internal identifier for a Word style, generally without spaces and represented in the document's XML. **Where used:** Lessons 35, 39.
+
+**Style name** is the human-readable name assigned to a style and used by BrailleBlaster when matching imported Word styles. **Where used:** Lessons 4–6, 35, 39.
+
+**Style View** shows which style is applied to each block of text in BrailleBlaster. **Where used:** Lessons 1, 4–6.
+
+## T
+
+**Tagged PDF** is a PDF containing a structural layer that identifies elements such as headings, lists, tables, and reading order. Not all PDFs are tagged. **Where used:** Lesson 42.
+
+**T-page** is a transcriber-generated page, such as a special symbols page or other preliminary matter generated for a braille volume. **Where used:** Lessons 21, 23–24; Capstone.
+
+**T-page Generator** is the BrailleBlaster tool that creates transcriber-generated pages from the document's current settings and content. Generate T-pages after relevant production decisions are stable, and edit them only within the generator workflow. **Where used:** Lesson 24; Capstone.
+
+**Tactile graphic** is a raised-line or textured graphic designed to communicate visual information through touch. It requires decisions about purpose, simplification, labeling, scale, and production. **Where used:** Lessons 27, 46–47; Graphics and Image-Description Practice; Capstone.
+
+**Transcriber-defined typeform** is one of five available slots for print formatting that has no standard braille symbol, such as highlighting or color. Each use must be defined for the reader on the Special Symbols page. **Where used:** Lessons 3, 22, 43; Capstone.
+
+**Transcriber's Note (TN)** is text added by the transcriber, rather than the author, to explain or identify information for the braille reader. **Where used:** Lesson 22; Capstone.
+
+**TVI** is a teacher of students with visual impairments. **Where used:** Lessons 27, 46–48.
+
+## U
+
+**UEB (Unified English Braille)** is the literary braille code used by BrailleBlaster by default. **Where used:** Lessons 1, 7–11, 22, 28–29, 38, 41, 43.
+
+**Uncontracted (Grade 1) translation** is braille translation with contractions turned off for the selected text. **Where used:** Lessons 11, 28–29, 31.
+
+**Unicode** is a character-encoding standard that assigns code points to characters across writing systems and symbol sets. **Where used:** Lessons 37, 41.
+
+**Unicode braille** is the Unicode block Braille Patterns (U+2800–U+28FF), in which each braille cell is represented by a character. **Where used:** Lesson 41.
+
+## V
+
+**Valid XML** is XML that is not only well-formed but also conforms to the rules of its declared DTD or schema. **Where used:** Lesson 37.
+
+**Volume Manager** is the BrailleBlaster tool used to manage volume divisions and related multivolume production settings. **Where used:** Lessons 23, 45, 54; Capstone.
+
+## W
+
+**Well-formed XML** is XML that follows the syntax rules for properly nested elements, quoted attributes, and a single document root. Well-formedness does not by itself mean that the document is valid against a DTD or schema. **Where used:** Lesson 37.
+
+**Word style** is a named formatting and structural definition in a Word document. Styles communicate more reliable structure than manually applied visual formatting. **Where used:** Lessons 2, 35, 39; Lab 1.
+
+## X
+
+**XML (Extensible Markup Language)** is a markup language that represents structured information using elements, attributes, and namespaces. **Where used:** Lessons 15, 20, 37–39; Lab 4.
+
+**XPath** is a query language for selecting and navigating elements and attributes in an XML document. **Where used:** Lesson 37.
