@@ -48,10 +48,10 @@ Inspect the XML specimen, propose a consistent element mapping, repair a working
 Use the special-structures specimen. Preserve speaker labels, stage directions, stanza boundaries, and boxed-note status. Submit a structure decision table and proofread excerpt. Check that the result remains clear when read linearly.
 
 ### A09 — eBraille structure review
-Evaluate the hypothetical publication package using the eBraille review checklist. Assess metadata, navigation, reading order, semantic hierarchy, and target-reader compatibility separately. Submit a prioritized remediation list.
+Evaluate the hypothetical publication package using the eBraille review checklist. Assess metadata, navigation, reading order, semantic hierarchy, and target-reader compatibility separately. Submit a prioritized remediation list. Use the [printable eBraille Review Checklist (DOCX)](../../downloads/supplemental-practice--source-files--ebraille-review-checklist.docx).
 
 ### A10 — Multi-volume contents planning
-Use the multi-volume textbook scenario. Propose logical volume boundaries, contents placement, running heads, page numbering, and T-page requirements. Treat sheet counts as estimates and verify actual pagination. Submit a volume plan and production checklist.
+Use the multi-volume textbook scenario. Propose logical volume boundaries, contents placement, running heads, page numbering, and T-page requirements. Treat sheet counts as estimates and verify actual pagination. Complete the [Pagination and Volume Planning Lab (DOCX)](../../downloads/supplemental-practice--production-challenges--pagination-volume-planning-lab.docx) or its [XLSX workbook](../../downloads/supplemental-practice--production-challenges--pagination-volume-planning-lab.xlsx).
 
 ### A11 — Table analysis and reconstruction
 Classify each supplied table and reconstruct it using an appropriate strategy. Explain any linearization decision. Verify every header/data relationship and ensure no data is omitted or reordered.
@@ -66,28 +66,28 @@ Use the translation-edit cases. Choose among a local adjustment, document-level 
 Review the glossary/index specimen. Identify entries, cross-references, line-number requirements, and navigation issues. Submit a structure plan and QA checklist. Verify page references after pagination.
 
 ### A15 — Seeded-error proofreading
-Use the seeded-error blueprint. Record each defect's location, source evidence, category, severity, correction, and verification. Submit a corrected project and final error log. A correction is not closed until surrounding context is checked.
+Use the seeded-error blueprint. Record each defect's location, source evidence, category, severity, correction, and verification. Submit a corrected project and final error log. Use the [Error Log Template (DOCX)](../../downloads/supplemental-practice--seeded-errors--error-log-template.docx) or [XLSX workbook](../../downloads/supplemental-practice--seeded-errors--error-log-template.xlsx). A correction is not closed until surrounding context is checked.
 
 ### A16 — End-to-end production simulation
-Complete the production capstone brief from intake through handoff. Submit the source assessment, project, table/figure decisions, pagination plan, error log, QA sign-off, and handoff note. Disclose unresolved questions and assumptions.
+Complete the [Capstone Production Brief (DOCX)](../../downloads/supplemental-practice--production-challenges--capstone-production-brief.docx) from intake through handoff. Submit the source assessment, project, table/figure decisions, pagination plan, error log, QA sign-off, and handoff note. Disclose unresolved questions and assumptions.
 
 ## Instructor-led practical assessment
 
-Complete the [Instructor-Led Practical Assessment](instructor-led-practical-assessment.md) candidate packet. It provides five timed stations covering intake, import and semantic repair, specialized content, production control, and handoff.
+Complete the [Instructor-Led Practical Assessment](instructor-led-practical-assessment.md) candidate packet ([download DOCX](../../downloads/supplemental-practice--student-assignments--instructor-led-practical-assessment.docx)). It provides five timed stations covering intake, import and semantic repair, specialized content, production control, and handoff.
 
 ## Practical assessment results
 
-After completing the [Instructor-Led Practical Assessment](instructor-led-practical-assessment.md), use the [Candidate Results Record](practical-assessment-results-record.md) with the evaluator. It records competency scores, critical-defect status, submitted evidence, work restrictions, and remediation or retest requirements.
+After completing the [Instructor-Led Practical Assessment](instructor-led-practical-assessment.md), use the [Candidate Results Record](practical-assessment-results-record.md) with the evaluator ([download DOCX](../../downloads/supplemental-practice--student-assignments--practical-assessment-results-record.docx) · [XLSX](../../downloads/supplemental-practice--student-assignments--practical-assessment-results-record.xlsx)). It records competency scores, critical-defect status, submitted evidence, work restrictions, and remediation or retest requirements.
 
 ## Applied assessment
 
-Complete the [Applied Import and Conversion Assessment Pack](applied-import-assessment-pack.md) for six source-format scenarios covering Word, OpenDocument, HTML, LaTeX, XML/NIMAS-style content, and EPUB/CSV reconciliation. The assessment includes required evidence and a final production decision.
+Complete the [Applied Import and Conversion Assessment Pack](applied-import-assessment-pack.md) ([download DOCX](../../downloads/supplemental-practice--student-assignments--applied-import-assessment-pack.docx)) for six source-format scenarios covering Word, OpenDocument, HTML, LaTeX, XML/NIMAS-style content, and EPUB/CSV reconciliation. The assessment includes required evidence and a final production decision.
 
 ## Capstone workflow tools
 
-- [Capstone production intake packet](capstone-intake-packet.md): source inventory, clarification register, risk assessment, and go/hold checkpoint.
-- [Production handoff template](production-handoff-template.md): deliverables manifest, QC evidence, change history, and recipient sign-off.
-- [Capstone peer-review protocol](peer-review-protocol.md): severity-based review, findings register, author response, and closure evidence.
+- [Capstone production intake packet](capstone-intake-packet.md) ([DOCX](../../downloads/supplemental-practice--student-assignments--capstone-intake-packet.docx) · [XLSX](../../downloads/supplemental-practice--student-assignments--capstone-intake-packet.xlsx)): source inventory, clarification register, risk assessment, and go/hold checkpoint.
+- [Production handoff template](production-handoff-template.md) ([DOCX](../../downloads/supplemental-practice--student-assignments--production-handoff-template.docx) · [XLSX](../../downloads/supplemental-practice--student-assignments--production-handoff-template.xlsx)): deliverables manifest, QC evidence, change history, and recipient sign-off.
+- [Capstone peer-review protocol](peer-review-protocol.md) ([DOCX](../../downloads/supplemental-practice--student-assignments--peer-review-protocol.docx) · [XLSX](../../downloads/supplemental-practice--student-assignments--peer-review-protocol.xlsx)): severity-based review, findings register, author response, and closure evidence.
 
 ## General submission checklist
 - [ ] Original source retained unchanged.
@@ -105,4 +105,4 @@ These templates are designed to be completed with the course's fictional practic
 
 ## Competency portfolio system
 
-Build a cumulative record with the [Competency Portfolio Guide](competency-portfolio-guide.md). Use the [Competency Evidence Log](competency-evidence-log.md) for substantial tasks, the [Skills Sign-Off Sheet](competency-skills-signoff.md) for observed performance, the [Project Review Record](project-review-record.md) for major work, and the [Course Completion Checklist](course-completion-checklist.md) before final review.
+Build a cumulative record with the [Competency Portfolio Guide](competency-portfolio-guide.md). Use the [Competency Evidence Log](competency-evidence-log.md) ([DOCX](../../downloads/supplemental-practice--student-assignments--competency-evidence-log.docx) · [XLSX](../../downloads/supplemental-practice--student-assignments--competency-evidence-log.xlsx)) for substantial tasks, the [Skills Sign-Off Sheet](competency-skills-signoff.md) ([DOCX](../../downloads/supplemental-practice--student-assignments--competency-skills-signoff.docx) · [XLSX](../../downloads/supplemental-practice--student-assignments--competency-skills-signoff.xlsx)) for observed performance, the [Project Review Record](project-review-record.md) ([DOCX](../../downloads/supplemental-practice--student-assignments--project-review-record.docx) · [XLSX](../../downloads/supplemental-practice--student-assignments--project-review-record.xlsx)) for major work, and the [Course Completion Checklist](course-completion-checklist.md) ([DOCX](../../downloads/supplemental-practice--student-assignments--course-completion-checklist.docx) · [XLSX](../../downloads/supplemental-practice--student-assignments--course-completion-checklist.xlsx)) before final review.
