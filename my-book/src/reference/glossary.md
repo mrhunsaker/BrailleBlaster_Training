@@ -18,6 +18,10 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 ## B
 
+**Box style** is a structural style for boxed or set-off material; it preserves the relationship of the content as a unit rather than simulating a box with spaces. **Where used:** Lesson 18; Lab 9.
+
+
+
 **BANA** is the Braille Authority of North America, which publishes braille transcription standards and guidance, including Braille Formats 2016. **Where used:** Lessons 3–6, 18, 21–27, 29–32, 43.
 
 **BBX** is BrailleBlaster's native XML-based document format and its default save format. **Where used:** Lessons 1, 20, 33, 54; Capstone.
@@ -42,6 +46,12 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 ## C
 
+**Caption** identifies an image or graphic, while an image description explains its relevant content or function; the two serve different purposes. **Where used:** Lesson 27; Lessons 46–47.
+
+**Correct Braille Translation** is the BrailleBlaster tool for defining or correcting the braille output for a character or word. Corrections can be saved locally or submitted globally. **Where used:** Lesson 28.
+
+
+
 **Capstone** is the culminating transcription project that integrates source assessment, conversion, formatting, translation review, production planning, and quality assurance. **Where used:** Capstone; Lesson 54.
 
 **Cell-5 heading** and **Cell-7 heading** are block-heading formats whose first line begins in cell 5 or cell 7, respectively. **Where used:** Lesson 5.
@@ -57,6 +67,10 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 **Contraction Relaxer** is a BrailleBlaster tool for selectively reducing contractions in a document, commonly for instructional or reader-specific purposes. **Where used:** Lesson 11; Lab 7.
 
 ## D
+
+**Deep list** is a list with multiple nested levels. Its hierarchy must be represented with the appropriate list structure and styles, not spaces or visual imitation. **Where used:** Lessons 6, 18; Lab 9.
+
+
 
 **DAISY** is the Digital Accessible Information System consortium and standards ecosystem associated with accessible publishing formats, including eBraille. **Where used:** Lessons 19, 39.
 
@@ -102,6 +116,10 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 ## I
 
+**Interval** in a number line is a continuous segment between two endpoints. Empty-circle and full-circle endpoints distinguish open and closed boundaries. **Where used:** Lesson 10.
+
+
+
 **Image description** is text that communicates the relevant content, function, or relationships conveyed by an image. It may be a short alternative or an extended description, depending on the image and task. **Where used:** Lessons 27, 46–47; Graphics and Image-Description Practice; Capstone.
 
 **Import** is the process of bringing an external file into BrailleBlaster for conversion or editing. Imported content must be checked for lost structure, altered formatting, and translation problems. **Where used:** Lessons 2, 14–20; Labs 1–4; Capstone.
@@ -112,7 +130,17 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 **Intake ticket** is a short job record that travels with a transcription request and captures essential information such as the reader, source, braille code, format, and estimate. **Where used:** Lesson 48; Job Aids; Capstone.
 
+## K
+
+**Keep With Next** is a Style Option that keeps an element with the following element, commonly preventing a heading from being stranded at the bottom of a braille page. **Where used:** Lesson 26.
+
 ## L
+
+**Line Break** inserts a new line without starting a new paragraph or other element. **Where used:** Lesson 26.
+
+**Line Marker** is a number-line option used to identify labeled locations along the line. **Where used:** Lesson 10.
+
+
 
 **LaTeX** is a document preparation system and markup language widely used for technical and mathematical documents. **Where used:** Lessons 15, 17, 40; Lab 3; Pandoc Cookbook.
 
@@ -123,6 +151,14 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 **Lua writer (bbx.lua)** is BrailleBlaster's writer script that converts the structure read by Pandoc into BrailleBlaster's XML representation. Unsupported structures may be omitted or altered. **Where used:** Lessons 17, 33, 38.
 
 ## M
+
+**Matrix** is a two-dimensional spatial math structure organized in rows and columns. BrailleBlaster's Spatial Math Editor provides a Matrix container and controls for grouping devices and overflow. **Where used:** Lesson 9.
+
+**Math Help** is the BrailleBlaster reference panel that explains math tools and their toolbar buttons. **Where used:** Lesson 29.
+
+**Math table** is the translation table selected for mathematical content. Its choice depends on whether the document uses Nemeth or UEB Technical Material. **Where used:** Lessons 7–10, 29.
+
+
 
 **Markdown** is a lightweight markup syntax for headings, lists, emphasis, links, code, and other document structures. **Where used:** Lessons 14, 34; Pandoc Cookbook.
 
@@ -135,6 +171,14 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 **Multivolume work** is a publication divided into two or more physical or logical volumes because of size, pagination, or production requirements. **Where used:** Lessons 23, 45; Multivolume Textbook Challenge; Capstone.
 
 ## N
+
+**Number Line Editor** is the Spatial Math Editor container used to create number lines with values, points, intervals, and labels. **Where used:** Lesson 10.
+
+**Numeric Passage Block** and **Numeric Passage Inline** are BrailleBlaster tools for marking numeric passages in UEB Technical Material, either as a separate block or within surrounding text. **Where used:** Lesson 29.
+
+**Numeric Series** replaces spaces between numbers in a numeric series with dot 5 cells. **Where used:** Lesson 29.
+
+
 
 **Namespace** identifies the vocabulary to which an XML element or attribute belongs, preventing names from different vocabularies from being confused. **Where used:** Lesson 37.
 
@@ -155,6 +199,18 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 **OpenDocument** is an open family of office-document formats, including ODT for text documents and ODS for spreadsheets. **Where used:** Lessons 14, 16, 36, 39.
 
 ## P
+
+**Page Change List** is the review list used to inspect and manage page-number changes in BrailleBlaster. **Where used:** Lesson 21.
+
+**Page Side** is a Style Option that places an element on a left (even) or right (odd) braille page. **Where used:** Lessons 26, 45.
+
+**Points** are discrete marked locations on a number line, as distinct from a continuous interval. **Where used:** Lesson 10.
+
+**Poem style** preserves the line and stanza structure of poetry rather than treating each line as ordinary prose. **Where used:** Lesson 18.
+
+**Play style** represents the structure of a script, including speaker and stage directions. **Where used:** Lesson 18.
+
+
 
 **Package** is a file, often a ZIP archive, that contains a set of related documents and metadata. DOCX, EPUB, eBraille, and NIMAS ZIP files are package-based formats. **Where used:** Lesson 39.
 
@@ -190,6 +246,20 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 ## S
 
+**Set Cell Position** is an editing command that sets the starting cell for a line of text without changing the element's underlying style. **Where used:** Lesson 26.
+
+**Six Key Mode** lets a transcriber enter braille directly by pressing combinations of the six braille keys; the entered cells are not translated from print text. **Where used:** Lesson 28.
+
+**Spatial Math Editor** is the BrailleBlaster tool for creating and editing mathematics whose meaning depends on two-dimensional position, such as matrices, aligned equations, and number lines. **Where used:** Lessons 9–10; Labs 3, 7.
+
+**Stairstep table** presents each row as a group of lines, with successive columns beginning at different margins. **Where used:** Lessons 25, 52.
+
+**Simple table** is a conventional braille table with rows and columns, used when the table fits the braille page. **Where used:** Lessons 25, 52.
+
+**Listed table** converts row headings to Cell 5 headings and presents the row's attributes as a list. It is useful for tables too wide for a conventional column layout. **Where used:** Lessons 25, 52.
+
+
+
 **Semantic structure** is the meaning-bearing organization of a document—such as headings, lists, tables, notes, and figures—rather than its visual appearance alone. **Where used:** Lessons 4–6, 14–18, 32–39, 43, 51.
 
 **Skip Number Lines** is a BrailleBlaster page-control feature that skips designated lines, such as running heads and guide words, when applying line numbering. **Where used:** Lessons 26, 30–31.
@@ -205,6 +275,16 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 **Style View** shows which style is applied to each block of text in BrailleBlaster. **Where used:** Lessons 1, 4–6.
 
 ## T
+
+**Table Editor** is the BrailleBlaster interface for entering table data and selecting its braille presentation type. Table content is edited through this interface rather than directly in Print View. **Where used:** Lessons 25, 52.
+
+**Table of Contents (TOC)** is the navigational list of a work's sections and page locations. In a multivolume braille work, the TOC must reflect the final volume boundaries and pagination. **Where used:** Lessons 23–24; Capstone.
+
+**TOC Builder** is the BrailleBlaster tool for formatting TOC entries, adding guide dots and page numbers, and distributing entries among volumes. **Where used:** Lesson 23; Capstone.
+
+**Translation table** is the set of rules used by the braille translator for a selected code or language. BrailleBlaster's translation settings determine the active code and default math table. **Where used:** Lessons 7, 28–29, 41.
+
+
 
 **Tagged PDF** is a PDF containing a structural layer that identifies elements such as headings, lists, tables, and reading order. Not all PDFs are tagged. **Where used:** Lesson 42.
 
@@ -222,6 +302,10 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 ## U
 
+**UEB Technical Material** is the UEB approach to representing technical and mathematical content with UEB symbols and technical indicators, distinct from Nemeth within UEB contexts. **Where used:** Lessons 7–10, 29, 38, 43; Math and Technical Practice.
+
+
+
 **UEB (Unified English Braille)** is the literary braille code used by BrailleBlaster by default. **Where used:** Lessons 1, 7–11, 22, 28–29, 38, 41, 43.
 
 **Uncontracted (Grade 1) translation** is braille translation with contractions turned off for the selected text. **Where used:** Lessons 11, 28–29, 31.
@@ -231,6 +315,10 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 **Unicode braille** is the Unicode block Braille Patterns (U+2800–U+28FF), in which each braille cell is represented by a character. **Where used:** Lesson 41.
 
 ## V
+
+**Volume break** is a designated boundary between braille volumes. It must be inserted in the body text before the TOC is built or distributed. **Where used:** Lessons 23, 45, 54; Capstone.
+
+
 
 **Valid XML** is XML that is not only well-formed but also conforms to the rules of its declared DTD or schema. **Where used:** Lesson 37.
 
