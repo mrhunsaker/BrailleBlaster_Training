@@ -25,6 +25,9 @@ for required_file in "$BOOK_DIR/scripts/admonitions_pre.py" "$BOOK_DIR/scripts/p
     [[ -f "$required_file" ]] || die "Required mdBook helper is missing: $required_file"
 done
 
+log "Generating downloadable forms and workbooks"
+python3 "$ROOT_DIR/tools/build_downloadable_forms.py" --render
+
 log "Building mdBook and Pandoc LaTeX output"
 mdbook build "$BOOK_DIR"
 
