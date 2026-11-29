@@ -51,6 +51,9 @@ jobs:
           cd my-book
           mdbook build
 
+      - name: Restore original form source Markdown
+        run: python3 tools/build_downloadable_forms.py --restore
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
