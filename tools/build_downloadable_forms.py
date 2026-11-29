@@ -393,7 +393,10 @@ def main() -> None:
         link_pattern = re.compile(r"\[([^\]]+)\]\(([^)]+\.md(?:#[^)]*)?)\)")
         for md_path in BOOK_SRC.rglob("*.md"):
             rel_from_src = md_path.relative_to(BOOK_SRC).as_posix()
-            if rel_from_src in artifact_map:
+            # Keep navigation/index links intact so SUMMARY and index pages still
+            # lead to the download-description pages. Instructional links in
+            # lessons/labs/instructor guidance are redirected to the actual files.
+            if rel_from_src in artifact_map or md_path.name.lower() in {"readme.md", "summary.md", "index.md"}:
                 continue
             original = md_path.read_text(encoding="utf-8")
 
