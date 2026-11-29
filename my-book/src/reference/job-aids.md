@@ -1,6 +1,6 @@
 # Job Aids
 
-The downloadable Word packet is formatted for printing or editing; the Excel workbook provides tabular versions of the logs and planning records. Use a fresh working copy for each job. The labs and the capstone refer to them by name.
+These forms are formatted for printing or editing; the companion Excel workbook provides tabular versions of the logs and planning records. Use a fresh working copy for each job. The labs and the capstone refer to them by name.
 
 > [!TIP]
 > Fill in an aid **before** you start the work it supports. Planning on paper takes minutes and prevents hours of rework.
