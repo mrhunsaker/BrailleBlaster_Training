@@ -20,8 +20,6 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 ## B
 
-**2 Page View** is the Braille Preview display that shows facing braille pages together for layout inspection. **Where used:** Lessons 1, 13, 21, 23–26, 30–32.
-
 **BANA** is the Braille Authority of North America, which publishes braille transcription standards and guidance, including Braille Formats 2016. **Where used:** Lessons 3–6, 18, 21–27, 29–32, 43.
 
 **BBX** is BrailleBlaster's native XML-based document format and its default save format. **Where used:** Lessons 1, 20, 33, 54; Capstone.
@@ -202,6 +200,8 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 ## P
 
+**2 Page View** is the Braille Preview display that shows facing braille pages together for layout inspection. **Where used:** Lessons 1, 13, 21, 23–26, 30–32.
+
 **P-page** is a page-number type used for preliminary pages. It is distinct from Normal and T-page numbering. **Where used:** Lessons 21, 23–24.
 
 **Package** is a file, often a ZIP archive, that contains a set of related documents and metadata. DOCX, EPUB, eBraille, and NIMAS ZIP files are package-based formats. **Where used:** Lesson 39.
@@ -247,6 +247,8 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 **Runover** is the position or line used by the second and subsequent lines of a wrapped paragraph, list item, or reference entry. **Where used:** Lessons 4–6, 18, 25–26, 30–31.
 
 ## S
+
+**Linear table** presents the column headings in a Transcriber's Note and each row as a line in a list, separated by punctuation. **Where used:** Lessons 25, 52.
 
 **Listed table** converts row headings to Cell 5 headings and presents the row's attributes as a list. It is useful for tables too wide for a conventional column layout. **Where used:** Lessons 25, 52.
 
