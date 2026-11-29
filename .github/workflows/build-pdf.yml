@@ -40,7 +40,7 @@ jobs:
             fonts-dejavu
 
       - name: Install document-generation dependencies
-        run: python3 -m pip install --user python-docx openpyxl
+        run: python3 -m pip install --break-system-packages python-docx openpyxl
 
       - name: Install Rust toolchain
         uses: dtolnay/rust-toolchain@stable
