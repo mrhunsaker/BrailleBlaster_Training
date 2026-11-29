@@ -33,15 +33,10 @@ jobs:
       - name: Generate downloadable forms and workbook indexes
         run: python3 tools/build_downloadable_forms.py --render
 
-      - name: Install Rust toolchain
-        uses: dtolnay/rust-toolchain@stable
-
-      - name: Add cargo bin to PATH
-        run: echo "$HOME/.cargo/bin" >> $GITHUB_PATH
-
       - name: Install mdBook
         run: |
-          cargo install mdbook --locked
+          curl -sSL https://github.com/rust-lang/mdBook/releases/download/v0.5.2/mdbook-v0.5.2-x86_64-unknown-linux-gnu.tar.gz | tar -xz
+          sudo mv mdbook /usr/local/bin/
 
       # mdbook build triggers all backends defined in book.toml:
       #   output.html     → docs/html/
