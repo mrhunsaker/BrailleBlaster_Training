@@ -30,6 +30,7 @@ python3 "$ROOT_DIR/tools/build_downloadable_forms.py" --render
 
 log "Building mdBook and Pandoc LaTeX output"
 mdbook build "$BOOK_DIR"
+python3 "$ROOT_DIR/tools/build_downloadable_forms.py" --restore
 
 [[ -f "$TEX_FILE" ]] || die "Pandoc LaTeX output not found. Expected: $TEX_FILE"
 
