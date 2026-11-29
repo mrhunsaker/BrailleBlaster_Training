@@ -36,6 +36,7 @@ FORM_PAGES = [
     "instructor/course-delivery-toolkit.md",
     "instructor/cohort-pacing-tracker.md",
     "instructor/cohort-session-record.md",
+    "instructor/cohort-skills-dashboard.md",
     "instructor/cohort-management/delivery-pacing-tracker.md",
     "instructor/cohort-management/learner-progress-register.md",
     "instructor/end-of-course-cohort-report.md",
