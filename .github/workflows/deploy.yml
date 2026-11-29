@@ -27,6 +27,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
+      - name: Install document-generation dependencies
+        run: python3 -m pip install --user python-docx openpyxl
+
+      - name: Generate downloadable forms and workbook indexes
+        run: python3 tools/build_downloadable_forms.py --render
+
       - name: Install Rust toolchain
         uses: dtolnay/rust-toolchain@stable
 
