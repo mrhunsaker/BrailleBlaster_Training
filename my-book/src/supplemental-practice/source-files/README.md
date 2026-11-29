@@ -17,7 +17,7 @@ Synthetic text specimens for import, cleanup, and structure exercises. Preserve 
 - [Semantic HTML specimen](semantic-source.html)
 - [Simplified NIMAS/package XML teaching specimen](nimas-sample.xml)
 - [EPUB package metadata specimen](epub-package-specimen.opf)
-- [eBraille review checklist](ebraille-review-checklist.md)
+- [eBraille review checklist](ebraille-review-checklist.md) · [printable DOCX](../../downloads/supplemental-practice--source-files--ebraille-review-checklist.docx)
 
 The NIMAS and EPUB files are deliberately limited teaching specimens, not complete standards-conformant packages or EPUB archives. Use the corresponding lessons and current specifications for actual production. These samples do not prescribe a single braille rendering.
 
