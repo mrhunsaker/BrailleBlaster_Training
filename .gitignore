@@ -37,3 +37,6 @@ __pycache__/
 
 # Generated dated curriculum PDFs
 BrailleBlaster_Training_????????.pdf
+
+# Generated printable and spreadsheet form files (created during site builds)
+/my-book/src/downloads/
