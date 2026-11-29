@@ -78,7 +78,7 @@ Open with the policy context (15 min). Run the lab (55 min). Debrief on which de
 
 **Lesson:** [21](../lessons/21-running-heads-and-page-numbers.md). **Lab:** [Lab 6](../labs/lab-6-running-heads-and-page-numbers.md).
 
-Have learners fill in the plan before opening the software (15 min). Run the lab (50 min). Debrief on the places where no tool made the decision (25 min).
+Have learners fill in the [Page Numbering and Running Head Plan](../downloads/reference--job-aids.docx) ([XLSX workbook](../downloads/reference--job-aids.xlsx), Aid 4) before opening the software (15 min). Run the lab (50 min). Debrief on the places where no tool made the decision (25 min).
 
 ### Session 10: Relaxing and replacing (90 minutes)
 
@@ -108,13 +108,13 @@ Show a stranded heading and fix it with Keep With Next (20 min). Reserve space f
 
 **Lesson:** [32](../lessons/32-proofreading-and-quality-assurance.md).
 
-Hand out the seeded-error exercise **cold**, with no teaching first (25 min). Teach the six passes (15 min). Learners repeat the exercise, using the error log, and compare (30 min). Debrief on which error types each learner missed (20 min).
+Hand out the seeded-error exercise **cold**, with no teaching first (25 min). Teach the six passes (15 min). Learners repeat the exercise, using the [Error Log Template (DOCX)](../downloads/supplemental-practice--seeded-errors--error-log-template.docx) or [XLSX workbook](../downloads/supplemental-practice--seeded-errors--error-log-template.xlsx), and compare (30 min). Debrief on which error types each learner missed (20 min).
 
 ### Session 15: Capstone workshop (4 hours, with a break)
 
 **Project:** [Capstone](../capstone/capstone.md).
 
-Learners complete tasks 1 to 6 in the first half, then the notes, volumes, T-pages, and output in the second. Use the rubric to give feedback while they work, not only at the end.
+Learners complete tasks 1 to 6 in the first half, then the notes, volumes, T-pages, and output in the second. Use the [Capstone Rubric (DOCX)](../downloads/instructor--capstone-rubric.docx) or [XLSX workbook](../downloads/instructor--capstone-rubric.xlsx) to give feedback while they work, not only at the end.
 
 ## Adapting a plan
 
