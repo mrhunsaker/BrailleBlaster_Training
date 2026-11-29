@@ -396,7 +396,7 @@ def main() -> None:
             # Keep navigation/index links intact so SUMMARY and index pages still
             # lead to the download-description pages. Instructional links in
             # lessons/labs/instructor guidance are redirected to the actual files.
-            if rel_from_src in artifact_map or md_path.name.lower() in {"readme.md", "summary.md", "index.md"}:
+            if rel_from_src in artifact_map or md_path.name.lower() in {"readme.md", "summary.md"}:
                 continue
             original = md_path.read_text(encoding="utf-8")
 
