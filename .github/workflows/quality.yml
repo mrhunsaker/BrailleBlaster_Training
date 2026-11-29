@@ -27,6 +27,9 @@ jobs:
       - name: Build the book
         run: mdbook build my-book
 
+      - name: Restore original form source Markdown
+        run: python3 tools/build_downloadable_forms.py --restore
+
       - name: Regenerate the sample files
         run: |
           pip install python-docx pypandoc_binary
