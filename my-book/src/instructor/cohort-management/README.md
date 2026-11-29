@@ -4,18 +4,18 @@ This toolkit supports consistent delivery and review across a class, workshop, o
 
 ## Quick start
 
-- [Consolidated course delivery toolkit](../course-delivery-toolkit.md) — combined operating guidance, status definitions, cohort setup, calculation rules, privacy safeguards, and a copy-ready end-of-course report.
+- [Consolidated course delivery toolkit](../course-delivery-toolkit.md) ([download DOCX](../../downloads/instructor--course-delivery-toolkit.docx) · [XLSX workbook](../../downloads/instructor--course-delivery-toolkit.xlsx)) — combined operating guidance, status definitions, cohort setup, calculation rules, privacy safeguards, and a copy-ready end-of-course report.
 
 ## Templates
 
-The compact cohort-level forms are also available here: [cohort pacing and delivery tracker](../cohort-pacing-tracker.md) and [learner progress register](../learner-progress-register.md). Use the detailed templates below when session-by-session planning or more extensive evidence tracking is required.
+The compact cohort-level forms are also available here: [cohort pacing and delivery tracker](../cohort-pacing-tracker.md) ([DOCX](../../downloads/instructor--cohort-pacing-tracker.docx) · [XLSX](../../downloads/instructor--cohort-pacing-tracker.xlsx)) and [learner progress register](../learner-progress-register.md) ([DOCX](../../downloads/instructor--learner-progress-register.docx) · [XLSX](../../downloads/instructor--learner-progress-register.xlsx)). Use the detailed templates below when session-by-session planning or more extensive evidence tracking is required.
 
 
-- [Cohort delivery and pacing tracker](delivery-pacing-tracker.md) — plan sessions, record actual delivery, and track follow-up actions.
-- [Learner progress register](learner-progress-register.md) — maintain a pseudonymous, instructor-only overview of progress and review status.
-- [Attendance and session record](../cohort-session-record.md) — record attendance and concise session-level notes.
-- [Cohort competency dashboard](../cohort-skills-dashboard.md) — summarize competency attainment and identify teaching priorities without exposing individual learner results.
-- [End-of-course cohort report](../end-of-course-cohort-report.md) — document completion, outcomes, delivery findings, and improvements.
+- [Cohort delivery and pacing tracker](delivery-pacing-tracker.md) ([DOCX](../../downloads/instructor--cohort-management--delivery-pacing-tracker.docx) · [XLSX](../../downloads/instructor--cohort-management--delivery-pacing-tracker.xlsx)) — plan sessions, record actual delivery, and track follow-up actions.
+- [Learner progress register](learner-progress-register.md) ([DOCX](../../downloads/instructor--cohort-management--learner-progress-register.docx) · [XLSX](../../downloads/instructor--cohort-management--learner-progress-register.xlsx)) — maintain a pseudonymous, instructor-only overview of progress and review status.
+- [Attendance and session record](../cohort-session-record.md) ([DOCX](../../downloads/instructor--cohort-session-record.docx) · [XLSX](../../downloads/instructor--cohort-session-record.xlsx)) — record attendance and concise session-level notes.
+- [Cohort competency dashboard](../cohort-skills-dashboard.md) ([DOCX](../../downloads/instructor--cohort-skills-dashboard.docx) · [XLSX](../../downloads/instructor--cohort-skills-dashboard.xlsx)) — summarize competency attainment and identify teaching priorities without exposing individual learner results.
+- [End-of-course cohort report](../end-of-course-cohort-report.md) ([DOCX](../../downloads/instructor--end-of-course-cohort-report.docx) · [XLSX](../../downloads/instructor--end-of-course-cohort-report.xlsx)) — document completion, outcomes, delivery findings, and improvements.
 
 ## Data handling requirements
 
