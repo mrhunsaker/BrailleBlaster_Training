@@ -50,6 +50,7 @@
   - [Lesson 29: UEB Technical Material and Other Codes](lessons/29-ueb-technical-and-numeric-material.md)
   - [Lesson 30: Line Numbers](lessons/30-line-numbers.md)
   - [Lesson 31: Glossaries and Indexes](lessons/31-glossaries-and-indexes.md)
+    - [Indexing Workflow Reference](indexing.md)
   - [Lesson 32: Proofreading and Quality Assurance](lessons/32-proofreading-and-quality-assurance.md)
 
 # Unit 5: Handbook (Supplemental)
@@ -217,7 +218,6 @@
 # Back Matter
 - [Backmatter](Backmatter/backmatter.md)
 - [Contributors](Contributors.md)
-- [Indexing](indexing.md)
 
 ---
 
