@@ -217,7 +217,11 @@
 
 # Back Matter
 - [Backmatter](Backmatter/backmatter.md)
+<<<<<<< Updated upstream
 - [Contributors](Contributors.md)
+=======
+- [Indexing](indexing.md)
+>>>>>>> Stashed changes
 
 ---
 

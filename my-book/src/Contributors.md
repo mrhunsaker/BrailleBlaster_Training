@@ -6,4 +6,4 @@ This independent training resource was developed to support educators, braille t
 
 BrailleBlaster is developed by the American Printing House for the Blind (APH). This curriculum is an independent educational resource and is not an official APH publication.
 
-Contributions, corrections, and issue reports should be submitted through the repository's GitHub project.
+Contributions, corrections, and issue reports should be submitted through the repository's GitHub project. [https://github.com/aphtech/brailleblaster](https://github.com/aphtech/brailleblaster)
