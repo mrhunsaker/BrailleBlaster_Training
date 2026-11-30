@@ -220,7 +220,6 @@
 <<<<<<< Updated upstream
 - [Contributors](Contributors.md)
 =======
-- [Indexing](indexing.md)
 >>>>>>> Stashed changes
 
 ---
