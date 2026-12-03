@@ -1,11 +1,11 @@
 # Lesson 36: LibreOffice, OpenOffice, and Google Docs
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 2 hours
-> - \*\*Prerequisites:\*\* [Lesson 33](33-what-makes-a-good-source.md), [Lesson 35](35-word-structure-with-styles.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 2 hours
+- **Prerequisites:** [Lesson 33](33-what-makes-a-good-source.md), [Lesson 35](35-word-structure-with-styles.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Export each program's file in the form BrailleBlaster reads best.
 
 > [!TIP]
-> \*\*Practice file:\*\* `sample.odt` in the [sample files](../samples/index.md), and any document you have in these programs.
+> **Practice file:** `sample.odt` in the [sample files](../samples/index.md), and any document you have in these programs.
 
 > [!NOTE]
 > Exporting the same document from different office suites can change styles, equations, lists, and page breaks. Treat each export as a new source file: inspect its structure and test a copy in BrailleBlaster rather than relying on the author's view of the original.
@@ -205,7 +205,18 @@ Mac users replace `Ctrl` with `Cmd` and `Alt` with `Option`.
 
 ## Source Citations
 
-- The BrailleBlaster program source (the conversion script `bbx.lua` and the Pandoc loader), read at commit `369176b`, with the conversion tests run using Pandoc 3.12.1, the version BrailleBlaster bundles, including the Pandoc loader, which reads `docx` with the *styles* option and `odt` without it.
-- The Document Foundation, *LibreOffice Writer Guide*, at [documentation.libreoffice.org](https://documentation.libreoffice.org/).
-- Apache OpenOffice, *Writer Guide*, at [openoffice.org](https://www.openoffice.org/).
-- Google, *Keyboard shortcuts for Google Docs*, at [support.google.com/docs](https://support.google.com/docs/).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Other sources used
+
+- BrailleBlaster program source (conversion script bbx.lua and the Pandoc loader), read at commit 369176b, with conversion tests run on Pandoc 3.12.1, the version BrailleBlaster bundles.
+- LibreOffice Writer guide.
+- Apache OpenOffice Writer guide.
+- Google, Keyboard shortcuts for Google Docs.
+
+### References
+
+- **BBSRC.** American Printing House for the Blind. (n.d.). *BrailleBlaster* [Source code, read at commit 369176b]. GitHub. https://github.com/aphtech/brailleblaster
+- The Document Foundation. (n.d.). *LibreOffice Writer guide*. The Document Foundation. https://documentation.libreoffice.org/
+- Apache Software Foundation. (n.d.). *Apache OpenOffice Writer guide*. https://www.openoffice.org/
+- Google. (n.d.). *Keyboard shortcuts for Google Docs*. Google Docs Editors Help. https://support.google.com/docs/

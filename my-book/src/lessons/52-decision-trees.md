@@ -1,11 +1,11 @@
 # Lesson 52: Decision Trees
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 90 minutes
-> - \*\*Prerequisites:\*\* [Lesson 33](33-what-makes-a-good-source.md), [Lesson 47](47-subject-area-decision-guide.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 90 minutes
+- **Prerequisites:** [Lesson 33](33-what-makes-a-good-source.md), [Lesson 47](47-subject-area-decision-guide.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -32,7 +32,7 @@ A transcriber makes the same dozen decisions on every job: Is this math? Does th
 Each tree is a numbered list of **questions**. Answer the first one, and follow the instruction to the next. Each tree ends with an **action** and the lesson that explains it. The trees are written as text so that a screen reader or a braille display reads them in order.
 
 > [!IMPORTANT]
-> A tree \*\*summarizes decisions the earlier lessons teach.\*\* It does not replace them, the standards, or your agency's style sheet. When a tree does not fit your case, \*\*stop, decide on judgment, and write the decision down\*\* ([Lesson 43](43-braille-formats-crosswalk.md)).
+> A tree **summarizes decisions the earlier lessons teach.** It does not replace them, the standards, or your agency's style sheet. When a tree does not fit your case, **stop, decide on judgment, and write the decision down** ([Lesson 43](43-braille-formats-crosswalk.md)).
 
 ---
 
@@ -147,5 +147,25 @@ Use the trees to answer. Say which tree and which step.
 
 ## Source Citations
 
-- Each tree summarizes the lesson or lessons it links to, whose sources are listed there.
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 4.2** — Heading Hierarchy.
+- **BF2016 Sec. 5.3** — When Print Font Attributes May Be Ignored.
+- **BF2016 Sec. 8.1** — Lists: Fundamentals.
+- **GSTG Sec. 1.8, p. 1-2** — Decision Tree: Is this appropriate for a tactile graphic?
+
+Each tree summarizes the lessons it links to, whose sources are listed there.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+| GSTG Sec. X.X, p. NNN | *Guidelines and Standards for Tactile Graphics*, 2022 ed. Braille Authority of North America (BANA). Section number and page number. | Governing standard for all tactile graphic production and proofreading. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- Braille Authority of North America. (2022). *Guidelines and standards for tactile graphics* (2022 ed.). Braille Authority of North America. https://www.brailleauthority.org/guidelines-and-standards-tactile-graphics

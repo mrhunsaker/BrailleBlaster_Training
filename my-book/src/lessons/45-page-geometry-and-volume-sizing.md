@@ -1,11 +1,11 @@
 # Lesson 45: Page Geometry and Sizing Volumes
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 90 minutes
-> - \*\*Prerequisites:\*\* [Lesson 13](13-paper-size-and-embossers.md), [Lesson 23](23-toc-and-volumes.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 90 minutes
+- **Prerequisites:** [Lesson 13](13-paper-size-and-embossers.md), [Lesson 23](23-toc-and-volumes.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -34,7 +34,7 @@ A transcription is not finished when the last page is formatted. It has to be **
 Read **The Concept**, then work the estimator on a real or imagined book. The practice has three jobs to size.
 
 > [!NOTE]
-> Physical measurements here are \*\*approximations\*\*. A braille cell is about a quarter of an inch wide and a line is about four-tenths of an inch tall, but the exact figures depend on the embosser. \*\*Always read the real numbers from BrailleBlaster's Page Properties\*\* and from your embosser's manual. Planning figures such as sheets per volume are \*\*agency decisions\*\*, not rules.
+> Physical measurements here are **approximations**. A braille cell is about a quarter of an inch wide and a line is about four-tenths of an inch tall, but the exact figures depend on the embosser. **Always read the real numbers from BrailleBlaster's Page Properties** and from your embosser's manual. Planning figures such as sheets per volume are **agency decisions**, not rules.
 
 ---
 
@@ -181,6 +181,29 @@ Place volume breaks at **natural boundaries**, such as the end of a chapter, eve
 
 ## Source Citations
 
-- BrailleBlaster User Guide (the 3.x documentation), at [aphtech.github.io/brailleblaster-docs](https://aphtech.github.io/brailleblaster-docs/): "Adjusting Page Properties, Margins, and Interpoint," and the sections on setting up an embosser (Generic Text only, and the advanced options Add margins, Pad page, and Form feed on full page).
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html), for volumes and page layout.
-- The estimator was written for this course and its examples were run.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 1.6–1.7** — Volume Information; Page Size, Line Length, and Line Spacing.
+- **BF2016 Sec. 1.17** — Volume Labels.
+- **GSTG Sec. 3.4.2, p. 3-7** — Graphic size on 11.5 by 11-inch paper.
+
+### Other sources used
+
+- BBUG3, "Adjusting Page Properties, Margins, and Interpoint" and "Setting Up an Embosser" (Advanced Embosser Options: Add margins, Pad page, Form feed on full page).
+
+The sizing estimator was written for this course, and its examples were run.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+| GSTG Sec. X.X, p. NNN | *Guidelines and Standards for Tactile Graphics*, 2022 ed. Braille Authority of North America (BANA). Section number and page number. | Governing standard for all tactile graphic production and proofreading. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- Braille Authority of North America. (2022). *Guidelines and standards for tactile graphics* (2022 ed.). Braille Authority of North America. https://www.brailleauthority.org/guidelines-and-standards-tactile-graphics
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

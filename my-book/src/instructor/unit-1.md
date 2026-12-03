@@ -156,7 +156,7 @@ Hand learners a one-page excerpt from any print textbook containing at least: on
 
 - Typing spaces to indent → apply a style.
 - Not reading Breadcrumbs → they show containers that the Print View hides.
-- Unwrap Element greyed out → the selection is not a container style; apply another style directly.
+- Only part of a list or box returns to Body Text → the whole container was not selected; click the CONTAINER button in Breadcrumbs so everything is highlighted, then apply Body Text.
 
 **Going further.** Style levels (default five, up to eight), style loadouts with the Alt-number shortcuts, and the style specification tables in the User Guide.
 
@@ -164,7 +164,7 @@ Hand learners a one-page excerpt from any print textbook containing at least: on
 
 - *Beginner:* Apply a heading, a list, and a box.
 - *Intermediate:* Read and explain a Breadcrumbs trail.
-- *Advanced:* Reformat a document using Repeat Last Style and Unwrap Element.
+- *Advanced:* Reformat a document using Repeat Last Style and by selecting a container in Breadcrumbs and converting it back to Body Text.
 
 **Companion practice:** [Drill B](../reference/drill-bank.md).
 
@@ -192,7 +192,7 @@ A frequent pitfall: applying a list style to text that isn't actually a structur
 
 - Distinguishes emphasis from styles.
 - Reads a Breadcrumbs trail aloud or in writing at three points.
-- Uses Repeat Last Style and Unwrap Element correctly.
+- Uses Repeat Last Style correctly, and converts a selected container back to Body Text.
 
 ### Extension activity
 

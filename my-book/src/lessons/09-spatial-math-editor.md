@@ -1,11 +1,11 @@
 # Lesson 9: The Spatial Math Editor
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 1: Universal Lessons
-> - \*\*Suggested time:\*\* about 3 hours
-> - \*\*Prerequisites:\*\* [Lesson 7](07-math-translation-toggle.md), [Lesson 8](08-ascii-math-hub.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 1: Universal Lessons
+- **Suggested time:** about 3 hours
+- **Prerequisites:** [Lesson 7](07-math-translation-toggle.md), [Lesson 8](08-ascii-math-hub.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -175,90 +175,60 @@ The final test is not whether the Print View "looks aligned." The test is whethe
 
 ---
 
-## Source Citations
+## Integrated practice: Choosing a Spatial Container
 
-- BrailleBlaster current documentation — Making Spatial Math, Spatial Math Editor, and container types.
-- BrailleBlaster User Manual — math translation and spatial math.
-- BrailleBlaster FAQ — support for spatial math, number lines, matrices, and tables with math.
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
 
----
-
-## Integrated practice: Spatial Math Editor
+For each item choose the container type (Matrix, Math Templates, Number Line Editor, or Regular Text) and say why.
 
 ### Practice Document
 
-#### 1. Matrix
-
 ```text
-[ 3  -1 ]
-[ 2   5 ]
+1. A table of three rows and four columns of integers
+2. A long-division problem 345 divided by 15, with the work shown
+3. The solution set x < 4 drawn on a line
+4. Two equations aligned at the equals sign
+5. A single sentence with one fraction inside it
 ```
 
-#### 2. Aligned equations
+### Tasks
 
-```text
-2x + 3 = 11
-x + 1  =  5
-```
-
-#### 3. Fractional comparison
-
-```text
-  3       5
-  -   <   -
-  4       6
-```
-
-#### 4. Short spatial computation
-
-```text
-   24
--   7
------
-   17
-```
-
-#### 5. Mixed structure
-
-```text
-x + y = 10
-x - y =  2
-```
-
-Create the structure in the editor rather than simulating alignment with spaces.
-
----
+1. Choose the container for each item.
+2. Why must spaces never be used to line up columns?
+3. What decides whether a worked solution appears in a Math Template?
 
 ### Answer Key
 
-#### 1. Matrix
-
-Use the **Matrix** container with two rows and two columns.
-
-#### 2. Aligned equations
-
-Use a spatial structure that preserves the intended alignment of the equals signs and equation rows. Do not make the alignment dependent on ordinary spaces.
-
-#### 3. Fractional comparison
-
-Use a math template that preserves the numerator/denominator relationship. If the intended structure is a fraction, use the fraction structure rather than a slash typed into a paragraph.
-
-#### 4. Short spatial computation
-
-Use a spatial math structure when the vertical subtraction layout is instructional or mathematically meaningful. The horizontal line is part of the structure, not a decorative run of hyphens.
-
-#### 5. Mixed structure
-
-The two equations form a system. Preserve the row relationship as a mathematical structure.
-
-#### Verification rule
-
-The final test is not whether the Print View "looks aligned." The test is whether the Braille View expresses the intended mathematical structure.
+1. Matrix; Math Templates (Division); Number Line Editor; Math Templates (Simple) or Regular Text for aligned equations; Regular Text.
+2. Font, wrapping, and page width can destroy the alignment that carries meaning.
+3. The template option that shows or hides the worked solution.
 
 ---
 
-### Source Citations
+## Source Citations
 
-- BrailleBlaster current documentation — Making Spatial Math, Spatial Math Editor, and container types.
-- BrailleBlaster User Manual — math translation and spatial math.
-- BrailleBlaster FAQ — support for spatial math, number lines, matrices, and tables with math.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **UEB3 Sec. 11.3, 11.8** — Fractions; Matrices and vectors.
+- **NEM2022 (general)** — Nemeth Code rules for the notation taught in this lesson. Section numbers are not itemized here; consult the Index of NEM2022.
+
+### Other sources used
+
+- BBUG3, "Making Math > Making Spatial Math": Set Up Spatial Math, Editing Math Number Lines, Editing Matrices, Using Math Templates, and Making Grids with Regular Text.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
+| NEM2022 Sec. X | *The Nemeth Braille Code for Mathematics and Science Notation* (2022). Braille Authority of North America (BANA). Section number. | Nemeth Code mathematics and science notation within UEB contexts. Replaces the 1972 Revision and its updates. |
+
+*Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
+
+### References
+
+- International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
+- Braille Authority of North America. (2022). *The Nemeth braille code for mathematics and science notation 2022*. Braille Authority of North America. https://brailleauthority.org/nemeth-code
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

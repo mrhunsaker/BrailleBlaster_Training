@@ -1,11 +1,11 @@
 # Lesson 53: Error Gallery
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 2 hours
-> - \*\*Prerequisites:\*\* [Lesson 33](33-what-makes-a-good-source.md), [Lesson 35](35-word-structure-with-styles.md), [Lesson 32](32-proofreading-and-quality-assurance.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 2 hours
+- **Prerequisites:** [Lesson 33](33-what-makes-a-good-source.md), [Lesson 35](35-word-structure-with-styles.md), [Lesson 32](32-proofreading-and-quality-assurance.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -24,7 +24,7 @@ By the end of this lesson you will be able to:
 Experienced transcribers do not make fewer mistakes because they are careful. They make fewer because they have **seen each mistake before**. They know what a dropped image looks like when the Braille View looks tidy, and what a Replace All does to a surname. This lesson is a gallery of those mistakes, sorted by category, with the cause and the fix for each.
 
 > [!NOTE]
-> \*\*About the tests in this lesson.\*\* Where this lesson says what BrailleBlaster does with a file, the statement comes from reading BrailleBlaster's conversion script and from running that script on the sample files with Pandoc 3.12.1, the version the program bundles. It has \*\*not\*\* been confirmed by opening the files in the application. Treat each as an expectation, check it in your own copy, and report differences.
+> **About the tests in this lesson.** Where this lesson says what BrailleBlaster does with a file, the statement comes from reading BrailleBlaster's conversion script and from running that script on the sample files with Pandoc 3.12.1, the version the program bundles. It has **not** been confirmed by opening the files in the application. Treat each as an expectation, check it in your own copy, and report differences.
 
 ---
 
@@ -221,5 +221,14 @@ Name the case (for example, A1) and the fix for each.
 
 ## Source Citations
 
-- The import cases (A1 to A12) were reproduced with BrailleBlaster's own conversion script, run with Pandoc 3.12.1. See [Lessons 33 to 40](33-what-makes-a-good-source.md).
-- The remaining cases summarize the lessons they link to, whose sources are listed there.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Other sources used
+
+- BrailleBlaster program source (conversion script bbx.lua and the Pandoc loader), read at commit 369176b, with conversion tests run on Pandoc 3.12.1, the version BrailleBlaster bundles.
+
+Import cases A1 to A12 were reproduced with BrailleBlaster's conversion script on Pandoc 3.12.1. The other cases summarize the lessons they link to.
+
+### References
+
+- **BBSRC.** American Printing House for the Blind. (n.d.). *BrailleBlaster* [Source code, read at commit 369176b]. GitHub. https://github.com/aphtech/brailleblaster

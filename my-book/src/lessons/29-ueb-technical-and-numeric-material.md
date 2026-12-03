@@ -1,11 +1,11 @@
 # Lesson 29: UEB Technical Material, Numeric Passages, and Other Codes
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 4: Specialized Content
-> - \*\*Suggested time:\*\* about 2 hours
-> - \*\*Prerequisites:\*\* [Lesson 7](07-math-translation-toggle.md), [Lesson 8](08-ascii-math-hub.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 4: Specialized Content
+- **Suggested time:** about 2 hours
+- **Prerequisites:** [Lesson 7](07-math-translation-toggle.md), [Lesson 8](08-ascii-math-hub.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -52,7 +52,7 @@ Go to **Settings > Translation Settings**. The default is **UEB**. The other opt
 The same tab lets you choose your **default math translation table**.
 
 > [!NOTE]
-> Choosing a code sets the \*default\*. You can still change the translation of individual selections ([Lesson 28](28-editing-the-translation.md)), but changing the whole document's code is a decision to make once, at the start. Click \*\*OK\*\* to apply it to this document, or \*\*Make Default\*\* to apply it to future documents too.
+> Choosing a code sets the *default*. You can still change the translation of individual selections ([Lesson 28](28-editing-the-translation.md)), but changing the whole document's code is a decision to make once, at the start. Click **OK** to apply it to this document, or **Make Default** to apply it to future documents too.
 
 ### Two ways to write math inside UEB
 
@@ -65,7 +65,7 @@ The same tab lets you choose your **default math translation table**.
 Both rely on the same first step, **Toggle Math Translation** (`Ctrl+M`), which marks the text as math and highlights it **bright pink** in the Print View. Both can be built with the **ASCII Math Hub** and the **Spatial Math Editor**.
 
 > [!WARNING]
-> \*\*Block\*\* and \*\*Inline\*\* work the same way in each family: \*Block\* puts the indicators on the line before and after the material, and \*Inline\* puts them directly before and after it, separated only by a space. But the indicators are \*\*different\*\*. Do not mix a Nemeth indicator into a UEB Technical document or the other way around.
+> **Block** and **Inline** work the same way in each family: *Block* puts the indicators on the line before and after the material, and *Inline* puts them directly before and after it, separated only by a space. But the indicators are **different**. Do not mix a Nemeth indicator into a UEB Technical document or the other way around.
 
 ### Numeric passages and series
 
@@ -164,5 +164,30 @@ Use a document set to your agency's math code.
 
 ## Source Citations
 
-- BrailleBlaster User Guide (the 3.x documentation), at [aphtech.github.io/brailleblaster-docs](https://aphtech.github.io/brailleblaster-docs/) and the source repository [github.com/aphtech/brailleblaster-docs](https://github.com/aphtech/brailleblaster-docs): "Setting Braille Translation" and "Making Math" (Editing Math, Add Nemeth Indicators, Add Numeric Passages, Add Numeric Spaces to a Series of Numbers, Get Math Help).
-- *The Rules of Unified English Braille* and *The Nemeth Braille Code for Mathematics and Science Notation*, for the rules behind the indicators.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **UEB3 Sec. 6.1–6.10** — Numeric Mode, including the numeric space (6.6).
+- **UEB3 Sec. 11.1–11.2** — Technical Material: Introduction; Signs of operation and comparison.
+- **UEB3 Sec. 14.1–14.3, 14.6** — Code Switching; Nemeth Code within UEB text.
+- **NEM2022 (general)** — Nemeth Code rules for the notation taught in this lesson. Section numbers are not itemized here; consult the Index of NEM2022.
+
+### Other sources used
+
+- BBUG3, "Setting Up Your Document > Setting Braille Translation" and "Making Math" (Add Nemeth Indicators, Add Numeric Passages, Add Numeric Spaces to a Series of Numbers, Get Math Help).
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
+| NEM2022 Sec. X | *The Nemeth Braille Code for Mathematics and Science Notation* (2022). Braille Authority of North America (BANA). Section number. | Nemeth Code mathematics and science notation within UEB contexts. Replaces the 1972 Revision and its updates. |
+
+*Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
+
+### References
+
+- International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
+- Braille Authority of North America. (2022). *The Nemeth braille code for mathematics and science notation 2022*. Braille Authority of North America. https://brailleauthority.org/nemeth-code
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

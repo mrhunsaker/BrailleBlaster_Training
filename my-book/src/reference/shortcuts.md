@@ -103,7 +103,7 @@ A **loadout** (see [Lesson 4](../lessons/04-layout-styles.md)) is a set of style
 | ---- | --------- | ------ |
 | Show, hide, or rearrange views | **View > Toggle Views** | [1](../lessons/01-navigating-the-interface.md) |
 | Breadcrumbs | **View > Toggle Views > Breadcrumbs** | [4](../lessons/04-layout-styles.md) |
-| Remove a container style | **Tools > Unwrap Element** | [4](../lessons/04-layout-styles.md) |
+| Remove a container style | Click the **CONTAINER** button in Breadcrumbs to highlight everything in it, then apply **Body Text** | [4](../lessons/04-layout-styles.md) |
 | Style levels | **Styles > Configure > Style Levels** | [4](../lessons/04-layout-styles.md) |
 | Math toolbar | **View > Toolbar > Math** | [7](../lessons/07-math-translation-toggle.md) |
 | Nemeth Block / Inline | **Math > Nemeth Block**, **Nemeth Inline** | [7](../lessons/07-math-translation-toggle.md) |

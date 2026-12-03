@@ -1,11 +1,11 @@
 # Lesson 35: Word: Building Structure with Styles
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 2 hr 30 min
-> - \*\*Prerequisites:\*\* [Lesson 33](33-what-makes-a-good-source.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 2 hr 30 min
+- **Prerequisites:** [Lesson 33](33-what-makes-a-good-source.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -18,7 +18,7 @@ By the end of this lesson you will be able to:
 - Export a clean `.docx`.
 
 > [!TIP]
-> \*\*Practice files:\*\* `word-01-well-structured.docx`, `word-02-flat-structure.docx`, and `word-05-braille-aware-styles.docx` in the [sample files](../samples/index.md).
+> **Practice files:** `word-01-well-structured.docx`, `word-02-flat-structure.docx`, and `word-05-braille-aware-styles.docx` in the [sample files](../samples/index.md).
 
 > [!CAUTION]
 > Do not make text look like a heading by changing its font size or boldness alone. Apply the actual semantic heading style; visual formatting is not reliable structure for navigation, conversion, or braille heading assignment.
@@ -36,7 +36,7 @@ Word is the most common source BrailleBlaster sees, and the one with the widest 
 Read **The Concept**, then keep the **shortcut tables** and the **inspection checklist** at hand. The practice uses the three sample files.
 
 > [!NOTE]
-> Shortcuts are for \*\*Word on Windows\*\*. The Mac versions differ in several places, and Word's menus change between releases. Where a Mac key is well established it is listed, and otherwise check Word's own keyboard shortcut list.
+> Shortcuts are for **Word on Windows**. The Mac versions differ in several places, and Word's menus change between releases. Where a Mac key is well established it is listed, and otherwise check Word's own keyboard shortcut list.
 
 ---
 
@@ -74,7 +74,7 @@ BrailleBlaster reads `.docx` files with Pandoc's *styles* option turned on. That
 | A **picture inside a line of text** | Kept, with its alt text |
 
 > [!IMPORTANT]
-> The last two rows are the dangerous ones. Set every picture to \*\*In Line with Text\*\*, put it in a paragraph with some text, and check the figure count after import.
+> The last two rows are the dangerous ones. Set every picture to **In Line with Text**, put it in a paragraph with some text, and check the figure count after import.
 
 ### Margin style names
 
@@ -206,6 +206,16 @@ Use the three Word files from the [sample files](../samples/index.md).
 
 ## Source Citations
 
-- The BrailleBlaster program source (the conversion script `bbx.lua` and the Pandoc loader), read at commit `369176b`, with the conversion tests run using Pandoc 3.12.1, the version BrailleBlaster bundles, including `bbx.lua`, the two Word filters, and the Word page-break handling.
-- Microsoft Support, *Keyboard shortcuts in Word*, at [support.microsoft.com](https://support.microsoft.com/).
-- Pandoc, *Pandoc User's Guide*, the *styles* extension and the `--track-changes` option, at [pandoc.org/MANUAL.html](https://pandoc.org/MANUAL.html).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Other sources used
+
+- BrailleBlaster program source (conversion script bbx.lua and the Pandoc loader), read at commit 369176b, with conversion tests run on Pandoc 3.12.1, the version BrailleBlaster bundles.
+- Microsoft, Keyboard shortcuts in Word.
+- Pandoc user's guide: the styles extension and the --track-changes option.
+
+### References
+
+- **BBSRC.** American Printing House for the Blind. (n.d.). *BrailleBlaster* [Source code, read at commit 369176b]. GitHub. https://github.com/aphtech/brailleblaster
+- Microsoft. (n.d.). *Keyboard shortcuts in Word*. Microsoft Support. https://support.microsoft.com/
+- MacFarlane, J. (n.d.). *Pandoc user's guide*. https://pandoc.org/MANUAL.html

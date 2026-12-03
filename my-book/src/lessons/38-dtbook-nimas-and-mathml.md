@@ -1,11 +1,11 @@
 # Lesson 38: DTBook, NIMAS, and MathML
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 2 hr 30 min
-> - \*\*Prerequisites:\*\* [Lesson 37](37-reading-xml.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 2 hr 30 min
+- **Prerequisites:** [Lesson 37](37-reading-xml.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -18,7 +18,7 @@ By the end of this lesson you will be able to:
 - Recognize the special classes BrailleBlaster adds to DTBook for plays, verse, and typeforms.
 
 > [!TIP]
-> \*\*Practice file:\*\* `nimas-style-sample.zip` (or `sample-dtbook.xml` and `sample-package.opf`) in the [sample files](../samples/index.md).
+> **Practice file:** `nimas-style-sample.zip` (or `sample-dtbook.xml` and `sample-package.opf`) in the [sample files](../samples/index.md).
 
 > [!WARNING]
 > Do not infer that a MathML expression is correct merely because its XML is valid. Confirm the mathematical meaning—especially scripts, fractions, roots, matrices, and operators—against the source image or authoritative source before transcription.
@@ -28,7 +28,7 @@ By the end of this lesson you will be able to:
 When a textbook arrives as a NIMAS file, you are not looking at a document so much as a *database of a book*: every heading, list, page number, sidebar, image, and equation is labeled by what it is. That is why NIMAS is the best source on the ladder in [Lesson 33](33-what-makes-a-good-source.md). It is also why you must be able to read its labels. A missing `pagenum`, an image without alt text, or an equation stored as a picture will not announce itself.
 
 > [!NOTE]
-> \*\*About the tests in this lesson.\*\* Where this lesson says what BrailleBlaster does with a file, the statement comes from reading BrailleBlaster's conversion script and from running that script on the sample files with Pandoc 3.12.1, the version the program bundles. It has \*\*not\*\* been confirmed by opening the files in the application. Treat each as an expectation, check it in your own copy, and report differences.
+> **About the tests in this lesson.** Where this lesson says what BrailleBlaster does with a file, the statement comes from reading BrailleBlaster's conversion script and from running that script on the sample files with Pandoc 3.12.1, the version the program bundles. It has **not** been confirmed by opening the files in the application. Treat each as an expectation, check it in your own copy, and report differences.
 
 ---
 
@@ -96,7 +96,7 @@ This table comes from BrailleBlaster's own mapping file, `nimas.parserMap.xml`. 
 | `p` | Body Text |
 
 > [!IMPORTANT]
-> BrailleBlaster picks the heading style from the \*\*`h` number\*\*, not from how deeply the `level` is nested. A `level3` that begins with an `h2` is a Cell 5 heading. Compare the two when a heading looks wrong.
+> BrailleBlaster picks the heading style from the **`h` number**, not from how deeply the `level` is nested. A `level3` that begins with an `h2` is a Cell 5 heading. Compare the two when a heading looks wrong.
 
 ### Lists, definitions, and tables
 
@@ -257,8 +257,20 @@ Use `sample-dtbook.xml` and `sample-package.opf`.
 
 ## Source Citations
 
-- The BrailleBlaster program source: the NIMAS mapping file `nimas.parserMap.xml` and the NIMAS zip loader, read at commit `369176b`. MathML structures were produced with Pandoc 3.12.1.
-- DAISY Consortium, *ANSI/NISO Z39.86 (DTBook)*, at [daisy.org](https://daisy.org/).
-- *National Instructional Materials Accessibility Standard (NIMAS)*, the Center for Accessible Technology in Education (CAST) and the NIMAC, at [nimac.us](https://www.nimac.us/).
-- World Wide Web Consortium, *Mathematical Markup Language (MathML)*, at [w3.org/TR/MathML3](https://www.w3.org/TR/MathML3/).
-- [Policy and Standards Background](../reference/policy-background.md).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Other sources used
+
+- BrailleBlaster program source (conversion script bbx.lua and the Pandoc loader), read at commit 369176b, with conversion tests run on Pandoc 3.12.1, the version BrailleBlaster bundles.
+- ANSI/NISO Z39.86 (DTBook).
+- NIMAS, as maintained through NIMAC.
+- W3C, MathML 3.0.
+- Policy and Standards Background.
+
+### References
+
+- **BBSRC.** American Printing House for the Blind. (n.d.). *BrailleBlaster* [Source code, read at commit 369176b]. GitHub. https://github.com/aphtech/brailleblaster
+- DAISY Consortium. (n.d.). *ANSI/NISO Z39.86 (DTBook)*. DAISY Consortium. https://daisy.org/
+- National Instructional Materials Access Center. (n.d.). *National Instructional Materials Accessibility Standard (NIMAS)*. https://www.nimac.us/
+- World Wide Web Consortium. (2014). *Mathematical markup language (MathML) version 3.0* (2nd ed.). World Wide Web Consortium. https://www.w3.org/TR/MathML3/
+- Course document: *Policy and Standards Background* (../reference/policy-background.md).

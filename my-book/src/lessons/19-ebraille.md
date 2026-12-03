@@ -1,11 +1,11 @@
 # Lesson 19: The eBraille Format
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 2: Advanced Lessons
-> - \*\*Suggested time:\*\* about 60 minutes
-> - \*\*Prerequisites:\*\* [Lesson 13](13-paper-size-and-embossers.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 2: Advanced Lessons
+- **Suggested time:** about 60 minutes
+- **Prerequisites:** [Lesson 13](13-paper-size-and-embossers.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Say why eBraille supplements and does not replace embossed braille.
 
 > [!NOTE]
-> \*\*Background:\*\* see [Policy and Standards Background](../reference/policy-background.md) for where eBraille and NIMAS fit in the wider standards picture.
+> **Background:** see [Policy and Standards Background](../reference/policy-background.md) for where eBraille and NIMAS fit in the wider standards picture.
 
 > [!IMPORTANT]
 > Do not describe eBraille as a digital replacement for every braille format or as a guarantee of accessibility. It is a structured, reflowable braille publication format; the receiving reader, software, and delivery requirements still determine whether it is suitable.
@@ -35,7 +35,7 @@ For decades the end product of braille transcription has been the **BRF** (Brail
 This is mostly a **concept lesson**, with one short hands-on section that is optional. Read the sections, work through the three exercises at the end, and check your answers against the key.
 
 > [!NOTE]
-> eBraille is new and still being adopted. BrailleBlaster has an eBraille exporter, but in the current 3.x source it is an \*\*experimental\*\* feature that is hidden from the normal menus. The section "Making an eBraille file with BrailleBlaster" explains how to reach it. The concepts do not depend on any menu.
+> eBraille is new and still being adopted. BrailleBlaster has an eBraille exporter, but in the current 3.x source it is an **experimental** feature that is hidden from the normal menus. The section "Making an eBraille file with BrailleBlaster" explains how to reach it. The concepts do not depend on any menu.
 
 ---
 
@@ -158,12 +158,24 @@ If you can obtain a sample `.ebrl` file (see the DAISY eBraille page in the sour
 
 ---
 
-## Source Citations
-
-- The DAISY Consortium, *eBraille 1.0* specification, at [daisy.github.io/ebraille/published/1.0/](https://daisy.github.io/ebraille/published/1.0/). It is the source for the EPUB 3 compatibility, the `.ebrl` extension, and the packaging rules.
-- The DAISY Consortium, [eBraille standard overview](https://daisy.org/activities/standards/ebraille/). It is the source for release timing and the reflow description.
-- American Printing House for the Blind, [Meet eBraille](https://www.aph.org/meet-ebraille/). It is the source for the development partnership.
-
 ## Additional course reference
 
 The [legacy eBraille export note](../BrailleBlaster/Ebraille_Export.md) is retained as a navigation aid; this lesson and the current DAISY eBraille specification are the maintained references.
+
+---
+
+## Source Citations
+
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Other sources used
+
+- DAISY Consortium, eBraille 1.0: EPUB 3 compatibility and the .ebrl extension.
+- DAISY eBraille overview: release timing and the reflow description.
+- APH, Meet eBraille: the development partnership.
+
+### References
+
+- DAISY Consortium. (n.d.). *eBraille 1.0*. DAISY Consortium. https://daisy.github.io/ebraille/published/1.0/
+- DAISY Consortium. (n.d.). *eBraille standard overview*. DAISY Consortium. https://daisy.org/activities/standards/ebraille/
+- American Printing House for the Blind. (n.d.). *Meet eBraille*. American Printing House for the Blind. https://www.aph.org/meet-ebraille/

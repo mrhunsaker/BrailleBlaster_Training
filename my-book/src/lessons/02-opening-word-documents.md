@@ -1,11 +1,11 @@
 # Lesson 2: Opening and Converting Word Documents
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 1: Universal Lessons
-> - \*\*Suggested time:\*\* about 3 hours
-> - \*\*Prerequisites:\*\* [Lesson 1](01-navigating-the-interface.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 1: Universal Lessons
+- **Suggested time:** about 3 hours
+- **Prerequisites:** [Lesson 1](01-navigating-the-interface.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -17,10 +17,10 @@ By the end of this lesson you will be able to:
 - Decide when converting a file outside BrailleBlaster is worth the extra layer of interpretation.
 
 > [!NOTE]
-> \*\*Handbook:\*\* [Lesson 33](33-what-makes-a-good-source.md) ranks sources and lists the ten import-safety rules, and [Lesson 35](35-word-structure-with-styles.md) shows how to inspect and build a Word file. \*\*Two things in Word files are lost silently on import:\*\* a picture alone in its paragraph (with its caption), and the document title if it uses the \*Title\* style. Check both.
+> **Handbook:** [Lesson 33](33-what-makes-a-good-source.md) ranks sources and lists the ten import-safety rules, and [Lesson 35](35-word-structure-with-styles.md) shows how to inspect and build a Word file. **Two things in Word files are lost silently on import:** a picture alone in its paragraph (with its caption), and the document title if it uses the *Title* style. Check both.
 
 > [!TIP]
-> \*\*More practice:\*\* four real Word files in the [sample files](../samples/index.md), and [Lab 1: Rescue a Poorly Formatted Word Document](../labs/lab-1-rescue-word-document.md), which teaches the Three-Pass Method.
+> **More practice:** four real Word files in the [sample files](../samples/index.md), and [Lab 1: Rescue a Poorly Formatted Word Document](../labs/lab-1-rescue-word-document.md), which teaches the Three-Pass Method.
 
 > [!WARNING]
 > Do not treat a successful import as proof of a complete transcription. Compare the imported document with the source, especially pictures and captions, title metadata, tables, equations, footnotes, and page breaks; missing content may not produce an error message.
@@ -210,73 +210,72 @@ Requires the most checking. Headings and lists should be verified as structural 
 
 ---
 
-## Source Citations
+## Integrated practice: Judging Word Files Before and After Import
 
-- BrailleBlaster User Guide, at [brailleblaster.org/docs/manual/manual.php](https://brailleblaster.org/docs/manual/manual.php): "Opening Files" and "Pasting Text" (supported file types; pasted text arrives as Body Text), and "Formatting Styles."
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html).
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
 
----
-
-## Integrated practice: Opening and Converting Word Documents
+Three new Word files are described below. For each, decide what to accept provisionally and what to check deliberately after import.
 
 ### Practice Document
 
-#### Scenario 1 — straightforward DOCX
-
 ```text
-The Word file contains:
-- Title: "Weather and Climate"
-- Heading 1: "Weather"
-- Heading 2: "Temperature"
-- A three-item bulleted list
-- One paragraph in italics for emphasis
-- No tables or equations
-```
+File A: "Field Trip Permission Form"
+- Title in Word's Title style
+- Heading 1: "Trip Details", Heading 1: "Safety Rules"
+- A numbered list of five rules (created with Word's numbering)
+- One word in bold in each rule
 
-#### Scenario 2 — visually formatted but structurally weak DOCX
+File B: "Lab Report Draft"
+- Title typed in 20-point bold, centered
+- Section names typed in 14-point bold, no styles applied
+- Bullets typed as the character "o" followed by two spaces
+- A table made of tabs and spaces to line up three columns
+- Page numbers typed by hand at the bottom of each page
 
-```text
-The Word file contains:
-- A 24-point bold line used as the title
-- A 16-point bold line used as a section heading
-- Five spaces before every list item (tab button is never pressed so the default list formatting in word is never triggered)
-- Blank paragraphs inserted between every paragraph
-- A footer containing the page number
-- A two-column table
-```
-
-#### Scenario 3 — mixed instructional content
-
-```text
-The Word file contains:
+File C: "Geometry Worksheet"
 - Three heading levels
-- A nested list
-- A fraction written as a Word equation object
-- A photograph with a caption
-- A running header
-- Print page numbers in the footer
+- Two Word equation objects (a fraction and a square root)
+- A diagram pasted as a picture with no alternative text
+- A header with the course name
 ```
 
-For each scenario, decide which parts should be accepted provisionally and which parts require deliberate checking after import.
+### Tasks
 
----
+1. Rank the files from least to most checking required.
+2. For File B, list four problems and say how you would correct each one.
+3. For File C, name the two items that cannot be accepted on trust.
+4. State the one-sentence rule for the order of work.
 
 ### Answer Key
 
-#### Scenario 1
-
-Mostly straightforward. Verify the heading styles, list style, and italic emphasis in BrailleBlaster. The absence of complex structures does not eliminate the need to check Braille View.
-
-#### Scenario 2
-
-Requires substantial cleanup. Font size and bold can help identify headings, but they are not themselves the braille heading styles. Spaces and blank paragraphs should not be treated as the final braille formatting. The table and footer require separate verification.
-
-#### Scenario 3
-
-Requires the most checking. Headings and lists should be verified as structural elements. The equation should be checked as math rather than assumed correct because it arrived from Word. The photograph needs appropriate image handling, and the running header/page-number information must be distinguished from ordinary body text.
-
-#### Core principle
-
-**Open first; inspect second; format third.** Do not use the apparent success of the import as proof that the braille structure is correct.
+1. A, then C, then B is defensible only if you justify it. Usually **A** (real styles and a real list) needs least, **B** needs the most cleanup because it uses visual imitation of structure, and **C** needs careful checking of math and the image.
+2. Title and sections: apply real heading styles in BrailleBlaster instead of relying on font size. Typed "o" bullets: delete the characters and apply a List style. Tab-aligned table: rebuild it in the Table Editor. Typed page numbers: remove them and use BrailleBlaster page numbering.
+3. The **equations** (verify them as math in both views) and the **picture** (it needs a description or a tactile decision).
+4. **Open first; inspect second; format third.**
 
 ---
+
+## Source Citations
+
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 4.1** — Headings: Fundamentals. Why heading styles, not font size, carry structure.
+- **BF2016 Sec. 8.1** — Lists: Fundamentals.
+- **BF2016 Sec. 1.8, 1.11** — Titles and Running Heads; Print Page Numbers. Items to check after a Word import.
+
+### Other sources used
+
+- BBUG3, "Basic File Operations > Opening Files," "Creating Files > Pasting Text" (pasted text arrives as Body Text with 3-1 margins), and "Other Editing Tools and Features > Formatting Styles."
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

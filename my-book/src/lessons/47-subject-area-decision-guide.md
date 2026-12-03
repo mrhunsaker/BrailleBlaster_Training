@@ -1,11 +1,11 @@
 # Lesson 47: Subject-Area Decision Guide
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 2 hours
-> - \*\*Prerequisites:\*\* [Lesson 22](22-transcribers-notes.md), [Lesson 25](25-tables.md), [Lesson 27](27-images-and-tactile-graphics.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 2 hours
+- **Prerequisites:** [Lesson 22](22-transcribers-notes.md), [Lesson 25](25-tables.md), [Lesson 27](27-images-and-tactile-graphics.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -34,7 +34,7 @@ This lesson is a **decision guide**: for each subject, the questions to ask, the
 Find the subject you are working on, read its **questions**, and ask them **before** you start. Keep the answers on the job ticket ([Lesson 48](48-job-intake-and-the-agency-style-sheet.md)). The practice gives you six jobs to size up.
 
 > [!IMPORTANT]
-> Most of the decisions in this lesson belong to the \*\*student's team\*\*, not to the transcriber: which math code the student reads, whether text is contracted, how much description is wanted. Ask. Do not assume.
+> Most of the decisions in this lesson belong to the **student's team**, not to the transcriber: which math code the student reads, whether text is contracted, how much description is wanted. Ask. Do not assume.
 
 ---
 
@@ -142,7 +142,7 @@ Early literacy textbooks have **their own formatting guidelines**: BANA publishe
 | Are there **answer keys** that must match? | The transcription of the item and the key must agree |
 
 > [!WARNING]
-> \*\*Secure test materials\*\* carry confidentiality rules. Do not share, post, or keep a copy outside the agency's procedures. See [Lesson 49](49-file-management-and-student-privacy.md).
+> **Secure test materials** carry confidentiality rules. Do not share, post, or keep a copy outside the agency's procedures. See [Lesson 49](49-file-management-and-student-privacy.md).
 
 ---
 
@@ -195,6 +195,35 @@ For each job, list the first three questions you would ask, the features to expe
 
 ## Source Citations
 
-- BrailleBlaster User Guide (the 3.x documentation), at [aphtech.github.io/brailleblaster-docs](https://aphtech.github.io/brailleblaster-docs/): "Setting Braille Translation" (the available codes) and "Making Math."
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html), and *The Rules of Unified English Braille* and the *Nemeth Braille Code* for the rules in each subject.
-- Braille Authority of North America, *Guidelines and Standards for Transcribing Early Literacy Textbooks*, listed at [pathstoliteracy.org](https://www.pathstoliteracy.org/guidelines-and-standards-transcribing-early-literacy-textbooks/).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 1.2–1.3** — Technical and Specialized Materials; Partially Technical Works.
+- **BF2016 Sec. 10.1** — Exercise Material: Fundamentals.
+- **UEB3 Sec. 13.1** — Foreign Language: determining what is foreign.
+- **UEB3 Sec. 14.6** — Nemeth Code within UEB Text.
+- **NEM2022 (general)** — Nemeth Code rules for the notation taught in this lesson. Section numbers are not itemized here; consult the Index of NEM2022.
+
+### Other sources used
+
+- BBUG3, "Setting Braille Translation" (the available codes) and "Making Math."
+- BANA, Guidelines and standards for transcribing early literacy textbooks.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+| UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
+| NEM2022 Sec. X | *The Nemeth Braille Code for Mathematics and Science Notation* (2022). Braille Authority of North America (BANA). Section number. | Nemeth Code mathematics and science notation within UEB contexts. Replaces the 1972 Revision and its updates. |
+
+*Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
+- Braille Authority of North America. (2022). *The Nemeth braille code for mathematics and science notation 2022*. Braille Authority of North America. https://brailleauthority.org/nemeth-code
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- Braille Authority of North America. (n.d.). *Guidelines and standards for transcribing early literacy textbooks*. Braille Authority of North America. https://www.pathstoliteracy.org/guidelines-and-standards-transcribing-early-literacy-textbooks/

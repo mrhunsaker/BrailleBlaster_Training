@@ -1,11 +1,11 @@
 # Lesson 11: Using the Contraction Relaxer
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 1: Universal Lessons
-> - \*\*Suggested time:\*\* about 2 hours
-> - \*\*Prerequisites:\*\* [Lesson 1](01-navigating-the-interface.md), [Lesson 3](03-typeface-emphasis.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 1: Universal Lessons
+- **Suggested time:** about 2 hours
+- **Prerequisites:** [Lesson 1](01-navigating-the-interface.md), [Lesson 3](03-typeface-emphasis.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -18,7 +18,7 @@ By the end of this lesson you will be able to:
 - Apply a teacher decision rule and document which unit you chose and why.
 
 > [!TIP]
-> \*\*More practice:\*\* [Lab 7: Choosing the Right Translation Control](../labs/lab-7-relaxation-plan.md) and the [Translation Control Plan job aid](../reference/job-aids.md).
+> **More practice:** [Lab 7: Choosing the Right Translation Control](../labs/lab-7-relaxation-plan.md) and the [Translation Control Plan job aid](../reference/job-aids.md).
 
 > [!IMPORTANT]
 > The correct contraction setting is not determined by the transcriber's preference or by a learner's age. Confirm the student's current instructional level and the team's decision; record the setting and reassess it when the student's reading goals change.
@@ -272,152 +272,60 @@ The best answer is not "use fewer contractions." The best answer is **"use the c
 
 ---
 
-## Source Citations
+## Integrated practice: Choosing a Relaxer Unit
 
-- National Federation of the Blind, *Instruction Manual for Braille Transcribing — UEB Edition, 2015*, available from the NFB Braille Transcribing resources page.
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
 
----
+Decide the Contraction Relaxer unit and any selection-level tool for each case.
 
-## Integrated practice: Contraction Relaxer
-
-### The Old, Hard Manual way
-
-For this example, I am going to manually apply the contraction for "day" into the following block of text. 
-
-``` 
-Today is the greatest day I've ever known.
-```
-
-For the sake of simplicity and argument, I am going to go into the **Tools > Contraction Relaxer** Menu and selecting "Uncontracted (Grade 1)".
-
-To manually swap out the letter d, a, and y with a dot 5 followed by the letter "d", I do the following. 
-- Press `CTRL+F` or go to **Edit > Find and Replace** to open the find and replace dialog. 
-- In **Find** I will type "day" without the quotation marks. 
-- In **Replace With** I will type ASCII braille for dot5 followed by the letter "d". This is `"d`
-- I will then click the **Formatting** button next to **Replace With**
-- In the **Replace Formatting** menu that pops up, I will click the dropdown menu next to **Text Attributes** and select **No Translate**
-- Press the **Add** button next to the dropdown Menu 
-- When I press **Replace All**, every incidence of "day" is replaced with the initial letter contraction for day. 
-
-In essence, this manual process does the same thing as selecting every incidence of "day" in the print view and hitting `CTRL+D` or **Tools > Change Translation > Direct**, which returns the now highlighted text as ASCII braille equivalent rather than the UEB Translation.
-
-This is a laborious process, but it is the way a lot of us have had to relax contractions in the past. The Contraction Relaxer dialog provides us a more user friendly tool to accomplish this. But it is important to know the old way, as it gives the finest level of granularity for any students learning contractions in a nonstandard order. 
-
-#### CHALLENGE
-
-Paste the following into the print view. Then go to **Tools > Change Translation > Uncontracted**, select the entire text and press `CTRL+SHIFT+T`, or go to **Tools > Contraction Relaxer > Uncontracted (Grade 1)**. 
-```
-today forever forefather here knows landlord motherlode namely honest party questions bright wholesome primetime underground workout younger therefore characteristic throughout whereafter bought
-```
-Practice using the find and replace menu to translate the dot 5 initial letter contractions embedded in the pasted words. It feels odd at first, but with practice the process comes to feel more natural. 
-
-### Worked Demonstration using Contraction Relaxer (small, fully correct)
-
-```
-The teacher will help the child read the book before the class begins.
-```
-
-Suppose the student's current instructional target includes ordinary alphabetic words but not the contraction patterns represented by every possible UEB contraction.
-
-A teacher-facing workflow is:
-
-- Translate the passage in contracted UEB.
-- Open **Tools > Contraction Relaxer**.
-- Review the available contraction choices rather than guessing which contractions occur.
-- Select only the contraction unit(s) the student has not yet been taught.
-- Apply the change.
-- Inspect the Braille View and read the passage as the student will encounter it.
-- If the passage still contains a contraction that is outside the student's taught set, return to the relaxer and adjust the selected unit(s).
-- Save the differentiated instructional version separately from the master document when the materials need to be reused at different instructional levels.
-
-The important distinction is between **"uncontracted"** and **"selectively relaxed."** The latter preserves more of the normal UEB reading environment while reducing the specific contraction burden.
-
----
-
-### Practice Document: "Herbert and the Magic Eggs"
-
-#### Practice instructions
-
-Copy the passage below into BrailleBlaster.
-
-For each round, use the Contraction Relaxer to create a different instructional version:
-
-- **Round 1 — Full contracted UEB:** make no contraction-relaxation changes.
-- **Round 2 — Beginning-reader differentiation:** relax the contraction units that your student has not yet been taught. Record the units you selected.
-- **Round 3 — Targeted review:** choose one contraction unit that appears repeatedly in the passage and relax it so the student can read the surrounding vocabulary without that contraction.
-- **Round 4 — Restore and compare:** restore the original contracted translation and compare the Braille View with Round 3.
-
-Do not manually retype words to remove contractions. The exercise is specifically about using the translation control.
-
-#### Practice Story
+### Practice Document
 
 ```text
-Herbert and the Magic Eggs
-a UEB braille story by Erin Jepsen
-Moscow, Idaho
-
-Once upon a time, there was a young mouse whose name was Herbert. One day, Herbert, who always thought about wanting to go off by himself for the afternoon, declared that today would be different. According to Herbert, he needed to be quick to get across the road to his favorite hiding spot. Rather than risking all the people driving along the highway, he had a brilliant idea. He decided to tunnel beneath the road in order to reach the place where his friend would meet him. She called herself Spirit Stella, and she was Herbert’s best friend.
-
-When they played together, as children do, they imagined all sorts of strange sounds, deceiving themselves into believing that beyond the distant mountains, a voice said, “Lord Herbert, you are just a little bit behind your part in receiving quite enough questions. Your knowledge is not already so great that you cannot arrive between the hills to the magic castle!”
-
-Herbert immediately sat down beside Stella, but before he could begin to cry, she said, “You know, Herbert, you are still a child. Your mother will work with you every day so you receive everything you need to reach the castle: science, either geography or geometry; also, although they should teach beyond the letters that seem useless, they do know as much as myself about so many other things! Don’t deceive yourself, Herbert, you’re already almost through those subjects that you need for your quest.”
-
-Herbert (against his conscience) replied to Stella, “It’s useless. My father was even declaring, ‘my son can do no good unless he reaches the castle, collects the magic eggs, and does the rejoicing dance tomorrow.’ So, I will have to go out tonight into the world. This is the only right way that the magic will renew itself. Perhaps you would come with me?”
-
-“I’d like that, Herbert,” said Stella, after some thought. We should do whatever is necessary, and afterward, we’ll come altogether again from the wonderful castle to your house, although by the time we arrive under the cover of darkness, neither of us will be able to see; we’ll be so blind we must find our way by braille!
-
-“Shall we depart, then?” asked Herbert, and Stella nodded. This is the way their path led: first, below the forest, under tall trees, then above these crazy large boulders such as did not even have a name. Stella herself, because she had more words than Herbert, could conceive of a compliment to be paid to the boulders, but Herbert, was only perceiving the rumble in his tummy.
-
-“We need a ration given to us,” he complained. “One which we ourselves can affect to eat as we walk. That would at least accomplish its purpose here.”
-
-Stella replied to him, “It’s a pity your character is so weak that you’re thinking more about your stomach than conceiving a name for these rocks! One should tell oneself, or maybe thyself that it’s no illusion we were here—wait!”
-
-“What?” asked a bewildered Herbert.
-
-“I perceive that these enormous rocks, which you would have passed, are really our castle! We have arrived!”
-
-“Oh, let’s rejoice!” bubbled Herbert. “You get the magic eggs, and I’ll get some eggs for eating.”
-
-So they did and ran joyfully back home to Herbert’s dad with the magic eggs.
-
-The end.
+1. Marcus has learned alphabetic wordsigns and strong wordsigns but not yet groupsigns.
+2. A worksheet word, "tomorrow", should be uncontracted for one lesson only.
+3. A web address must appear exactly as typed.
+4. A teacher wants the whole document at the level the student has completed.
 ```
 
----
+### Tasks
+
+1. Which tool and setting fit each case?
+2. Why must you choose the last unit taught and not the units to switch off?
+3. What do you record for a hand-off?
 
 ### Answer Key
 
-#### Round 1
-
-**Full contracted UEB** — no contraction units are deliberately relaxed. The purpose is to establish the baseline against which the instructional versions can be compared.
-
-#### Round 2
-
-**Fully uncontracted UEB** — all contraction units are deliberately relaxed. The purpose is to establish the no-conraction baseline against which the instructional versions can be compared.
-
-#### Round 3
-
-There is no single correct list of relaxed units without knowing the student's instructional history. A defensible teacher record should identify:
-
-- the contraction unit(s) selected;
-- why those units are outside the student's current taught set;
-- whether the choice applies to the whole passage or only to a lesson;
-- whether the resulting text was checked in Braille View.
-
-#### Round 4
-
-Choose a contraction unit that is visibly frequent in the passage. A strong practice choice is one whose relaxation changes many words, because the teacher can then compare the instructional effect quickly. The answer is correct when the selected contraction unit is the only intended variable and the surrounding text remains unchanged.
-
-#### Round 5
-
-Restoring contracted UEB should return the document to the baseline translation. If it does not, inspect the Contraction Relaxer selections and confirm that the document's translation profile has not also been changed.
-
-#### Teacher decision rule
-
-The best answer is not "use fewer contractions." The best answer is **"use the contractions that match the learner's current instructional target."** The NFB training materials establish the UEB contraction system; the current BrailleBlaster feature provides a practical way to differentiate a text without abandoning contracted UEB altogether.
+1. (1) Relaxer set to the last unit taught, the strong wordsigns. (2) **Uncontracted** (`Ctrl+Shift+T`) on that word. (3) **Direct** translation (`Ctrl+D`) or No Translate. (4) Relaxer at the last completed unit.
+2. The Relaxer is cumulative: it allows contractions up to and including the chosen unit.
+3. The unit chosen and the reason for choosing it.
 
 ---
 
-### Source Citations
+## Source Citations
 
-- National Federation of the Blind, *Instruction Manual for Braille Transcribing — UEB Edition, 2015*, available from the NFB Braille Transcribing resources page.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **UEB3 Sec. 2.5** — Grades of braille: uncontracted and contracted.
+- **UEB3 Sec. 10.1–10.9** — Contractions taught in sequence: alphabetic wordsigns through shortforms.
+- **NFB-LIT (general)** — Contraction teaching order. Lesson numbers are not itemized here.
+
+### Other sources used
+
+- BBUG3, "Modifying the Braille Translation > Changing the Text Translation" (Uncontracted, Ctrl+Shift+T; Direct, Ctrl+D) and "Setting Up Your Document > Setting Braille Translation."
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
+| NFB-LIT Lesson N | *Instruction Manual for Braille Transcribing: UEB Edition*. National Federation of the Blind (NFB). Lesson number. | Practical training reference for literary transcribing. Secondary to the standards above. |
+
+*Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
+
+### References
+
+- International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
+- National Federation of the Blind. (2015). *Instruction manual for braille transcribing: UEB edition*. National Federation of the Blind. https://nfb.org/programs-services/braille-certification/literary-braille-transcribing
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

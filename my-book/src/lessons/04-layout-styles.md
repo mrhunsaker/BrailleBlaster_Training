@@ -1,11 +1,11 @@
 # Lesson 4: Applying Layout Styles
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 1: Universal Lessons
-> - \*\*Suggested time:\*\* about 2 hr 30 min
-> - \*\*Prerequisites:\*\* [Lesson 1](01-navigating-the-interface.md), [Lesson 3](03-typeface-emphasis.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 1: Universal Lessons
+- **Suggested time:** about 2 hr 30 min
+- **Prerequisites:** [Lesson 1](01-navigating-the-interface.md), [Lesson 3](03-typeface-emphasis.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -14,11 +14,11 @@ By the end of this lesson you will be able to:
 - Explain the difference between emphasis (character level) and styles (block level).
 - Apply the core style families: Body Text, headings, lists, and block or box styles.
 - Read the Breadcrumbs bar to see every style wrapping the text at the cursor.
-- Use Repeat Last Style and Unwrap Element to work faster and recover from mistakes.
+- Use Repeat Last Style to work faster, and select a whole container in Breadcrumbs to convert it back to Body Text when you need to recover from a mistake.
 - Say why you choose what a block of text *is* instead of typing margins by hand.
 
 > [!TIP]
-> \*\*More practice:\*\* the style items in the [Drill Bank](../reference/drill-bank.md#b-styles-headings-and-lists-lessons-4-to-6) and the [Style Map job aid](../reference/job-aids.md).
+> **More practice:** the style items in the [Drill Bank](../reference/drill-bank.md#b-styles-headings-and-lists-lessons-4-to-6) and the [Style Map job aid](../reference/job-aids.md).
 
 > [!CAUTION]
 > Do not create layout by typing spaces, tabs, or repeated blank lines. These are fragile visual imitations, not structural styles, and they can fail when text wraps, page geometry changes, or the document is translated.
@@ -80,13 +80,13 @@ Containers are invisible in the Print View. They only show up in the **Breadcrum
 1. Place the cursor in the next element.
 2. Go to **Styles > Repeat Last Style** or press `Ctrl+R`.
 
-**Remove a container style** without replacing it with another one:
+**Remove a container style** and return its contents to plain text. The Unwrap Element command no longer exists, so you do this by selecting the container and converting it back to Body Text:
 
 1. With Breadcrumbs visible, click on the element you want to affect.
-2. Click the container button for that element in Breadcrumbs to select it.
-3. Go to **Tools > Unwrap Element**.
+2. Click the **CONTAINER** button for that element in Breadcrumbs. This highlights everything inside the container at once.
+3. With everything still highlighted, go to **Styles** and apply **Body Text**.
 
-Unwrap Element removes List, Poetic Stanza, Box, Full Box, and Prose styles and returns the text to Body Text with 3-1 margins. If Unwrap Element is greyed out, the current selection is not one of those container styles. Apply a different style directly instead.
+Converting the selected container to Body Text removes the List, Poetic Stanza, Box, Full Box, or Prose wrapper and returns the text to Body Text with 3-1 margins. If Breadcrumbs shows no **CONTAINER** entry for the cursor position, the text is not inside a container style. Apply the style you want directly instead.
 
 **Change how many style levels you see.** Some styles, such as headings and lists, have numbered levels. BrailleBlaster shows five by default but supports up to eight. Go to **Styles > Configure > Style Levels** and choose the number that fits the document. A heavily nested textbook chapter may need more than the default five.
 
@@ -146,7 +146,7 @@ Key idea: The sun supplies the energy that drives every stage of the cycle.
 3. Apply a List style to the three list items. Apply it to the first, then use Repeat Last Style on the other two.
 4. Apply a Box style to the "Key idea" sentence.
 5. With Breadcrumbs on, place the cursor at three points and write down the full trail you see at each: (a) in the chapter title, (b) in "Condensation," (c) in the "Key idea" sentence.
-6. Select the list container in Breadcrumbs and use **Tools > Unwrap Element**. Describe what happens to the three items. Then undo it.
+6. Click the list's **CONTAINER** button in Breadcrumbs so that all three items are highlighted, then apply **Body Text**. Describe what happens to the three items. Then undo it.
 
 ### Answer Key
 
@@ -155,7 +155,7 @@ Key idea: The sun supplies the energy that drives every stage of the cycle.
 3. All three items sit in one **List** container. After you style the first, Repeat Last Style (`Ctrl+R`) styles the next two in one keystroke each.
 4. The "Key idea" sentence takes a Box style and sits inside a **Box** container.
 5. Expect (a) a heading style with no container, (b) the **CONTAINER** list entry first, then the specific list item style, and (c) the **CONTAINER** box entry first, then the box's content style. The exact wording of each entry depends on your version. What matters is that the container appears first, which shows structure that the Print View never displays.
-6. After **Unwrap Element**, the three items return to Body Text with 3-1 margins. They are no longer a list. This confirms that Unwrap Element is the quick way back to plain text from any container style.
+6. After you apply **Body Text** to the selected container, the three items return to Body Text with 3-1 margins. They are no longer a list. This confirms that selecting the container and applying Body Text is the quick way back to plain text from any container style.
 
 **A note on judgment.** The box in this passage is a plain sentence. A transcriber would first ask whether the print really sets the text off, and whether the reader needs to know that. If the box were purely decorative, plain Body Text could be the better choice. Styles describe structure, not decoration. See [Lesson 18](18-advanced-formatting.md).
 
@@ -166,7 +166,7 @@ Key idea: The sun supplies the energy that drives every stage of the cycle.
 - Styles control paragraph-level layout (margins, spacing, page-break behavior). Emphasis controls character-level typeform.
 - Styles are contextual and BANA-compliant. You choose *what the text is*, and BrailleBlaster works out the correct margins.
 - Breadcrumbs show every style wrapping the current text, with container-level styles (List, Poetry, Box) called out explicitly.
-- **Tools > Unwrap Element** is the fast path back to plain Body Text from any container style.
+- Clicking the **CONTAINER** button in Breadcrumbs highlights everything in the container. Applying **Body Text** then converts it back to plain text.
 - Repeat Last Style (`Ctrl+R`) is the efficient way to format long runs of parallel material.
 - Ask whether the print is doing something structural before reaching for a List or Box style. A run of short sentences that merely *look* list-like is not a list.
 
@@ -174,5 +174,29 @@ Key idea: The sun supplies the energy that drives every stage of the cycle.
 
 ## Source Citations
 
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, available at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html). It is the standard behind BrailleBlaster's styles.
-- BrailleBlaster User Guide, sections on Styles, the Style View, and Breadcrumbs, at [brailleblaster.org/docs](https://brailleblaster.org/docs).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 1.9** — Paragraph Format.
+- **BF2016 Sec. 4.1** — Headings: Fundamentals.
+- **BF2016 Sec. 7.1, 7.3** — Boxed Material: Fundamentals; Boxes.
+- **BF2016 Sec. 8.1** — Lists: Fundamentals.
+- **BF2016 Sec. 13.3** — Poetry in Stanza or Verse Form.
+
+### Other sources used
+
+- BBUG3, "Formatting Styles": Viewing Applied Styles (Breadcrumbs and the Style View), Applying Styles, Repeating the Last Used Style, and Adjusting the Number of Style Levels; and Appendix A: Formatting Styles (the specification tables).
+
+The 3.x user manual's section "Removing a Style" still describes Tools > Unwrap Element. This course follows the current program, where that command has been replaced by selecting the container in Breadcrumbs and applying Body Text.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

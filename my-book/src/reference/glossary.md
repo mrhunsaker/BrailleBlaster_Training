@@ -314,8 +314,6 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 **Unicode braille** is the Unicode block Braille Patterns (U+2800–U+28FF), in which each braille cell is represented by a character. **Where used:** Lesson 41.
 
-**Unwrap Element** removes a container style while retaining the content inside it. **Where used:** Lesson 4.
-
 ## V
 
 **Valid XML** is XML that is not only well-formed but also conforms to the rules of its declared DTD or schema. **Where used:** Lesson 37.

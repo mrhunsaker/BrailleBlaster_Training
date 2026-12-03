@@ -8,8 +8,8 @@ Work from the symptom to the most likely cause, and always confirm in the Braill
 | ------- | ------------ | ---------- | ------ |
 | Pasted text has no formatting | Pasted text always arrives as Body Text | Apply styles and emphasis deliberately | [1](../lessons/01-navigating-the-interface.md), [4](../lessons/04-layout-styles.md) |
 | A style gives odd margins | Wrong style or level applied | Check Breadcrumbs, then the style specification tables in Appendix A of the User Guide. Do not type spaces | [4](../lessons/04-layout-styles.md) |
-| A list or box covers too little or too much | Container did not wrap the full extent | Select the container in Breadcrumbs, or **Tools > Unwrap Element** and reapply | [4](../lessons/04-layout-styles.md) |
-| **Unwrap Element** is greyed out | The selection is not a container style | Apply a different style directly | [4](../lessons/04-layout-styles.md) |
+| A list or box covers too little or too much | Container did not wrap the full extent | Click the **CONTAINER** button in Breadcrumbs to highlight the whole container, apply **Body Text**, and reapply the container style | [4](../lessons/04-layout-styles.md) |
+| Only part of a list or box returned to Body Text | The whole container was not selected | Click the **CONTAINER** button in Breadcrumbs so everything in it is highlighted, then apply **Body Text** | [4](../lessons/04-layout-styles.md) |
 | Deeply nested list runs out of levels | Style levels set to the default five | **Styles > Configure > Style Levels** | [6](../lessons/06-list-formatting.md) |
 | Headings look wrong after a Word import | Source used bold or large text instead of heading styles | Correct the styles in BrailleBlaster, or fix the source | [2](../lessons/02-opening-word-documents.md) |
 

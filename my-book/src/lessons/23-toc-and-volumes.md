@@ -1,11 +1,11 @@
 # Lesson 23: The TOC Tool and Distributing a TOC Among Volumes
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 3: Transcriber-Focused Lessons
-> - \*\*Suggested time:\*\* about 2 hours
-> - \*\*Prerequisites:\*\* [Lesson 5](05-heading-levels.md), [Lesson 13](13-paper-size-and-embossers.md), [Lesson 21](21-running-heads-and-page-numbers.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 3: Transcriber-Focused Lessons
+- **Suggested time:** about 2 hours
+- **Prerequisites:** [Lesson 5](05-heading-levels.md), [Lesson 13](13-paper-size-and-embossers.md), [Lesson 21](21-running-heads-and-page-numbers.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -17,10 +17,10 @@ By the end of this lesson you will be able to:
 - Verify volume and page numbers before proofreading.
 
 > [!NOTE]
-> \*\*Handbook:\*\* [Lesson 45](45-page-geometry-and-volume-sizing.md) shows how to estimate sheets and volumes from a measured sample.
+> **Handbook:** [Lesson 45](45-page-geometry-and-volume-sizing.md) shows how to estimate sheets and volumes from a measured sample.
 
 > [!TIP]
-> \*\*More practice:\*\* the [Volume Plan job aid](../reference/job-aids.md).
+> **More practice:** the [Volume Plan job aid](../reference/job-aids.md).
 
 ---
 
@@ -58,7 +58,7 @@ BrailleBlaster's User Guide specifically includes **Building the Table of Conten
 ### How this works in BrailleBlaster: the Volume Manager and the TOC Builder
 
 > [!IMPORTANT]
-> \*\*Where these tools live depends on your BrailleBlaster version.\*\* The older 2.x User Guide describes the Volume Manager and the TOC Builder as an ordinary tool. In the current 3.x source code, however, it sits in a \*\*Debug\*\* menu that stays hidden until you press `Ctrl+Shift+` ` (the backtick key) in the Print View. The 3.x User Guide does not document it, so it may be unfinished. To find out what your version does, press `Ctrl+Shift+` ` and look for a \*\*Debug\*\* item in the menu bar. If there is one, use it and \*\*proofread everything it produces\*\*. If it is missing or does not work, use the manual method described below.
+> **Where these tools live depends on your BrailleBlaster version.** The older 2.x User Guide describes the Volume Manager and the TOC Builder as an ordinary tool. In the current 3.x source code, however, it sits in a **Debug** menu that stays hidden until you press `Ctrl+Shift+` ` (the backtick key) in the Print View. The 3.x User Guide does not document it, so it may be unfinished. To find out what your version does, press `Ctrl+Shift+` ` and look for a **Debug** item in the menu bar. If there is one, use it and **proofread everything it produces**. If it is missing or does not work, use the manual method described below.
 
 In the practice documents below, a line such as `[END OF VOLUME]` is a plain-text stand-in that shows you *where* a break belongs. In BrailleBlaster you do not type that marker. You insert a real **volume break** with the Volume Manager, and BrailleBlaster adds the End of Volume statement and records which text belongs to which volume. Defining volumes this way is what lets the T-Page Generator, the TOC Builder, and BRF saving work correctly, so do it first.
 
@@ -250,122 +250,60 @@ Check the volume markers, page numbering, and whether the TOC was generated befo
 
 ---
 
-## Source Citations
+## Integrated practice: TOC and Volumes
 
-- BrailleBlaster User Guide — Building the Table of Contents, Formatting a TOC Entry, and Disperse to Volumes. 
-- BrailleBlaster documentation — volume-aware navigation and volume breaks. 
-- BrailleBlaster official site — volume splitting functionality. 
-- **Training-set planning estimate:** 35–50 braille paper sheets per volume, as specified for this exercise; not presented as a universal Braille Formats requirement.
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
 
----
-
-## Integrated practice: TOC Tool and Volume Distribution
+Plan volumes for a new book.
 
 ### Practice Document
 
-#### Scenario 1 — 120 sheets
-
 ```text
-Candidate boundaries:
-Chapter 4
-Chapter 8
-Chapter 12
+Book: 18 chapters, 540 braille sheets total
+Target: 35 to 50 sheets per volume
+Chapter 6 ends at sheet 91 and chapter 7 begins right after
 ```
 
-Use the 35–50-sheet estimate to identify likely volume boundaries, then favor logical chapter endings.
+### Tasks
 
-#### Scenario 2 — 190 sheets
-
-```text
-Candidate boundaries:
-Chapter 2
-Chapter 5
-Chapter 8
-Chapter 11
-Chapter 14
-```
-
-Choose reasonable boundaries without assuming every volume must contain exactly the same number of sheets.
-
-#### Scenario 3 — TOC first
-
-```text
-The TOC has already been generated.
-No End of Volume markers have been inserted.
-The transcriber now wants to disperse the TOC among volumes.
-```
-
-What should happen first?
-
-#### Scenario 4 — chapter crosses the estimate
-
-```text
-Estimated break: sheet 42
-Chapter 7 ends: sheet 48
-Chapter 8 begins: sheet 49
-```
-
-Should Chapter 7 automatically be split at sheet 42?
-
-#### Scenario 5 — incorrect TOC location
-
-```text
-TOC:
-Chapter 9 .......... Volume 1, page 37
-
-Actual Chapter 9:
-Volume 2, page 2
-```
-
-What should be checked?
-
----
+1. How many volumes does the target imply?
+2. Where should volume breaks go?
+3. What is the order of tool use?
+4. What do you verify before proofreading?
 
 ### Answer Key
 
-#### 1. 120 sheets
-
-Begin with roughly three volumes of about 40 sheets each, then adjust to chapter boundaries and production requirements.
-
-#### 2. 190 sheets
-
-Use the 35–50-sheet range as a planning aid. Natural boundaries are preferable to arbitrary page counts.
-
-#### 3. TOC first
-
-**Insert the End of Volume markers first.** Then build/update and disperse the TOC.
-
-#### 4. Chapter crosses the estimate
-
-No. The estimate is not an automatic cutting rule. A chapter ending at sheet 48 may be a better volume boundary than breaking it at 42.
-
-#### 5. Incorrect TOC location
-
-Check the volume markers, page numbering, and whether the TOC was generated before the final volume structure was established. Rebuild/update and redistribute after corrections.
+1. About 11 to 15 volumes (540 divided by 50 and by 35).
+2. At natural boundaries such as chapter ends, not at an arbitrary sheet count.
+3. Insert volume breaks first, build the TOC, then disperse it to volumes.
+4. Volume numbers and page numbers.
 
 ---
 
-### Production Checklist
+## Source Citations
 
-- [ ] Candidate volume boundaries identified.
-- [ ] End of Volume markers inserted in the body text.
-- [ ] Volume sizes reviewed against the 35–50-sheet training estimate.
-- [ ] Logical structural boundaries considered.
-- [ ] TOC built/updated after volume boundaries were established.
-- [ ] TOC dispersed to volumes.
-- [ ] Volume numbers verified.
-- [ ] Braille page numbers verified.
-- [ ] TOC proofread in Braille View.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
 
-### Core Principle
+### Sections cited in this lesson
 
-**Put the volume boundaries in the text first. Then let the TOC reflect those boundaries.**
+- **BF2016 Sec. 2.10** — Table of Contents.
+- **BF2016 Sec. 1.6, 1.17** — Volume Information; Volume Labels.
 
----
+### Other sources used
 
-### Source Citations
+- BBUG3, "Navigating Files > Navigating to a Particular Page" (volume breaks and the Go To Page volume option) and the Glossary entry for TOC Builder.
+- BBUM2: Building the Table of Contents, Formatting a TOC Entry, Disperse to Volumes, and volume breaks. In 3.x these tools are in the Debug menu, and this manual still describes how they work.
 
-- BrailleBlaster User Guide — Building the Table of Contents, Formatting a TOC Entry, and Disperse to Volumes. 
-- BrailleBlaster documentation — volume-aware navigation and volume breaks. 
-- BrailleBlaster official site — volume splitting functionality. 
-- **Training-set planning estimate:** 35–50 braille paper sheets per volume, as specified for this exercise; not presented as a universal Braille Formats requirement.
+**Training-set planning estimate:** 35–50 braille paper sheets per volume, as set for this exercise. It is not presented as a Braille Formats requirement.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- **BBUM2.** American Printing House for the Blind. (2023). *BrailleBlaster user manual* (Version 2.1). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php

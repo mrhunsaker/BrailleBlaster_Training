@@ -1,11 +1,11 @@
 # Lesson 1: Navigating the BrailleBlaster Interface
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 1: Universal Lessons
-> - \*\*Suggested time:\*\* about 60 minutes
-> - \*\*Prerequisites:\*\* None
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 1: Universal Lessons
+- **Suggested time:** about 60 minutes
+- **Prerequisites:** None
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -34,7 +34,7 @@ This lesson is deliberately short and hands-on. You will not transcribe anything
 Read **The Concept** first. Then work through the **Orientation Exercise**, which uses a short practice passage you paste into a new document. Check your results against the **Answer Key**.
 
 > [!NOTE]
-> BrailleBlaster changes between releases. This course follows the BrailleBlaster 3.x documentation. If a menu item has moved in your version, use the \*\*BrailleBlaster User Guide\*\* (\*\*Help > BrailleBlaster User Guide\*\*, or `F1`) to find it. The idea behind each step stays the same even when a label changes.
+> BrailleBlaster changes between releases. This course follows the BrailleBlaster 3.x documentation. If a menu item has moved in your version, use the **BrailleBlaster User Guide** (**Help > BrailleBlaster User Guide**, or `F1`) to find it. The idea behind each step stays the same even when a label changes.
 
 ---
 
@@ -116,7 +116,7 @@ This is where the tools in this course live. Use it as a table of contents for t
 - **View**: Toggle Views, Rearrange Views, View Braille, Increase and Decrease Font Size, toolbars. This lesson.
 - **Styles**: applying styles, Repeat Last Style (`Ctrl+R`), Options, Configure. See [Lessons 4](04-layout-styles.md), [5](05-heading-levels.md), and [6](06-list-formatting.md).
 - **Emphasis**: bold, italics, underline, script, and the other typeforms, plus the Remove Emphasis tools. See [Lesson 3](03-typeface-emphasis.md).
-- **Tools**: Contraction Relaxer, Change Translation, Correct Braille Translation, Unwrap Element, Six Key Mode, Spell Check, Line Number Tools, and Convert to Print Page Number. See [Lessons 4](04-layout-styles.md) and [11](11-contraction-relaxer.md).
+- **Tools**: Contraction Relaxer, Change Translation, Correct Braille Translation, Six Key Mode, Spell Check, Line Number Tools, and Convert to Print Page Number. See [Lessons 4](04-layout-styles.md) and [11](11-contraction-relaxer.md).
 - **Math**: Toggle Math Translation, Nemeth Block and Inline, ASCII Math Hub, Spatial Math Editor. See [Lessons 7](07-math-translation-toggle.md) through [10](10-spatial-number-lines.md).
 - **Insert**: Running Head, Table, Image Manager (the image placeholder), Blank Print Page Indicator, Note Separation Line, and Insert Link. See [Lesson 21](21-running-heads-and-page-numbers.md).
 - **Settings**: Translation Settings, Page Properties, Embosser Settings, and Page Numbers. See [Lesson 13](13-paper-size-and-embossers.md) and [Lesson 21](21-running-heads-and-page-numbers.md).
@@ -180,108 +180,57 @@ A third and final paragraph completes the passage.
 
 ---
 
-## Source Citations
+## Integrated practice: Views, Preview, and Navigation
 
-- BrailleBlaster User Guide (current online edition) and BrailleBlaster User Manual, Version 2.1 (February 2023), "Getting Started" and "Modifying the View," at [brailleblaster.org/docs](https://brailleblaster.org/docs). The View, Toggle Views, Rearrange Views, View Braille, Braille Preview, Print Page and Ordinal Page navigation, Previous Element and Next Element, and paste-to-Body-Text behaviors described here come from this documentation.
-- BrailleBlaster 3.x release notes at [github.com/aphtech/brailleblaster/releases](https://github.com/aphtech/brailleblaster/releases), for the version of the program this course follows.
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
+
+Use a different document from the one in the lesson: open any short text you have, or paste three paragraphs into a new file. These scenarios test the same skills as the lesson's tasks.
+
+### Scenarios
+
+1. A classmate says, "I typed a correction into the Braille View, but my sentence is unchanged in the Print View." Which view should the correction be made in, and why?
+2. After you hide the Style View, you cannot remember how to bring it back. Name the menu path and the one rule that BrailleBlaster enforces about hiding views.
+3. You switch **View Braille** and the dots turn into letters and symbols. Did you damage the document? How do you return to cells?
+4. In Braille Preview you jump to "page 3" and the page shows a different print page number than you expected. Explain what each of the two numbers means.
+5. Your document has 40 elements. Describe two ways to reach the last element quickly and two ways to step element by element.
+6. Your installed menu shows a command under a different name than the lesson. Give the three actions you should take.
+7. Describe the exact steps that prove a saved file is intact.
+
+### Answer Key
+
+1. The **Print View**. It is the editing surface. The Braille View displays the translation and is not where ordinary text is corrected.
+2. **View > Toggle Views**. At least one view must remain visible.
+3. No. The display mode is a viewing preference and does not change the source text. Toggle **View Braille** again.
+4. The **ordinal page number** is the page's position in the document. The **print page number** is the pagination value assigned to it. They can differ, especially with front matter.
+5. Last element: `Ctrl+End` (Navigate > End), or Go To Page. Step by step: Next Element and Previous Element, or the equivalent Navigate menu commands.
+6. Check the user guide for your release, record your version, and find the equivalent command. Do not rely on a remembered menu path.
+7. Save the BBX, close it, reopen it from the same folder, confirm the text is unchanged, and confirm the three views and Braille Preview still open.
 
 ---
 
-## Integrated practice: BrailleBlasterGUI
+## Source Citations
 
-### Guided tasks
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
 
-#### Task 1: Identify the three views
+### Sections cited in this lesson
 
-1. Locate Print View, Braille View, and Style View.
-2. Place the insertion point in the first paragraph in Print View.
-3. Observe the corresponding location in the other views.
-4. Record which view accepts ordinary print-text editing and what information each other view provides.
+- **BF2016 Sec. 1.11, 1.15** — Print Page Numbers; Braille Page Numbers. Background for the ordinal-versus-print page distinction in Braille Preview (treated fully in Lesson 21).
 
-**Expected result:** Print View is the editing surface for ordinary text. Braille View displays the translation. Style View identifies the structure or style applied to the current element.
+### Other sources used
 
-#### Task 2: Change the view arrangement
+- BBUG3, "Getting Started > Modifying the View" (Toggle Views, Rearrange Views, Changing Simulated Braille to ASCII, and Previewing Your File as an Embossed Braille Document, including Print, Braille, and Ordinal page navigation); "Basic File Operations" (Creating Files > Pasting Text; Navigating Files: Home, End, Go To Page).
+- BrailleBlaster release notes (BBREL): the 3.x version this course follows.
 
-1. Open View > Toggle Views.
-2. Hide Style View, then show it again.
-3. Open View > Toggle Views > Rearrange Views.
-4. Move Braille View to a different position using the available move controls.
-5. Restore your preferred arrangement.
+The 3.x user manual does not describe Previous Element, Next Element, or Bookmarks. Those parts of this lesson come from the program itself.
 
-**Expected result:** You can hide and restore views and explain where a restored view appears. At least one view remains visible.
+### Reference Key
 
-#### Task 3: Compare braille display modes
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
 
-1. Note the current appearance of Braille View.
-2. Toggle View Braille from the View menu.
-3. Compare the display before and after the change.
-4. Restore the original display mode.
+### References
 
-**Expected result:** The display changes between braille cells and ASCII representation. This is a viewing preference; it does not rewrite the source text.
-
-#### Task 4: Open and inspect Braille Preview
-
-1. Open File > Braille Preview (or use Alt+Home where supported).
-2. Inspect the page layout and status information.
-3. Locate the page-navigation controls.
-4. Navigate by ordinal page number. If the document has print or braille page numbering, compare those navigation modes as well.
-5. Return to the editing window.
-
-**Expected result:** You can distinguish a page's ordinal position from its print or braille page number. A short practice document may not contain enough pagination differences to make the values diverge.
-
-#### Task 5: Navigate by structure
-
-1. In Print View, use Navigate > Home (Ctrl+Home).
-2. Use Next Element and Previous Element to move between the title and paragraphs.
-3. Use Navigate > End (Ctrl+End) and return to the beginning.
-4. Use Go To Page (Ctrl+G) if available in the installed version.
-
-**Expected result:** You can move through structural elements without relying exclusively on line-by-line cursor movement.
-
-#### Task 6: Save and verify
-
-1. Save the BBX file.
-2. Close it and reopen it from the practice folder.
-3. Confirm that the sample text remains intact.
-4. Confirm that the three views are available and that Braille Preview opens.
-5. Do not export BRF or PEF for this orientation task; those formats are covered in the embossing and export lesson.
-
-**Expected result:** The saved BBX reopens with the sample passage intact. Your work is saved in the editable source format.
-
-### Learner record
-
-| Skill | Demonstrated independently | Needs coaching | Evidence / notes |
-|---|---|---|---|
-| Identifies all three views |  |  |  |
-| Shows and hides a view |  |  |  |
-| Rearranges views |  |  |  |
-| Changes braille display mode |  |  |  |
-| Opens Braille Preview |  |  |  |
-| Navigates by page and element |  |  |  |
-| Saves and reopens a BBX file |  |  |  |
-
-### Knowledge check
-
-1. Which view is used to edit ordinary print text?
-2. What does Braille View let you verify?
-3. Does toggling the braille display representation change the underlying document?
-4. Why should you save an editable BBX before exporting a BRF?
-5. What is the difference between ordinal page number and print page number?
-6. What should you do if a menu label differs in your installed version?
-
-### Answer guide
-
-1. **Print View.** It is the ordinary text-editing surface.
-2. **The translated braille representation.** Compare it with the source and assignment requirements.
-3. **No.** It changes how the translation is displayed, not the document content.
-4. **BRF is a delivery representation, not the normal editable working source.** Preserve the BBX so corrections can be made in the source document.
-5. **Ordinal page number** is the page's position in the document; **print page number** is the print pagination value assigned to that page. They can differ.
-6. **Consult the user guide for the installed release, record the version, and verify the equivalent operation.** Do not assume a remembered menu path is current.
-
-### Completion standard
-
-Complete every guided task and answer all six knowledge-check questions. The instructor should observe the learner performing the view changes, preview navigation, structural navigation, and save/reopen cycle. A verbal description alone is not evidence of hands-on proficiency.
-
-### Version note
-
-Menu names and shortcuts can vary between BrailleBlaster releases and operating systems. This practice follows the 3.x course documentation. Where a command differs, use the installed application's Help/User Guide and record the verified path before teaching it to another learner.
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- **BBREL.** American Printing House for the Blind. (n.d.). *BrailleBlaster releases* [Release notes]. GitHub. https://github.com/aphtech/brailleblaster/releases

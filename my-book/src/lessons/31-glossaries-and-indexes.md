@@ -1,11 +1,11 @@
 # Lesson 31: Glossaries and Indexes
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 4: Specialized Content
-> - \*\*Suggested time:\*\* about 90 minutes
-> - \*\*Prerequisites:\*\* [Lesson 3](03-typeface-emphasis.md), [Lesson 4](04-layout-styles.md), [Lesson 13](13-paper-size-and-embossers.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 4: Specialized Content
+- **Suggested time:** about 90 minutes
+- **Prerequisites:** [Lesson 3](03-typeface-emphasis.md), [Lesson 4](04-layout-styles.md), [Lesson 13](13-paper-size-and-embossers.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -70,7 +70,7 @@ Typically the **publisher** has already identified the term and the definition i
 In a long alphabetic reference, braille pages often carry **guide words** at the top: the first and last entries on the page, so a reader can find the right page quickly. Because guide words depend on where the page breaks fall, they must be added **last**, after every formatting decision that could move text. A running head and guide words are skipped automatically by **Skip Number Lines** ([Lesson 26](26-controlling-the-page.md)).
 
 > [!NOTE]
-> In current 3.x builds, the \*\*Alphabetic Reference\*\* tools (such as \*\*Identify Guide Word\*\*, \*\*Edit Guide Word\*\*, and \*\*Add/Remove Uncontracted Glossary Items\*\*) are in the hidden \*\*Debug\*\* menu, which you show with `Ctrl+Shift+` `. The 3.x User Guide does not document them, so treat them as experimental and proofread every page they affect. The styles and the emphasis tool below are documented and safe to use.
+> In current 3.x builds, the **Alphabetic Reference** tools (such as **Identify Guide Word**, **Edit Guide Word**, and **Add/Remove Uncontracted Glossary Items**) are in the hidden **Debug** menu, which you show with `Ctrl+Shift+` `. The 3.x User Guide does not document them, so treat them as experimental and proofread every page they affect. The styles and the emphasis tool below are documented and safe to use.
 
 ---
 
@@ -164,11 +164,34 @@ fish, 30
 
 ---
 
-## Source Citations
-
-- BrailleBlaster User Guide (the 3.x documentation), at [aphtech.github.io/brailleblaster-docs](https://aphtech.github.io/brailleblaster-docs/) and the source repository [github.com/aphtech/brailleblaster-docs](https://github.com/aphtech/brailleblaster-docs): "Glossary Styles," "Index Styles," and "Removing All Emphasis from Alphabetic Reference Entry Words."
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html).
-
 ## Additional workflow reference
 
 For a production-oriented sequence and quality-control checklist, see the [Indexing Workflow Reference](../indexing.md). Use it alongside this lesson and the applicable current Braille Formats requirements.
+
+---
+
+## Source Citations
+
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 21.1–21.4** — Alphabetic References: Fundamentals; General Format; Guide Words; Indexes.
+- **BF2016 Sec. 21.6** — Glossaries.
+
+### Other sources used
+
+- BBUG3, Appendix A: Glossary Styles and Index Styles; and "Working with Emphasis > Removing Emphasis" (Removing All Emphasis from Alphabetic Reference Entry Words).
+- BBUM2: Alphabetic Reference tools, including guide words. In 3.x these are reached through the Debug menu, and this manual still describes how they work.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- **BBUM2.** American Printing House for the Blind. (2023). *BrailleBlaster user manual* (Version 2.1). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php

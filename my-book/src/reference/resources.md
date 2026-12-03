@@ -3,7 +3,8 @@
 ## Official BrailleBlaster resources
 
 - [BrailleBlaster home page](https://brailleblaster.org/) and [download page](https://brailleblaster.org/download.php)
-- [Documentation hub](https://brailleblaster.org/docs): the User Guide, system requirements, and quick reference cards (PDF and BRF)
+- [BrailleBlaster 3.x User Manual](https://aphtech.github.io/brailleblaster-docs/): the current user documentation this course follows
+- [Documentation hub](https://brailleblaster.org/docs): system requirements and quick reference cards (PDF and BRF)
 - [BrailleBlaster at APH](https://aph.org/brailleblaster)
 - [Release notes on GitHub](https://github.com/aphtech/brailleblaster/releases)
 - Training videos linked from the User Guide, including *Introduction to BrailleBlaster* and *Getting Started with BrailleBlaster*

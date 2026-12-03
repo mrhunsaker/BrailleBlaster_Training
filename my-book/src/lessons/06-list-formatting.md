@@ -1,11 +1,11 @@
 # Lesson 6: Applying List Formatting
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 1: Universal Lessons
-> - \*\*Suggested time:\*\* about 90 minutes
-> - \*\*Prerequisites:\*\* [Lesson 4](04-layout-styles.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 1: Universal Lessons
+- **Suggested time:** about 90 minutes
+- **Prerequisites:** [Lesson 4](04-layout-styles.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Format a list that is eight levels deep and check it against the answer key.
 
 > [!TIP]
-> \*\*More practice:\*\* [Drill B3](../reference/drill-bank.md#b-styles-headings-and-lists-lessons-4-to-6) (a list that is not a list) and [Lab 9](../labs/lab-9-special-structures.md).
+> **More practice:** [Drill B3](../reference/drill-bank.md#b-styles-headings-and-lists-lessons-4-to-6) (a list that is not a list) and [Lab 9](../labs/lab-9-special-structures.md).
 
 ---
 
@@ -34,11 +34,11 @@ The first half explains the concept and gives you the margin formula for nested 
 
 ### Simple lists
 
-A list with no subentries is a **simple list**. Per §8.3.1, use **1-3 margins**: the first line of each item begins in cell 1, and any runover (a long item that wraps to a second braille line) begins in cell 3. A simple list is normally preceded and followed by a blank line (§8.3.2a) — except when it directly follows a cell-5 or cell-7 heading, in which case no blank line is inserted before it (§8.3.3a).
+A list with no subentries is a **simple list**. Per BF2016 Sec. 8.3.1, use **1-3 margins**: the first line of each item begins in cell 1, and any runover (a long item that wraps to a second braille line) begins in cell 3. A simple list is normally preceded and followed by a blank line (BF2016 Sec. 8.3.2a) — except when it directly follows a cell-5 or cell-7 heading, in which case no blank line is inserted before it (BF2016 Sec. 8.3.3a).
 
 ### Nested lists — the margin formula
 
-A **nested list** is a list within a list: it has main entries and at least one level of subentries (§8.5.1). The margin rule, stated in §8.5.1(b), is simple and completely regular:
+A **nested list** is a list within a list: it has main entries and at least one level of subentries (BF2016 Sec. 8.5.1). The margin rule, stated in BF2016 Sec. 8.5.1(b), is simple and completely regular:
 
 > The main entry begins in cell 1. Each subentry level begins two cells to the right of the previous level. \*\*All runovers begin two cells to the right of the farthest indented subentry\*\* — the same runover cell is shared by every level in that list.
 
@@ -58,18 +58,18 @@ This gives a clean formula. For a list nested **n** levels deep:
 | 7 levels | 1-15, 3-15, 5-15, 7-15, 9-15, 11-15, 13-15        |
 | 8 levels | 1-17, 3-17, 5-17, 7-17, 9-17, 11-17, 13-17, 15-17 |
 
-Notice that the runover cell for a shallow-level item **changes** depending on how deep the list eventually goes — a level-1 item's runover sits in cell 5 in a two-level list, but cell 17 in an eight-level list. This is why §8.5.1(c) requires that **all items within a section that contains subentries be treated as one nested list, even if some items at that level have no subentries of their own** — you can't mix margin systems partway through a single list.
+Notice that the runover cell for a shallow-level item **changes** depending on how deep the list eventually goes — a level-1 item's runover sits in cell 5 in a two-level list, but cell 17 in an eight-level list. This is why BF2016 Sec. 8.5.1(c) requires that **all items within a section that contains subentries be treated as one nested list, even if some items at that level have no subentries of their own** — you can't mix margin systems partway through a single list.
 
 ### Why the runover is always two cells past the deepest level
 
-Per the Braille Reader's Perspective note in §8.1.5, keeping the runover margin constant across every level (rather than giving each level its own separate runover position) means a reader can identify **how many levels deep the whole list goes** the moment they hit the *first* runover line — before they've read the whole list. That consistency is the entire point of the formula; it's worth more to the reader than saving a cell or two of margin on shallow items.
+Per the Braille Reader's Perspective note in BF2016 Sec. 8.1.5, keeping the runover margin constant across every level (rather than giving each level its own separate runover position) means a reader can identify **how many levels deep the whole list goes** the moment they hit the *first* runover line — before they've read the whole list. That consistency is the entire point of the formula; it's worth more to the reader than saving a cell or two of margin on shallow items.
 
 ### Other list-level rules worth knowing
 
-- Follow print for capitalization and punctuation of every item (§8.1.4).
-- Nested lists are always transcribed in a **single column**, even if print showed them in side-by-side columns (§8.5.1d).
-- Bulleted subentries are transcribed as a nested list, using the same margin formula (§8.6.2c).
-- Outlines (Roman numeral / letter / number outlines) use the identical nested-list formula (§8.8.1) — an outline is not a different structure, just a nested list with a particular labeling convention.
+- Follow print for capitalization and punctuation of every item (BF2016 Sec. 8.1.4).
+- Nested lists are always transcribed in a **single column**, even if print showed them in side-by-side columns (BF2016 Sec. 8.5.1d).
+- Bulleted subentries are transcribed as a nested list, using the same margin formula (BF2016 Sec. 8.6.2c).
+- Outlines (Roman numeral / letter / number outlines) use the identical nested-list formula (BF2016 Sec. 8.8.1) — an outline is not a different structure, just a nested list with a particular labeling convention.
 
 ### Worked demonstration (small, fully correct)
 
@@ -106,7 +106,7 @@ Types of Rocks
 
 ### List 2
 
-**Target structure:** 2-level nested list. Only some main entries have subentries — treat the whole section as one nested list per §8.5.1(c).
+**Target structure:** 2-level nested list. Only some main entries have subentries — treat the whole section as one nested list per BF2016 Sec. 8.5.1(c).
 
 ```
 Kitchen Equipment Needed for This Recipe
@@ -213,7 +213,7 @@ Taxonomic Classification of selected Apes
 **List 2** — 2-level list, margins 1-5 / 3-5.
 - Level 1: "Mixing bowls," "Measuring cups," "Oven"
 - Level 2: "Large bowl for dry ingredients," "Small bowl for wet ingredients," "Baking sheet"
-- Note: "Measuring cups" and "Oven" have no subentries of their own, but per §8.5.1(c) they still take Level 1 formatting because they're part of a section that contains nested items.
+- Note: "Measuring cups" and "Oven" have no subentries of their own, but per BF2016 Sec. 8.5.1(c) they still take Level 1 formatting because they're part of a section that contains nested items.
 
 **List 3** — 3-level list, margins 1-7 / 3-7 / 5-7.
 - Level 1: "Mammals," "Reptiles"
@@ -224,7 +224,7 @@ Taxonomic Classification of selected Apes
 - Level 1: "Mystery," "Science Fiction"
 - Level 2: "Cozy Mystery," "Hardboiled," "Space Opera," "Cyberpunk"
 - Level 3: "Traditional," "Culinary," "Noir,"  "Military SF," "Classic Cyberpunk," "Post-Cyberpunk"
-- Level 4: "Neo-Noir," *(This is a reminder that a list's stated maximum depth is the deepest branch reached anywhere in it — not every branch has to reach that depth, per §8.5.1(c)'s "even if some items do not have a subentry.")*
+- Level 4: "Neo-Noir," *(This is a reminder that a list's stated maximum depth is the deepest branch reached anywhere in it — not every branch has to reach that depth, per BF2016 Sec. 8.5.1(c)'s "even if some items do not have a subentry.")*
 
 **List 5** — 5-level list, margins 1-11 / 3-11 / 5-11 / 7-11 / 9-11.
 - Level 1: "Elementary Schools," "Middle Schools"
@@ -242,180 +242,79 @@ Taxonomic Classification of selected Apes
 - Level 6: Family (11-17)
 - Level 7: Genus (13-17)
 - Level 8: Species (15-17), all sharing runover cell 17.
+
+---
+
+## Integrated practice: Lists and Nesting
+
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
+
+Format each list. State the depth, the margins you expect, and any check you need. Margins are written first-line cell, then runover cell.
+
+### Practice Document
+
+```text
+List A
+Planets Visited in Class
+- Mercury
+- Venus
+- Mars
+
+List B
+Ingredients for Chili
+- Beans
+  - Kidney
+  - Black
+- Tomatoes
+- Spices
+  - Cumin
+  - Chili powder
+
+List C
+School Clubs
+- Arts
+  - Music
+    - Band
+      - Marching band
+        - Drumline
+```
+
+### Tasks
+
+1. Give the depth of each list.
+2. For List A, state the margins for the items, and for a runover line.
+3. For List B, decide whether each main entry with and without subentries belongs to one nested list.
+4. For List C, state where the first-line cells start at each level and where the runovers begin.
+
+### Answer Key
+
+1. A: 1 level. B: 2 levels. C: 5 levels.
+2. Simple list: first line in cell 1, runover in cell 3 (BF2016 Sec. 8.3.1).
+3. Yes. When only some main entries have subentries, the whole section is one nested list (BF2016 Sec. 8.5.1).
+4. Each level starts two cells to the right of the previous one: cells 1, 3, 5, 7, 9. All runovers begin in one cell, two cells to the right of the farthest indented level, cell 11 (BF2016 Sec. 8.5.1(b)).
 
 ---
 
 ## Source Citations
 
-- *Braille Formats 2016*, §8 Lists — §8.1 (Fundamentals, including §8.1.4–§8.1.5), §8.3 (Simple Vertical Lists), §8.5 (Nested Lists, especially §8.5.1's margin formula and its sub-rules), §8.6 (Bulleted Lists), §8.8 (Outlines).
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, available at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
 
-*Margin figures for one through four levels are quoted directly from §8.5.1(b); figures for five through eight levels are this document's extension of that same explicitly stated formula, verified against the BANA online edition at brailleauthority.org.*
+### Sections cited in this lesson
 
----
+- **BF2016 Sec. 8.1** — Fundamentals (including 8.1.4–8.1.5).
+- **BF2016 Sec. 8.3** — Simple Vertical Lists (margins 1-3, 8.3.1).
+- **BF2016 Sec. 8.5** — Nested Lists, especially the margin formula in 8.5.1.
+- **BF2016 Sec. 8.6** — Bulleted Lists.
+- **BF2016 Sec. 8.8** — Outlines.
 
-## Integrated practice: List Formatting
+*Margin figures for one through four levels are quoted from BF2016 Sec. 8.5.1(b). Figures for five through eight levels extend that same stated formula.*
 
-### Practice Document
+### Reference Key
 
-Each list below is preceded by its **target depth**. Read the item wording carefully — the nesting is implied by the content, not shown visually. Apply BrailleBlaster's List style at the correct level for every line, using the margin formula above to double-check yourself once styles are applied (check the Braille View, not just the Print View).
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
 
-#### List 1
+### References
 
-**Target structure:** simple list — no nesting (1 level)
-
-```
-Types of Rocks
-
-- Igneous
-- Sedimentary
-- Metamorphic
-```
-
-#### List 2
-
-**Target structure:** 2-level nested list. Only some main entries have subentries — treat the whole section as one nested list per §8.5.1(c).
-
-```
-Kitchen Equipment Needed for This Recipe
-
-- Mixing bowls
-  - Large bowl for dry ingredients
-  - Small bowl for wet ingredients
-- Measuring cups
-- Oven
-  - Baking sheet
-```
-
-#### List 3
-
-**Target structure:** 3-level nested list (a basic biological classification)
-
-```
-Animal Groups Covered in This Unit
-- Mammals
-  - Carnivores
-    - Lions
-    - Wolves
-  - Herbivores
-    - Deer
-    - Rabbits
-- Reptiles
-  - Snakes
-  - Lizards
-```
-
-#### List 4
-
-**Target structure:** 4-level nested list (library classification scheme)
-
-```
-Fiction Section Organization
-
-- Mystery
-  - Cozy Mystery
-  - Traditional
-  - Culinary
-  - Hardboiled
-    - Noir
-      - Neo-Noir
-- Science Fiction
-  - Space Opera
-  - Military SF
-  - Cyberpunk
-    - Classic Cyberpunk
-    - Post-Cyberpunk
-```
-
-#### List 5
-
-**Target structure:** 5-level nested list (school district organization)
-
-```
-Riverside School District Structure
-
-- Elementary Schools
-  - Oak Street Elementary
-    - Kindergarten
-      - Morning Session
-      - Afternoon Session
-    - Grade 1
-- Middle Schools
-  - Riverside Middle
-    - Grade 6
-    - Grade 7
-      - Team A
-        - Group 1
-        - Group 2
-      - Team B
-```
-
-#### List 6 — Challenge: 8 levels deep
-
-**Target structure:** 8-level nested list (full biological taxonomy for a single species — every rank present, in order)
-
-```
-Taxonomic Classification of selected Apes
-
-- Domain: Eukarya
-  - Kingdom: Animalia
-    - Phylum: Chordata
-      - Class: Mammalia
-        - Order: Primates
-          - Family: Hominidae
-            - Genus: Pan
-              - Species: *Pan troglodytes* 
-              - Species: *Pan paniscus*
-            - Genus: Gorilla
-              - Species: *Gorilla gorilla*
-            - Genus: Pongo
-              - Species: *Pongo pygmaeus*
-```
-
----
-
-### Answer Key
-
-**List 1** — simple list, 1-3 margin for all three items (no nesting).
-
-**List 2** — 2-level list, margins 1-5 / 3-5.
-- Level 1: "Mixing bowls," "Measuring cups," "Oven"
-- Level 2: "Large bowl for dry ingredients," "Small bowl for wet ingredients," "Baking sheet"
-- Note: "Measuring cups" and "Oven" have no subentries of their own, but per §8.5.1(c) they still take Level 1 formatting because they're part of a section that contains nested items.
-
-**List 3** — 3-level list, margins 1-7 / 3-7 / 5-7.
-- Level 1: "Mammals," "Reptiles"
-- Level 2: "Carnivores," "Herbivores" (under Mammals), "Snakes," "Lizards" (under Reptiles)
-- Level 3: "Lions," "Wolves" (under Carnivores), "Deer," "Rabbits" (under Herbivores)
-
-**List 4** — 4-level list, margins 1-9 / 3-9 / 5-9 / 7-9.
-- Level 1: "Mystery," "Science Fiction"
-- Level 2: "Cozy Mystery," "Hardboiled," "Space Opera," "Cyberpunk"
-- Level 3: "Traditional," "Culinary," "Noir,"  "Military SF," "Classic Cyberpunk," "Post-Cyberpunk"
-- Level 4: "Neo-Noir," *(This is a reminder that a list's stated maximum depth is the deepest branch reached anywhere in it — not every branch has to reach that depth, per §8.5.1(c)'s "even if some items do not have a subentry.")*
-
-**List 5** — 5-level list, margins 1-11 / 3-11 / 5-11 / 7-11 / 9-11.
-- Level 1: "Elementary Schools," "Middle Schools"
-- Level 2: "Oak Street Elementary," "Riverside Middle"
-- Level 3: "Kindergarten," "Grade 1," "Grade 6," "Grade 7"
-- Level 4: "Morning Session," "Afternoon Session," "Team A," "Team B"
-- Level 5: none reached under Grade 1/6 in this particular list — same principle as List 4.
-
-**List 6 (challenge)** — 8-level list, margins 1-17 / 3-17 / 5-17 / 7-17 / 9-17 / 11-17 / 13-17 / 15-17. Because every rank in a taxonomy is a single, unbranching chain down to the species, this list has exactly one item at each of the eight levels: 
-- Level 1: Domain (1-17)
-- Level 2: Kingdom (3-17)
-- Level 3: Phylum (5-17)
-- Level 4: Class (7-17)
-- Level 5: Order (9-17)
-- Level 6: Family (11-17)
-- Level 7: Genus (13-17)
-- Level 8: Species (15-17), all sharing runover cell 17.
-
----
-
-### Source Citations
-
-- *Braille Formats 2016*, §8 Lists — §8.1 (Fundamentals, including §8.1.4–§8.1.5), §8.3 (Simple Vertical Lists), §8.5 (Nested Lists, especially §8.5.1's margin formula and its sub-rules), §8.6 (Bulleted Lists), §8.8 (Outlines).
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, available at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html).
-
-*Margin figures for one through four levels are quoted directly from §8.5.1(b); figures for five through eight levels are this document's extension of that same explicitly stated formula, verified against the BANA online edition at brailleauthority.org.*
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)

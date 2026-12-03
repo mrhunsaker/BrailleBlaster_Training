@@ -1,11 +1,11 @@
 # Lesson 7: The Math Translation Toggle
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 1: Universal Lessons
-> - \*\*Suggested time:\*\* about 2 hr 30 min
-> - \*\*Prerequisites:\*\* [Lesson 1](01-navigating-the-interface.md), [Lesson 3](03-typeface-emphasis.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 1: Universal Lessons
+- **Suggested time:** about 2 hr 30 min
+- **Prerequisites:** [Lesson 1](01-navigating-the-interface.md), [Lesson 3](03-typeface-emphasis.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -17,10 +17,10 @@ By the end of this lesson you will be able to:
 - Choose between Nemeth Block and Nemeth Inline indicators.
 
 > [!NOTE]
-> This lesson uses \*\*Nemeth within UEB contexts\*\*. BrailleBlaster also supports \*\*UEB Technical Material\*\*, a different way to write math, and the student's team decides which one is used. See [Lesson 29](29-ueb-technical-and-numeric-material.md) before you start if you are not sure which code your student reads.
+> This lesson uses **Nemeth within UEB contexts**. BrailleBlaster also supports **UEB Technical Material**, a different way to write math, and the student's team decides which one is used. See [Lesson 29](29-ueb-technical-and-numeric-material.md) before you start if you are not sure which code your student reads.
 
 > [!TIP]
-> \*\*More practice:\*\* the math items in the [Drill Bank](../reference/drill-bank.md#c-math-lessons-7-and-8) and [Lab 7](../labs/lab-7-relaxation-plan.md).
+> **More practice:** the math items in the [Drill Bank](../reference/drill-bank.md#c-math-lessons-7-and-8) and [Lab 7](../labs/lab-7-relaxation-plan.md).
 
 > [!CAUTION]
 > A symbol's appearance does not tell you whether it is mathematical. The letter `x`, a hyphen, a dash, and a minus sign can look similar in print but have different meanings; use the sentence and source context before marking math.
@@ -75,7 +75,7 @@ The same logic extends to other symbols that mean different things in the two co
 4. Check the **Braille View** to confirm the indicators appear correctly on either side of the passage.
 
 > [!NOTE]
-> Turn on the Math toolbar before teaching this lesson — \*\*View > Toolbar > Math\*\* — so the Nemeth Block/Inline and related buttons are visible on screen rather than buried in menus. Math tools are one of the few toolbar groups \*not\* shown by default.
+> Turn on the Math toolbar before teaching this lesson — **View > Toolbar > Math** — so the Nemeth Block/Inline and related buttons are visible on screen rather than buried in menus. Math tools are one of the few toolbar groups *not* shown by default.
 
 ---
 
@@ -136,56 +136,67 @@ Decide, for every instance of a hyphen/dash or the letter "x," whether it needs 
 
 ---
 
-## Source Citations
+## Integrated practice: Flagging True Math
 
-- *The Rules of Unified English Braille*, §14.6 (Nemeth Code within UEB Text) — defines the code-switching mechanism that requires an explicit boundary between literary and math symbol sets, which is what the Math Translation Toggle implements in BrailleBlaster.
-- Braille Authority of North America,  *Guidance for Transcription Using the Nemeth Code within UEB Contexts* — practical guidance on identifying where a math/literary boundary belongs.
-- *The Nemeth Braille Code for Mathematics and Science Notation, 1972 Revision*, with 2007–2015 updates — defines the distinct minus-sign and multiplication-sign symbols referenced throughout this document.
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, §1.2.6 (Mathematics and Science) and §1.3 (Partially Technical Works) — governs when a document's occasional math content requires disclosure on the Transcriber's Notes page.
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
 
----
+Read each passage. Decide which parts are math and should be flagged with `Ctrl+M`, and which stay literary.
 
-## Integrated practice: Why Toggle Math
+### Practice Document
 
-### Practice Passage
+```text
+1. The recipe uses 3-4 cups of flour, and the well-known baker, Anne-Marie, uses less.
+2. Subtract: 12 - 5 = 7. The x on the map marks the spot.
+3. Our flight leaves at 9-10 a.m. from Gate B-12.
+4. Find y when 2y + 6 = 20.
+5. The score was 21-14, a margin of 7 points.
+6. She multiplied 6 x 7 to get 42, then wrote an x next to her answer.
+```
 
-Decide, for every instance of a hyphen/dash or the letter "x," whether it needs `Ctrl+M` and Nemeth flagging, or should stay as plain literary text.
+### Tasks
 
-1. Maria's after-school job pays $12-$2 in taxes, leaving her $10 an hour.
-2. If a full box of pencils holds 24 and Maria has 24-9 left, how many has she used?
-3. The well-established rule states that 15-8 = 7.
-4. Mark an x in the box next to your favorite answer.
-5. Solve for x in the equation 3x+5 = 20.
-6. The x-ray showed no fractures, and the technician noted the reading as 3x4 centimeters.
-7. To find the area, multiply length x width, or write it as 6x4 = 24.
-8. The e-mail from the teacher explained that x, in this context, always represents an unknown number.
-9. Compute 100-x when x = 37.
-10. The bake sale made a profit of $45-$12 in supply costs, for a net gain the treasurer wrote as $33.
-11. Her T-shirt read "10x10 = 100" across the front in bold print.
-12. The zig-zag pattern on the rug repeats every 6-2 centimeters, according to the design notes — though the designer meant simply "every four centimeters," using an odd print convention.
-
----
+1. For each numbered item, list the text you would flag as math.
+2. For items 2 and 6, explain how to tell a hyphen from a minus and the letter x from a multiplication sign.
+3. Choose Nemeth Block or Nemeth Inline for each flagged expression.
 
 ### Answer Key
 
-1. "after-school" → **leave as literary text** (hyphenated compound word). `$12-$2` → **flag as math**; this is subtraction, not a hyphenated word.
-2. `24 - 9` → **flag as math**.
-3. "well-established" → **leave as literary text** (compound-word hyphen). `15-8 = 7` → **flag as math**.
-4. "Mark an x in the box" → **leave as literary text** — this "x" is an instruction to write the letter x, not an operator; there's no equation here at all.
-5. `3x+5 = 20` → **flag as math** (the whole equation, including the "x" used as a variable within it).
-6. "x-ray" → **leave as literary text** (a hyphenated compound word, not math). `3x4 centimeters` → **flag as math** — this "x" is functioning as a multiplication sign describing dimensions, not as the letter x or a variable.
-7. "length x width" → **flag as math** — even though it reads almost like prose, the "x" here is standing in for a multiplication operation between two named quantities. `6x4 = 24` → **flag as math**.
-8. "e-mail" → **leave as literary text** (hyphenated compound word). The later "x" ("x, in this context, always represents an unknown number") is a *reference to* the variable in running prose, not an equation — **leave as literary text**; the sentence is talking about x, not performing an operation with it.
-9. `100-x` → **flag as math** (subtraction with a variable). The later "x = 37" is part of the same mathematical statement and should be flagged along with it, not treated as a separate case.
-10. `$45-$12` → **flag as math**. "$33" standing alone as the stated result is just a number in prose, not itself requiring a fresh math flag beyond the equation it summarizes — but the equation `$45-$12` = the amount does need flagging.
-11. "T-shirt" → **leave as literary text** (hyphenated compound word). `10x10 = 100` → **flag as math**, even though it's printed inside quotation marks on the shirt — the content is still a multiplication equation regardless of where it physically appears in the source.
-12. "zig-zag" → **leave as literary text** (hyphenated compound word). `6-2 centimeters` → **flag as math** — this is genuinely a subtraction expression in the design notes, even though the sentence goes on to explain, in prose, that the designer really just meant "four centimeters." The equation itself is still math and should be flagged as such; only the surrounding explanatory prose stays literary.
+1. Item 1: none (a range and a name). Item 2: "12 - 5 = 7" only. Item 3: none (a time range and a gate number). Item 4: "2y + 6 = 20". Item 5: none (a score). Item 6: "6 x 7" only (and the product, if you treat it as part of the same expression).
+2. A minus sign sits between quantities in an operation, and a hyphen joins words or marks a range. The letter x on a map marks a place, while "6 x 7" is multiplication. Meaning decides, not appearance (UEB3 Sec. 3.9, 3.17, and 7.2).
+3. Short expressions inside a sentence use **Inline**. A displayed standalone equation uses **Block**. Item 4's equation is Inline if it is run into the sentence and Block if it is displayed on its own line.
 
 ---
 
-### Source Citations
+## Source Citations
 
-- *The Rules of Unified English Braille*, §14.6 (Nemeth Code within UEB Text) — defines the code-switching mechanism that requires an explicit boundary between literary and math symbol sets, which is what the Math Translation Toggle implements in BrailleBlaster.
-- Braille Authority of North America,  *Guidance for Transcription Using the Nemeth Code within UEB Contexts* — practical guidance on identifying where a math/literary boundary belongs.
-- *The Nemeth Braille Code for Mathematics and Science Notation, 1972 Revision*, with 2007–2015 updates — defines the distinct minus-sign and multiplication-sign symbols referenced throughout this document.
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, §1.2.6 (Mathematics and Science) and §1.3 (Partially Technical Works) — governs when a document's occasional math content requires disclosure on the Transcriber's Notes page.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **UEB3 Sec. 14.1–14.3** — Code Switching: purpose, when, and how to use code switching indicators.
+- **UEB3 Sec. 14.6** — Nemeth Code within UEB Text. The boundary between literary and math symbols that the Math Translation Toggle implements.
+- **UEB3 Sec. 3.9, 3.17** — Crosses; Mathematical signs (the letter x versus the multiplication sign; plus, minus, equals).
+- **UEB3 Sec. 7.2** — Dash, low line, long dash, and hyphen (hyphen versus minus).
+- **BF2016 Sec. 1.2–1.3** — Technical and Specialized Materials; Partially Technical Works.
+- **BF2016 Sec. 3.4** — Transcriber's Notes: Technical Codes.
+- **NEM2022 (general)** — Nemeth Code rules for the notation taught in this lesson. Section numbers are not itemized here; consult the Index of NEM2022.
+- **NFB-MATH (general)** — Training reference for UEB with Nemeth.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+| UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
+| NEM2022 Sec. X | *The Nemeth Braille Code for Mathematics and Science Notation* (2022). Braille Authority of North America (BANA). Section number. | Nemeth Code mathematics and science notation within UEB contexts. Replaces the 1972 Revision and its updates. |
+| NFB-MATH Lesson N | *Mathematics Braille Transcribing: UEB with Nemeth lesson manual*, 2nd ed. (2025). National Federation of the Blind (NFB). Lesson number. | Practical training reference for UEB with Nemeth. Secondary to the standards above. |
+
+*Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
+
+### References
+
+- International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- Braille Authority of North America. (2022). *The Nemeth braille code for mathematics and science notation 2022*. Braille Authority of North America. https://brailleauthority.org/nemeth-code
+- National Federation of the Blind. (2025). *Mathematics braille transcribing: UEB with Nemeth lesson manual* (2nd ed.). National Federation of the Blind. https://www.nfb.org/programs-services/braille-certification/mathematics-braille-transcribing
+- Braille Authority of North America. (n.d.). *Guidance for transcription using the Nemeth Code within UEB contexts*. Braille Authority of North America. https://brailleauthority.org/nemeth-code

@@ -1,11 +1,11 @@
 # Lesson 43: Braille Formats Crosswalk
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 90 minutes
-> - \*\*Prerequisites:\*\* [Lesson 5](05-heading-levels.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 90 minutes
+- **Prerequisites:** [Lesson 5](05-heading-levels.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -32,7 +32,7 @@ Every lesson in this course says *what BrailleBlaster does*. A transcriber also 
 Read the **hierarchy of authority** first. Then use the **crosswalk** as an index: find your topic, go to the sections it lists, and read the rule in your own copy of the book. The section numbers in the table were taken from the lessons in this course, where each is cited and explained.
 
 > [!NOTE]
-> This course does not reproduce \*Braille Formats 2016\*, which is a published standard. It cites section numbers, and summarizes in its own words. \*\*Always read the rule in the book.\*\* Section numbers can change between editions, so check them against your copy.
+> This course does not reproduce *Braille Formats 2016*, which is a published standard. It cites section numbers, and summarizes in its own words. **Always read the rule in the book.** Section numbers can change between editions, so check them against your copy.
 
 ---
 
@@ -54,7 +54,7 @@ The first three are written down and are the same for everyone. The fourth is sp
 
 ### How a Braille Formats rule is built
 
-The standard is organized like a legal text. It uses decimal numbers: **§4** is the chapter on headings, **§4.2** a section of it, **§4.2.1** a rule within the section. A rule may have lettered sub-rules, such as **§8.5.1(b)**.
+The standard is organized like a legal text. It uses decimal numbers: **BF2016 Sec. 4** is the chapter on headings, **BF2016 Sec. 4.2** a section of it, **BF2016 Sec. 4.2.1** a rule within the section. A rule may have lettered sub-rules, such as **BF2016 Sec. 8.5.1(b)**.
 
 Three kinds of text help you read it:
 
@@ -70,15 +70,15 @@ Three kinds of text help you read it:
 
 | Topic | Course lesson | Where the course cites the standard |
 | ----- | ------------- | ----------------------------------- |
-| **Scope: math and science, partially technical works** | [7](07-math-translation-toggle.md), [8](08-ascii-math-hub.md) | Braille Formats **§1.2.6** and **§1.3** |
-| **Nemeth Code within UEB text** | [7](07-math-translation-toggle.md) | UEB Rules **§14.6** |
-| **Headings: the three formats and their hierarchy** | [5](05-heading-levels.md) | **§4.1** to **§4.3**; centered **§4.4**; cell 5 **§4.5**; cell 7 **§4.6**; the compression rule **§4.2.1**; the order **§4.2.2** and **§4.6.6**; paragraph headings **§4.8** |
-| **Typeforms: when to keep or ignore emphasis** | [3](03-typeface-emphasis.md) | **§5.1** (fundamentals, especially **§5.1.4** to **§5.1.6**); **§5.2**; **§5.3** (when emphasis may be ignored, **§5.3.1** to **§5.3.11**); **§5.4** (when to keep it); **§5.6** and **§5.7** (the indicator rules) |
-| **Typeform indicators: symbol, word, passage** | [3](03-typeface-emphasis.md) | UEB Rules **§9.1** to **§9.5** |
-| **Emphasis in headings** | [3](03-typeface-emphasis.md), [5](05-heading-levels.md) | **§5.3.1**, **§4.3.7** |
-| **Lists: fundamentals and simple lists** | [6](06-list-formatting.md) | **§8.1**, **§8.3** (simple lists use margins 1-3, **§8.3.1**) |
-| **Nested lists and the margin formula** | [6](06-list-formatting.md) | **§8.5**, especially **§8.5.1** |
-| **Bulleted lists and outlines** | [6](06-list-formatting.md) | **§8.6**, **§8.8** |
+| **Scope: math and science, partially technical works** | [7](07-math-translation-toggle.md), [8](08-ascii-math-hub.md) | **BF2016 Sec. 1.2.6** and **BF2016 Sec. 1.3** |
+| **Nemeth Code within UEB text** | [7](07-math-translation-toggle.md) | UEB3 Sec. 14.6 |
+| **Headings: the three formats and their hierarchy** | [5](05-heading-levels.md) | **BF2016 Sec. 4.1** to **Sec. 4.3**; centered **BF2016 Sec. 4.4**; cell 5 **BF2016 Sec. 4.5**; cell 7 **BF2016 Sec. 4.6**; the compression rule **BF2016 Sec. 4.2.1**; the order **BF2016 Sec. 4.2.2** and **BF2016 Sec. 4.6.6**; paragraph headings **BF2016 Sec. 4.8** |
+| **Typeforms: when to keep or ignore emphasis** | [3](03-typeface-emphasis.md) | **BF2016 Sec. 5.1** (fundamentals, especially **BF2016 Sec. 5.1.4** to **Sec. 5.1.6**); **BF2016 Sec. 5.2**; **BF2016 Sec. 5.3** (when emphasis may be ignored, **BF2016 Sec. 5.3.1** to **Sec. 5.3.11**); **BF2016 Sec. 5.4** (when to keep it); **BF2016 Sec. 5.6** and **BF2016 Sec. 5.7** (the indicator rules) |
+| **Typeform indicators: symbol, word, passage** | [3](03-typeface-emphasis.md) | UEB3 Sec. 9.1 to 9.5 |
+| **Emphasis in headings** | [3](03-typeface-emphasis.md), [5](05-heading-levels.md) | **BF2016 Sec. 5.3.1**, **BF2016 Sec. 4.3.7** |
+| **Lists: fundamentals and simple lists** | [6](06-list-formatting.md) | **BF2016 Sec. 8.1**, **BF2016 Sec. 8.3** (simple lists use margins 1-3, **BF2016 Sec. 8.3.1**) |
+| **Nested lists and the margin formula** | [6](06-list-formatting.md) | **BF2016 Sec. 8.5**, especially **BF2016 Sec. 8.5.1** |
+| **Bulleted lists and outlines** | [6](06-list-formatting.md) | **BF2016 Sec. 8.6**, **BF2016 Sec. 8.8** |
 
 ### Where to look for the rest
 
@@ -147,11 +147,11 @@ Use the crosswalk and, if you have it, your copy of the standard.
 
 ### Answer Key
 
-1. **§4.2.1**, in the section on heading hierarchy.
-2. **§5.3.1** (when emphasis may be ignored), together with **§4.3.7** (emphasis in headings). Emphasis on *part* of a heading may need to be kept for distinction.
-3. **§8.3.1**. A simple list uses margins **1-3**: the first line starts in cell 1, and any runover starts in cell 3.
+1. **BF2016 Sec. 4.2.1**, in the section on heading hierarchy.
+2. **BF2016 Sec. 5.3.1** (when emphasis may be ignored), together with **BF2016 Sec. 4.3.7** (emphasis in headings). Emphasis on *part* of a heading may need to be kept for distinction.
+3. **BF2016 Sec. 8.3.1**. A simple list uses margins **1-3**: the first line starts in cell 1, and any runover starts in cell 3.
 4. The **Nemeth Code** decides the symbol. Braille Formats decides how a math expression sits on the page.
-5. **Braille Formats**, in the centered-heading section (**§4.4.1**: a centered heading is preceded and followed by a blank line).
+5. **Braille Formats**, in the centered-heading section (**BF2016 Sec. 4.4.1**: a centered heading is preceded and followed by a blank line).
 6. The **student's team**, within what the standard allows. The style sheet is the default for the agency, and the student's needs take priority. Record the exception in the production log.
 7. It is **your judgment**. *May* is not a requirement. Decide from the reader's point of view, and record why.
 8. Your answer depends on your copy. Add it to the "where to look" table, and record the edition.
@@ -169,6 +169,32 @@ Use the crosswalk and, if you have it, your copy of the standard.
 
 ## Source Citations
 
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html), the sections cited in Lessons 3, 5, 6, 7, and 8 of this course.
-- International Council on English Braille, *The Rules of Unified English Braille*, at [iceb.org](https://iceb.org/) and the Braille Authority of North America at [brailleauthority.org](https://www.brailleauthority.org/).
-- [Policy and Standards Background](../reference/policy-background.md).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 1.2–1.3** — Technical and Specialized Materials; Partially Technical Works.
+- **BF2016 Sec. 4.1–4.6** — Headings.
+- **BF2016 Sec. 5.1–5.3** — Typeforms.
+- **BF2016 Sec. 8.1–8.8** — Lists.
+- **UEB3 Sec. 9.1–9.5** — Typeforms.
+- **UEB3 Sec. 14.6** — Nemeth Code within UEB Text.
+
+### Other sources used
+
+- Policy and Standards Background.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+| UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
+
+*Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
+- Course document: *Policy and Standards Background* (../reference/policy-background.md).

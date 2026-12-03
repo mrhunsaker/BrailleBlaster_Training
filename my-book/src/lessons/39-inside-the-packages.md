@@ -1,11 +1,11 @@
 # Lesson 39: Inside the Packages: DOCX, ODT, EPUB, eBraille, NIMAS, and BBX
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 2 hr 30 min
-> - \*\*Prerequisites:\*\* [Lesson 37](37-reading-xml.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 2 hr 30 min
+- **Prerequisites:** [Lesson 37](37-reading-xml.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Decide when looking inside a file is the fastest way to solve an import problem.
 
 > [!TIP]
-> \*\*Practice files:\*\* `word-01-well-structured.docx`, `word-02-flat-structure.docx`, `word-05-braille-aware-styles.docx`, `sample.odt`, `sample.epub`, and `nimas-style-sample.zip` in the [sample files](../samples/index.md).
+> **Practice files:** `word-01-well-structured.docx`, `word-02-flat-structure.docx`, `word-05-braille-aware-styles.docx`, `sample.odt`, `sample.epub`, and `nimas-style-sample.zip` in the [sample files](../samples/index.md).
 
 > [!IMPORTANT]
 > Inspect packages without modifying the original archive. Work on a copy, preserve the internal directory structure when repackaging, and do not assume that changing one XML file leaves the manifest, references, or signatures consistent.
@@ -37,7 +37,7 @@ Almost every format in this course is a **zip file** that holds XML. This lesson
 Read **The Concept**, then run the commands in **Step by step** on the sample files. You need only a zip tool and a terminal, or a text editor.
 
 > [!NOTE]
-> On Windows, you can copy the file, change its extension to `.zip`, and open it in File Explorer. In a terminal, `unzip` works on Linux and macOS, and `python3 -m zipfile -l file.docx` works anywhere Python is installed. Always work on a \*\*copy\*\*.
+> On Windows, you can copy the file, change its extension to `.zip`, and open it in File Explorer. In a terminal, `unzip` works on Linux and macOS, and `python3 -m zipfile -l file.docx` works anywhere Python is installed. Always work on a **copy**.
 
 ---
 
@@ -87,7 +87,7 @@ Compare a **fake heading** from the flat file. There is no `pStyle`. It has only
 A character style, such as *Emphasis* or *Strong*, appears as `<w:rStyle w:val="Emphasis"/>` inside a run, not as direct formatting.
 
 > [!IMPORTANT]
-> `document.xml` records a style by its \*\*ID\*\*, which has no spaces: `BBEmptyParagraph`. The \*\*name\*\* you see in Word, `BB Empty Paragraph`, is stored in `styles.xml`. BrailleBlaster, through Pandoc, matches on the \*\*name\*\*.
+> `document.xml` records a style by its **ID**, which has no spaces: `BBEmptyParagraph`. The **name** you see in Word, `BB Empty Paragraph`, is stored in `styles.xml`. BrailleBlaster, through Pandoc, matches on the **name**.
 
 ### ODT: OpenDocument Text
 
@@ -182,7 +182,7 @@ A **BBZ** is a zip. In BrailleBlaster's code, it holds:
 A file you imported from Word or Markdown is saved as a BBZ.
 
 > [!WARNING]
-> Do not edit a BBX or BBZ by hand unless you have a backup and a reason. A small mistake can make the document unreadable. These formats are for \*\*reading\*\*, to understand what BrailleBlaster did.
+> Do not edit a BBX or BBZ by hand unless you have a backup and a reason. A small mistake can make the document unreadable. These formats are for **reading**, to understand what BrailleBlaster did.
 
 ---
 
@@ -281,8 +281,20 @@ This lists the style *names*, which is what BrailleBlaster reads.
 
 ## Source Citations
 
-- The BrailleBlaster program source (the conversion script `bbx.lua` and the Pandoc loader), read at commit `369176b`, with the conversion tests run using Pandoc 3.12.1, the version BrailleBlaster bundles, the BBX output of `bbx.lua`, the BBZ archiver, and the eBraille packager.
-- ECMA International, *ECMA-376: Office Open XML File Formats*, at [ecma-international.org](https://ecma-international.org/publications-and-standards/standards/ecma-376/).
-- OASIS, *Open Document Format for Office Applications (OpenDocument)*, at [oasis-open.org](https://www.oasis-open.org/).
-- W3C, *EPUB 3*, at [w3.org/TR/epub-33](https://www.w3.org/TR/epub-33/).
-- [Lesson 19](19-ebraille.md) for the eBraille specification.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Other sources used
+
+- BrailleBlaster program source (conversion script bbx.lua and the Pandoc loader), read at commit 369176b, with conversion tests run on Pandoc 3.12.1, the version BrailleBlaster bundles.
+- ECMA-376, Office Open XML.
+- OASIS OpenDocument.
+- W3C, EPUB 3.3.
+- DAISY, eBraille 1.0 (see Lesson 19).
+
+### References
+
+- **BBSRC.** American Printing House for the Blind. (n.d.). *BrailleBlaster* [Source code, read at commit 369176b]. GitHub. https://github.com/aphtech/brailleblaster
+- Ecma International. (n.d.). *ECMA-376: Office Open XML file formats*. Ecma International. https://ecma-international.org/publications-and-standards/standards/ecma-376/
+- OASIS. (n.d.). *Open Document Format for Office Applications (OpenDocument)*. OASIS. https://www.oasis-open.org/
+- World Wide Web Consortium. (n.d.). *EPUB 3.3*. World Wide Web Consortium. https://www.w3.org/TR/epub-33/
+- DAISY Consortium. (n.d.). *eBraille 1.0*. DAISY Consortium. https://daisy.github.io/ebraille/published/1.0/

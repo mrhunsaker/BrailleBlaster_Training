@@ -1,11 +1,11 @@
 # Lesson 17: What Pandoc Does for BrailleBlaster
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 2: Advanced Lessons
-> - \*\*Suggested time:\*\* about 60 minutes
-> - \*\*Prerequisites:\*\* [Lesson 14](14-importing-markdown-and-opendocument.md), [Lesson 15](15-importing-latex-xml-nimas-epub.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 2: Advanced Lessons
+- **Suggested time:** about 60 minutes
+- **Prerequisites:** [Lesson 14](14-importing-markdown-and-opendocument.md), [Lesson 15](15-importing-latex-xml-nimas-epub.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -16,10 +16,10 @@ By the end of this lesson you will be able to:
 - Use "convert to HTML first" as a deliberate troubleshooting step.
 
 > [!NOTE]
-> \*\*Handbook:\*\* BrailleBlaster \*\*bundles its own copy of Pandoc\*\* (version 3.12.1 in the source examined) and runs the result through its own conversion script, `bbx.lua`. What survives a conversion is decided by that script, not by Pandoc alone. See [Lessons 33](33-what-makes-a-good-source.md) and [34](34-markdown-syntax-guide.md), and the [Pandoc Cookbook](../reference/pandoc-cookbook.md).
+> **Handbook:** BrailleBlaster **bundles its own copy of Pandoc** (version 3.12.1 in the source examined) and runs the result through its own conversion script, `bbx.lua`. What survives a conversion is decided by that script, not by Pandoc alone. See [Lessons 33](33-what-makes-a-good-source.md) and [34](34-markdown-syntax-guide.md), and the [Pandoc Cookbook](../reference/pandoc-cookbook.md).
 
 > [!TIP]
-> \*\*More practice:\*\* the [Pandoc Cookbook](../reference/pandoc-cookbook.md) and [Lab 3](../labs/lab-3-when-latex-misbehaves.md).
+> **More practice:** the [Pandoc Cookbook](../reference/pandoc-cookbook.md) and [Lab 3](../labs/lab-3-when-latex-misbehaves.md).
 
 > [!NOTE]
 > Pandoc conversion is one stage in a larger pipeline. A construct supported by Pandoc can still be altered or discarded by BrailleBlaster's own conversion script, so verify behavior in the installed application and against the source rather than general Pandoc documentation alone.
@@ -239,98 +239,48 @@ This is **not a Pandoc decision**. It is an instructional BrailleBlaster decisio
 
 ---
 
-## Source Citations
+## Integrated practice: Predicting Pandoc Conversions
 
-- Pandoc official documentation — Pandoc as a universal document converter and its reader/AST/writer architecture.
-- Pandoc User's Guide — conversion is structural and can be lossy when the source is more expressive than Pandoc's intermediate model.
-- BrailleBlaster User Manual — Pandoc-supported document types and LaTeX import.
-- BrailleBlaster current release information — Pandoc importer fixes and version reporting.
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
 
----
-
-## Integrated practice: What Pandoc Does for BrailleBlaster
+Predict what survives conversion for each source feature.
 
 ### Practice Document
 
-#### Scenario 1 — DOCX
-
 ```text
-A Word document contains:
-- Heading styles
-- A numbered list
-- Bold vocabulary
-- A complex table
+1. A heading that is bold text but has no heading style
+2. A real Heading 2
+3. Text colored red
+4. A footnote
+5. A table of merged cells
 ```
 
-#### Scenario 2 — Markdown
+### Tasks
 
-```text
-A Markdown document contains:
-- headings
-- nested lists
-- links
-- footnotes
-- simple math
-```
-
-#### Scenario 3 — LaTeX
-
-```text
-A LaTeX document contains:
-- sections
-- equations
-- a package-specific command
-- a custom page layout
-```
-
-#### Scenario 4 — conversion loss
-
-```text
-The imported document has the correct words,
-but its original 2-inch print margins are gone.
-```
-
-#### Scenario 5 — Braille-specific decision
-
-```text
-The imported text contains a paragraph that a teacher wants
-to be uncontracted because the student has not yet learned
-the relevant contractions.
-```
-
----
+1. Mark each feature likely to survive, likely to be lost, or needing a check.
+2. When should you convert a troublesome file to HTML first?
+3. Does Pandoc apply braille formatting rules?
 
 ### Answer Key
 
-#### Scenario 1
-
-Pandoc/BrailleBlaster can preserve much of the structural content, but the complex table requires direct verification. The final braille table structure is not determined by Word's visual appearance alone.
-
-#### Scenario 2
-
-Headings and lists are structural information that can be imported. Links and footnotes may also be represented, but they must be checked in BrailleBlaster. Simple math needs verification in the math workflow.
-
-#### Scenario 3
-
-Sections and supported math can be imported. A package-specific command or unusual page-layout feature may not survive as intended. If BrailleBlaster cannot interpret the source correctly, the manual recommends considering conversion to HTML as an intermediate route for difficult LaTeX.
-
-#### Scenario 4
-
-This is expected behavior for a general document converter. Pandoc's internal representation does not preserve every source-format detail, and exact margin size is not the same thing as semantic document structure.
-
-#### Scenario 5
-
-This is **not a Pandoc decision**. It is an instructional BrailleBlaster decision. Use the Contraction Relaxer or an appropriate translation setting to implement the teacher's instructional goal.
-
-#### Core principle
-
-**Pandoc moves structure across formats. BrailleBlaster turns that structure into a braille document. The teacher/transcriber remains responsible for the final instructional and braille decisions.**
+1. (1) Lost as a heading; it arrives as bold text. (2) Survives. (3) Likely lost. (4) Needs a check. (5) Needs a check because merged cells often simplify.
+2. When a format is poorly supported or the result is wrong, as a deliberate troubleshooting step.
+3. No. Pandoc converts structure. BrailleBlaster applies the braille rules.
 
 ---
 
-### Source Citations
+## Source Citations
 
-- Pandoc official documentation — Pandoc as a universal document converter and its reader/AST/writer architecture.
-- Pandoc User's Guide — conversion is structural and can be lossy when the source is more expressive than Pandoc's intermediate model.
-- BrailleBlaster User Manual — Pandoc-supported document types and LaTeX import.
-- BrailleBlaster current release information — Pandoc importer fixes and version reporting.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Other sources used
+
+- BBUG3, "Making Math" (Pandoc-supported document types, LaTeX support, and converting to HTML with TeX4ht when a LaTeX package is unsupported).
+- Pandoc user's guide: Pandoc as a universal converter with a reader, intermediate model, and writer. Conversion is structural and can be lossy.
+- BBREL: Pandoc importer fixes and version reporting.
+
+### References
+
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- MacFarlane, J. (n.d.). *Pandoc user's guide*. https://pandoc.org/MANUAL.html
+- **BBREL.** American Printing House for the Blind. (n.d.). *BrailleBlaster releases* [Release notes]. GitHub. https://github.com/aphtech/brailleblaster/releases

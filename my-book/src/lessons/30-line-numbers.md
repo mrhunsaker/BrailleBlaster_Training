@@ -1,11 +1,11 @@
 # Lesson 30: Line Numbers for Prose and Poetry
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 4: Specialized Content
-> - \*\*Suggested time:\*\* about 60 minutes
-> - \*\*Prerequisites:\*\* [Lesson 4](04-layout-styles.md), [Lesson 18](18-advanced-formatting.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 4: Specialized Content
+- **Suggested time:** about 60 minutes
+- **Prerequisites:** [Lesson 4](04-layout-styles.md), [Lesson 18](18-advanced-formatting.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -145,5 +145,24 @@ This is **prose**, printed in a textbook with a line number beside every fifth p
 
 ## Source Citations
 
-- BrailleBlaster User Guide (the 3.x documentation), at [aphtech.github.io/brailleblaster-docs](https://aphtech.github.io/brailleblaster-docs/) and the source repository [github.com/aphtech/brailleblaster-docs](https://github.com/aphtech/brailleblaster-docs): "Line Numbering" (Inserting Line Numbers, Editing Line Numbers).
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 15.1** — Line-Numbered Text: Fundamentals.
+- **BF2016 Sec. 15.3–15.5** — General Provisions; Line-Numbered Prose; Line-Numbered Poetry.
+
+### Other sources used
+
+- BBUG3, "Line Numbering": Inserting Line Numbers and Editing Line Numbers.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

@@ -1,11 +1,11 @@
 # Lesson 28: Editing the Translation
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 4: Specialized Content
-> - \*\*Suggested time:\*\* about 90 minutes
-> - \*\*Prerequisites:\*\* [Lesson 3](03-typeface-emphasis.md), [Lesson 7](07-math-translation-toggle.md), [Lesson 11](11-contraction-relaxer.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 4: Specialized Content
+- **Suggested time:** about 90 minutes
+- **Prerequisites:** [Lesson 3](03-typeface-emphasis.md), [Lesson 7](07-math-translation-toggle.md), [Lesson 11](11-contraction-relaxer.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -33,7 +33,7 @@ This lesson pulls together the translation-editing tools into one decision guide
 Read **The Concept**, then use the **decision table** in the practice. Work with a short, private practice document, never a real student's file.
 
 > [!WARNING]
-> The tools in this lesson can \*\*send information outside your computer\*\*. Saving a correction \*\*globally\*\* submits it to APH. Do not use real student names, addresses, or other private information in anything you save globally. Use \*\*Save Translation Locally\*\* unless you are sure.
+> The tools in this lesson can **send information outside your computer**. Saving a correction **globally** submits it to APH. Do not use real student names, addresses, or other private information in anything you save globally. Use **Save Translation Locally** unless you are sure.
 
 ---
 
@@ -112,7 +112,7 @@ When BrailleBlaster meets a Unicode character it has no braille for, such as the
 3. Click **Cancel** to return without changes.
 
 > [!TIP]
-> BrailleBlaster 3.x also has \*\*Tools > Spell Check\*\*. Spell-check the print text before you transcribe, and fix print typos in the source or the Print View, so that you do not "correct" a translation that was only a typing mistake.
+> BrailleBlaster 3.x also has **Tools > Spell Check**. Spell-check the print text before you transcribe, and fix print typos in the source or the Print View, so that you do not "correct" a translation that was only a typing mistake.
 
 ---
 
@@ -173,5 +173,28 @@ The code is a1b2c3. The Spanish word is ñandú.
 
 ## Source Citations
 
-- BrailleBlaster User Guide (the 3.x documentation), at [aphtech.github.io/brailleblaster-docs](https://aphtech.github.io/brailleblaster-docs/) and the source repository [github.com/aphtech/brailleblaster-docs](https://github.com/aphtech/brailleblaster-docs): "Modifying the Braille Translation" (Entering Braille Directly, Changing the Text Translation, Correcting the Braille Translation, Viewing Past Corrections).
-- The Liblouis project, [liblouis.io](https://liblouis.io/).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **UEB3 Sec. 2.3** — Following print.
+- **UEB3 Sec. 2.5** — Grades of braille.
+
+### Other sources used
+
+- BBUG3, "Modifying the Braille Translation": Entering Braille Directly into a Document (Six Key Mode), Changing the Text Translation, and Correcting the Braille Translation.
+- Liblouis, the translation engine.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
+
+*Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
+
+### References
+
+- International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- Liblouis Project. (n.d.). *Liblouis*. https://liblouis.io/

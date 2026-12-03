@@ -1,11 +1,11 @@
 # Lesson 44: Quick-Reference Cards
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 90 minutes
-> - \*\*Prerequisites:\*\* [Lesson 33](33-what-makes-a-good-source.md), [Lesson 41](41-text-encoding-and-braille-characters.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 90 minutes
+- **Prerequisites:** [Lesson 33](33-what-makes-a-good-source.md), [Lesson 41](41-text-encoding-and-braille-characters.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -34,7 +34,7 @@ This lesson is a set of cards. Print them, braille them, or keep them in a windo
 The **braille cards** list indicators as dot numbers, as Unicode cells, and as Braille ASCII. All three were generated from the dot numbers by the formula in [Lesson 41](41-text-encoding-and-braille-characters.md), so they agree with one another. The **print-source cards** repeat the key results of Lessons 33 to 42 in one place.
 
 > [!IMPORTANT]
-> \*\*These cards are reminders and not the rules.\*\* They list the \*cells\* for common indicators. They do not say \*\*when\*\* to use them, and the rules for that are long. For the rules, read \*The Rules of Unified English Braille\* and the \*Nemeth Braille Code\*, and check every card against your copy of the book. The cards were prepared for this course and have not been reviewed by a certified transcriber. Treat any difference as a mistake in the card.
+> **These cards are reminders and not the rules.** They list the *cells* for common indicators. They do not say **when** to use them, and the rules for that are long. For the rules, read *The Rules of Unified English Braille* and the *Nemeth Braille Code*, and check every card against your copy of the book. The cards were prepared for this course and have not been reviewed by a certified transcriber. Treat any difference as a mistake in the card.
 
 ---
 
@@ -262,5 +262,28 @@ tesseract page-1.png out -l eng
 
 ## Source Citations
 
-- International Council on English Braille, *The Rules of Unified English Braille*, and Braille Authority of North America, *The Nemeth Braille Code for Mathematics and Science Notation*, which govern every cell on the braille cards. The cells were generated from their dot numbers with the formula in [Lesson 41](41-text-encoding-and-braille-characters.md).
-- The print-source cards summarize [Lessons 33 to 42](33-what-makes-a-good-source.md), whose sources are listed there.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **UEB3 Appendix 3** — Symbols List.
+- **NEM2022 (general)** — Nemeth Code rules for the notation taught in this lesson. Section numbers are not itemized here; consult the Index of NEM2022.
+
+### Other sources used
+
+- Lessons 33 to 42 (print-source cards summarize them).
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
+| NEM2022 Sec. X | *The Nemeth Braille Code for Mathematics and Science Notation* (2022). Braille Authority of North America (BANA). Section number. | Nemeth Code mathematics and science notation within UEB contexts. Replaces the 1972 Revision and its updates. |
+
+*Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
+
+### References
+
+- International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
+- Braille Authority of North America. (2022). *The Nemeth braille code for mathematics and science notation 2022*. Braille Authority of North America. https://brailleauthority.org/nemeth-code
+- Course document: *Policy and Standards Background* (../reference/policy-background.md).

@@ -1,11 +1,11 @@
 # Lesson 27: Images and Tactile Graphics
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 4: Specialized Content
-> - \*\*Suggested time:\*\* about 90 minutes
-> - \*\*Prerequisites:\*\* [Lesson 4](04-layout-styles.md), [Lesson 22](22-transcribers-notes.md), [Lesson 26](26-controlling-the-page.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 4: Specialized Content
+- **Suggested time:** about 90 minutes
+- **Prerequisites:** [Lesson 4](04-layout-styles.md), [Lesson 22](22-transcribers-notes.md), [Lesson 26](26-controlling-the-page.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -18,7 +18,7 @@ By the end of this lesson you will be able to:
 - Plan the facing-page and blank-page needs of a tactile graphic in an interpoint volume.
 
 > [!NOTE]
-> \*\*Handbook:\*\* [Lesson 46](46-image-description-and-tactile-graphics-resources.md) teaches how to \*write\* a good description and where the tactile graphics guidelines are.
+> **Handbook:** [Lesson 46](46-image-description-and-tactile-graphics-resources.md) teaches how to *write* a good description and where the tactile graphics guidelines are.
 
 > [!IMPORTANT]
 > A print caption and a transcriber-written description are not interchangeable. Preserve the caption as source content and add a separate, objective description only when it gives the reader information needed to understand the image.
@@ -48,7 +48,7 @@ Before choosing a tool, ask what job the image does:
 - **It is decoration.** A border, a logo, a stock photo. Check your agency's rules, but decoration generally does not need a graphic.
 
 > [!NOTE]
-> Describe what the image \*\*shows\*\*, not what you think it means. Keep descriptions objective, and leave interpretation to the reader and the teacher.
+> Describe what the image **shows**, not what you think it means. Keep descriptions objective, and leave interpretation to the reader and the teacher.
 
 ### Caption and description are different things
 
@@ -157,6 +157,32 @@ Figure 4 The parts of a plant cell.
 
 ## Source Citations
 
-- BrailleBlaster User Guide (the 3.x documentation), at [aphtech.github.io/brailleblaster-docs](https://aphtech.github.io/brailleblaster-docs/) and the source repository [github.com/aphtech/brailleblaster-docs](https://github.com/aphtech/brailleblaster-docs): "Working with Tactile Graphics" and "Caption Styles."
-- The BrailleBlaster source code, `ImagePlaceholder.kt` (the Insert Image Placeholder window) and the `ImageGroupImportFixer` test (alt text becoming a Transcriber's Note).
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 6.1–6.4** — Illustrative Materials: Fundamentals; Format; Descriptions; Omitted Illustrations.
+- **BF2016 Sec. 6.11** — When a Tactile Graphic Is Not Produced.
+- **GSTG Sec. 1.1–1.8, p. 1-1** — Criteria for Including a Tactile Graphic.
+- **GSTG Sec. 5.1–5.2, p. 5-1** — Placement of Tactile Graphic; Order of Elements.
+- **GSTG Sec. 5.4, p. 5-10** — Description of Print Illustrations.
+- **GSTG Sec. 5.5–5.6, p. 5-14** — Illustration Captions; Transcriber's Note: Content and Format.
+
+### Other sources used
+
+- BBUG3, "Working with Tactile Graphics": Creating Blank Space for a Tactile Graphic and Attaching Images to Image Placeholders.
+- BrailleBlaster source: ImagePlaceholder.kt and the ImageGroupImportFixer test (alt text becoming a Transcriber's Note).
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+| GSTG Sec. X.X, p. NNN | *Guidelines and Standards for Tactile Graphics*, 2022 ed. Braille Authority of North America (BANA). Section number and page number. | Governing standard for all tactile graphic production and proofreading. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- Braille Authority of North America. (2022). *Guidelines and standards for tactile graphics* (2022 ed.). Braille Authority of North America. https://www.brailleauthority.org/guidelines-and-standards-tactile-graphics
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- **BBSRC.** American Printing House for the Blind. (n.d.). *BrailleBlaster* [Source code, read at commit 369176b]. GitHub. https://github.com/aphtech/brailleblaster

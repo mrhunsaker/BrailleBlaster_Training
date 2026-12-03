@@ -1,11 +1,11 @@
 # Lesson 14: Importing Source Formats I: Markdown and OpenDocument
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 2: Advanced Lessons
-> - \*\*Suggested time:\*\* about 2 hours
-> - \*\*Prerequisites:\*\* [Lesson 2](02-opening-word-documents.md), [Lesson 4](04-layout-styles.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 2: Advanced Lessons
+- **Suggested time:** about 2 hours
+- **Prerequisites:** [Lesson 2](02-opening-word-documents.md), [Lesson 4](04-layout-styles.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -16,10 +16,10 @@ By the end of this lesson you will be able to:
 - Spot the Markdown list problem that needs checking after import.
 
 > [!NOTE]
-> \*\*Handbook:\*\* Before you import, read [Lesson 34](34-markdown-syntax-guide.md) and [Lesson 36](36-libreoffice-openoffice-and-google-docs.md). In testing, a Markdown \*\*line block\*\* (lines starting with `|`) makes the import \*\*fail\*\*, an \*\*image alone on a line\*\* is dropped with its caption, and the \*\*YAML title\*\* is ignored. An `.odt` file loses style names that a `.docx` keeps.
+> **Handbook:** Before you import, read [Lesson 34](34-markdown-syntax-guide.md) and [Lesson 36](36-libreoffice-openoffice-and-google-docs.md). In testing, a Markdown **line block** (lines starting with `|`) makes the import **fail**, an **image alone on a line** is dropped with its caption, and the **YAML title** is ignored. An `.odt` file loses style names that a `.docx` keeps.
 
 > [!TIP]
-> \*\*More practice:\*\* real files in the [sample files](../samples/index.md) and [Lab 2: Import Comparison](../labs/lab-2-import-comparison.md).
+> **More practice:** real files in the [sample files](../samples/index.md) and [Lab 2: Import Comparison](../labs/lab-2-import-comparison.md).
 
 > [!WARNING]
 > Do not assume that Markdown and ODT preserve the same structures as DOCX. After import, explicitly compare headings, lists, images and captions, tables, title information, and any line-oriented or custom formatting with the original file.
@@ -262,218 +262,58 @@ At minimum:
 
 ---
 
+## Integrated practice: Markdown and OpenDocument Imports
+
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
+
+Predict what will arrive and what you must check. These files are new.
+
+### Practice Document
+
+```text
+File 1: recipe.md
+# Pancakes
+## Ingredients
+- flour
+- milk
+  - whole or oat
+## Notes
+~~Use butter~~ Use oil instead.
+
+File 2: syllabus.odt
+- Title in the Title style
+- Heading 1 "Week 1", Heading 2 "Reading"
+- A table of three assignments and due dates
+- A numbered list typed by hand as "1)", "2)"
+```
+
+### Tasks
+
+1. For File 1, predict the heading styles, the list, and the struck text.
+2. For File 2, name two items to verify and one to repair.
+3. Which Markdown construct does the course warn about?
+
+### Answer Key
+
+1. Heading 1 and Heading 2 map to headings, the list arrives as a list (check the nested item), and the struck text becomes plain text, so the strikethrough meaning is lost unless you add a note.
+2. Verify the table and the heading levels. Repair the hand-typed "1)" list by applying a real list style.
+3. A Markdown **line block** (lines starting with `|`), which can disturb the import.
+
 ---
 
 ## Source Citations
 
-* **BrailleBlaster current documentation** — supported opening formats and file-import behavior, including Markdown, OpenDocument, LaTeX, XML, EPUB, and other supported formats.
-* **BrailleBlaster FAQ** — supported Markdown, ODT, DOCX, HTML, EPUB3, XML, and TXT files.
-* **BrailleBlaster User Manual** — LaTeX, Pandoc-supported document types, and mathematical import/conversion.
-* **BrailleBlaster User Manual** — NIMAS-specific operations, Book Tree, and Production Note Manager.
-* **BrailleBlaster release information** — EPUB importer and NIMAS/XML improvements.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
 
----
+### Other sources used
 
-## Integrated practice: Importing Markdown and OpenDocument
+- BBUG3, "Basic File Operations > Opening Files" (the list of recognized file types and the note on LaTeX conversion) and "Using a NIMAS XML File."
+- BBUG3, "Making Math" (Pandoc-supported document types, LaTeX, and the TeX4ht suggestion) and "Saving Files" (BBZ).
+- BBUG3, "Operations Specific to NIMAS Files" (Publisher's Production Notes; Navigating a NIMAS File with the Book Tree).
+- BBREL: EPUB importer and NIMAS/XML improvements.
+- BBREL: EPUB importer and NIMAS/XML improvements.
 
-### Part 1 — Importing Markdown
+### References
 
-### What Markdown is
-
-Markdown is a lightweight markup language. A Markdown source may use symbols such as:
-
-```markdown
-### Heading 1
-
-### Heading 2
-
-**bold**
-
-*emphasis*
-
-- list item
-```
-
-BrailleBlaster can open Markdown (`.md`) files.
-
-Markdown is useful because its markup communicates basic document structure. However, the Markdown syntax itself should not simply be treated as finished braille formatting.
-
-### Opening a Markdown file
-
-1. Open BrailleBlaster.
-2. Select **File > Open**.
-3. Select the `.md` file.
-4. Allow BrailleBlaster to import the document.
-5. Review the resulting Print View.
-6. Check the corresponding Braille View.
-7. Correct imported styles where necessary.
-
-### What to check
-
-After opening Markdown, inspect:
-
-* heading levels;
-* lists;
-* emphasis;
-* links;
-* tables;
-* block quotations;
-* code or preformatted material;
-* images;
-* image descriptions;
-* mathematics;
-* special symbols;
-* page information where applicable.
-
-#### Important point about lists
-
-A Markdown list such as:
-
-```markdown
-- warm
-- cool
-- cold
-```
-
-communicates that the material is a list.
-
-It does **not** mean that the final braille margins should be accepted without review.
-
----
-
-### Worked Demonstration — Markdown
-
-Source:
-
-```markdown
-### Weather
-
-### Temperature
-
-Temperature tells us how hot or cold something is.
-
-- warm
-- cool
-- cold
-```
-
-#### Expected workflow
-
-1. Open the `.md` file.
-2. Inspect the imported heading structure.
-3. Verify that `# Weather` is the intended heading level.
-4. Verify that `## Temperature` is the intended subordinate heading.
-5. Verify that the three items are actually structured as a list.
-6. Check the list margins and continuation lines in Braille View.
-7. Apply or correct BrailleBlaster styles as necessary.
-
----
-
-### Part 2 — Importing OpenOffice / OpenDocument Text
-
-### What format is meant here?
-
-For this lesson, **OpenOffice** means an OpenDocument Text file, normally using the `.odt` extension.
-
-An ODT file can contain considerably more formatting information than a plain-text document.
-
-It may contain:
-
-* paragraph styles;
-* headings;
-* numbered lists;
-* bulleted lists;
-* tables;
-* emphasis;
-* page breaks;
-* images;
-* captions;
-* hyperlinks;
-* footnotes;
-* mathematical material.
-
-### Opening an ODT file
-
-1. Select **File > Open**.
-2. Select the `.odt` file.
-3. Review the imported structure.
-4. Compare important formatting with the original document.
-5. Correct styles that did not import as intended.
-6. Check Braille View.
-
-### What to check
-
-Do not assume that because the ODT looks correct in the original application, every structure will automatically be correct in BrailleBlaster.
-
-Check:
-
-* heading hierarchy;
-* list structure;
-* table structure;
-* emphasis;
-* captions;
-* page breaks;
-* images;
-* footnotes/endnotes;
-* mathematical content;
-* Braille View margins and indentation.
-
----
-
-### Worked Demonstration — OpenDocument
-
-```text
-File: weather.odt
-
-Contains:
-- Heading 1
-- Heading 2
-- bulleted list
-- one table
-```
-
-#### Expected workflow
-
-Open the `.odt` file and inspect each imported structure.
-
-Verify:
-
-* the Heading 1 became the appropriate BrailleBlaster heading;
-* the Heading 2 became the appropriate subordinate heading;
-* the bulleted list is structurally a list;
-* the table remains a table or has been converted into the appropriate structure;
-* the table's braille presentation is correct.
-
----
-
-### Practice
-
-An ODT document contains:
-
-```text
-Unit 3
-
-Weather
-
-1. Clouds
-2. Rain
-3. Snow
-
-Table 1: Types of precipitation
-```
-
-Identify at least five things that should be checked after import.
-
-#### Answer Key
-
-At minimum:
-
-1. Unit heading structure.
-2. Heading hierarchy.
-3. Numbered-list structure.
-4. Table structure.
-5. Caption treatment.
-6. Page breaks/page information where applicable.
-7. Braille View and resulting margins.
-
----
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- **BBREL.** American Printing House for the Blind. (n.d.). *BrailleBlaster releases* [Release notes]. GitHub. https://github.com/aphtech/brailleblaster/releases

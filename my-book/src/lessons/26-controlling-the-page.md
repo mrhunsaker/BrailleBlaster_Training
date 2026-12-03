@@ -1,11 +1,11 @@
 # Lesson 26: Controlling the Page with Style Options
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 4: Specialized Content
-> - \*\*Suggested time:\*\* about 2 hours
-> - \*\*Prerequisites:\*\* [Lesson 4](04-layout-styles.md), [Lesson 5](05-heading-levels.md), [Lesson 13](13-paper-size-and-embossers.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 4: Specialized Content
+- **Suggested time:** about 2 hours
+- **Prerequisites:** [Lesson 4](04-layout-styles.md), [Lesson 5](05-heading-levels.md), [Lesson 13](13-paper-size-and-embossers.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -19,7 +19,7 @@ By the end of this lesson you will be able to:
 - Place material on facing pages with **Page Side**, and add blank pages with **New Pages Before** and **New Pages After**.
 
 > [!TIP]
-> \*\*More practice:\*\* use `reflow-paragraph.txt` from the [sample files](../samples/index.md) to fill several braille pages, so that page-break options have something to act on.
+> **More practice:** use `reflow-paragraph.txt` from the [sample files](../samples/index.md) to fill several braille pages, so that page-break options have something to act on.
 
 > [!CAUTION]
 > Use page-control options only after the underlying styles and content order are correct. A Keep With Next or Don't Split setting can create unexpected blank space or push content forward; inspect the resulting page flow rather than assuming the option worked as intended.
@@ -31,7 +31,7 @@ A style gives an element the right margins and spacing for *its kind*. But real 
 The guide puts it plainly: there are many oddities in braille formatting, and they cannot all be covered by a predetermined style.
 
 > [!IMPORTANT]
-> Use a Style Option to solve a \*specific\* problem, after the right style is applied. Do not use options to rebuild a style by hand. If you find yourself applying the same options to every element of one kind, you probably need a different style.
+> Use a Style Option to solve a *specific* problem, after the right style is applied. Do not use options to rebuild a style by hand. If you find yourself applying the same options to every element of one kind, you probably need a different style.
 
 ---
 
@@ -181,5 +181,24 @@ Use a fresh document. Paste three copies of the paragraph from `reflow-paragraph
 
 ## Source Citations
 
-- BrailleBlaster User Guide (the 3.x documentation), at [aphtech.github.io/brailleblaster-docs](https://aphtech.github.io/brailleblaster-docs/) and the source repository [github.com/aphtech/brailleblaster-docs](https://github.com/aphtech/brailleblaster-docs): "Using Style Options" (setting your own margin, keeping text on the same line and page, Keep With Next, blank lines, double lines, Skip Number Lines, facing pages, and blank pages).
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 1.9** — Paragraph Format.
+- **BF2016 Appendix C** — Blank Lines.
+
+### Other sources used
+
+- BBUG3, "Formatting Styles > Using Style Options": Set Cell Position, Line Break, Don't Split, Keep With Next, Lines Before and After, Double Spaced, Skip Number Lines, Page Side, and New Pages Before and After.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

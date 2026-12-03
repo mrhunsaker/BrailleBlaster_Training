@@ -1,11 +1,11 @@
 # Lesson 54: A Model Job: Capstone Walkthrough
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 2 hr 30 min
-> - \*\*Prerequisites:\*\* [Lesson 48](48-job-intake-and-the-agency-style-sheet.md), [Lesson 32](32-proofreading-and-quality-assurance.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 2 hr 30 min
+- **Prerequisites:** [Lesson 48](48-job-intake-and-the-agency-style-sheet.md), [Lesson 32](32-proofreading-and-quality-assurance.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Use the model as a pattern for real jobs.
 
 > [!IMPORTANT]
-> \*\*Try the [Capstone](../capstone/capstone.md) first.\*\* This walkthrough is a \*model\*, and not the only right answer. If you read it before you try the job, you will learn much less.
+> **Try the [Capstone](../capstone/capstone.md) first.** This walkthrough is a *model*, and not the only right answer. If you read it before you try the job, you will learn much less.
 
 > [!IMPORTANT]
 > The model demonstrates one defensible workflow, not a universal template. Do not copy its page dimensions, code choice, volume assumptions, or formatting decisions into a real job without checking that job's source, reader requirements, agency rules, and equipment.
@@ -35,7 +35,7 @@ Rubrics tell you what a good job looks like. A model shows you one. This lesson 
 Work through the capstone yourself. Then read each step here and compare. Where you differ, ask the questions at the end: is yours defensible, consistent, and recorded?
 
 > [!NOTE]
-> The agency, the student ID, the dates, and the time and size figures here are \*\*made up\*\* for the walkthrough. The tool names and menu paths are the documented ones. The Debug-menu tools are described as in [Lessons 23](23-toc-and-volumes.md) and [24](24-t-page-generator.md), with the manual method as a fallback. Nothing here has been run in the application.
+> The agency, the student ID, the dates, and the time and size figures here are **made up** for the walkthrough. The tool names and menu paths are the documented ones. The Debug-menu tools are described as in [Lessons 23](23-toc-and-volumes.md) and [24](24-t-page-generator.md), with the manual method as a fallback. Nothing here has been run in the application.
 
 ---
 
@@ -245,6 +245,32 @@ A difference that passes all four is a choice. A difference that fails any is a 
 
 ## Source Citations
 
-- [The Capstone](../capstone/capstone.md), and the lessons linked in each step.
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html).
-- The agency, student ID, and figures in this walkthrough are fictional.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 1.7** — Page Size, Line Length, and Line Spacing.
+- **BF2016 Sec. 2.2–2.6** — Transcriber-Generated Pages: Title, Special Symbols, and Transcriber's Notes pages.
+- **BF2016 Sec. 2.10** — Table of Contents.
+- **BF2016 Sec. 4.1** — Headings.
+- **BF2016 Sec. 5.3** — When Print Font Attributes May Be Ignored.
+- **BF2016 Sec. 6.3** — Descriptions.
+- **BF2016 Sec. 8.1** — Lists.
+- **UEB3 Sec. 9.1** — Deciding when to use typeform indicators.
+- **UEB3 Sec. 14.6** — Nemeth Code within UEB Text.
+
+The agency, student ID, and figures in this walkthrough are fictional. See [The Capstone](../capstone/capstone.md).
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+| UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
+
+*Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf

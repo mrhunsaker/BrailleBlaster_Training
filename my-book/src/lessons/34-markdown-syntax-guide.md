@@ -1,11 +1,11 @@
 # Lesson 34: Markdown Syntax Guide for Braille Sources
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 2 hr 30 min
-> - \*\*Prerequisites:\*\* [Lesson 33](33-what-makes-a-good-source.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 2 hr 30 min
+- **Prerequisites:** [Lesson 33](33-what-makes-a-good-source.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -18,7 +18,7 @@ By the end of this lesson you will be able to:
 - Prepare and check a Markdown file for import.
 
 > [!TIP]
-> \*\*Practice file:\*\* `markdown-syntax-tour.md`, inside [markdown-samples.zip](../samples/index.md). It uses every construct in this lesson.
+> **Practice file:** `markdown-syntax-tour.md`, inside [markdown-samples.zip](../samples/index.md). It uses every construct in this lesson.
 
 > [!WARNING]
 > Do not assume that valid Markdown is necessarily safe to import into BrailleBlaster. This lesson documents observed behavior for a particular conversion pipeline; test the constructs used in your file and check for dropped or flattened content after import.
@@ -343,6 +343,16 @@ Use `markdown-syntax-tour.md` and `line-block-test.md` from [markdown-samples.zi
 
 ## Source Citations
 
-- The BrailleBlaster program source (the conversion script `bbx.lua` and the Pandoc loader), read at commit `369176b`, with the conversion tests run using Pandoc 3.12.1, the version BrailleBlaster bundles.
-- Pandoc, *Pandoc's Markdown*, in the Pandoc User's Guide, at [pandoc.org/MANUAL.html](https://pandoc.org/MANUAL.html).
-- CommonMark, at [commonmark.org](https://commonmark.org/).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Other sources used
+
+- BrailleBlaster program source (conversion script bbx.lua and the Pandoc loader), read at commit 369176b, with conversion tests run on Pandoc 3.12.1, the version BrailleBlaster bundles.
+- Pandoc, *Pandoc's Markdown*, in the Pandoc user's guide.
+- CommonMark specification.
+
+### References
+
+- **BBSRC.** American Printing House for the Blind. (n.d.). *BrailleBlaster* [Source code, read at commit 369176b]. GitHub. https://github.com/aphtech/brailleblaster
+- MacFarlane, J. (n.d.). *Pandoc user's guide*. https://pandoc.org/MANUAL.html
+- CommonMark. (n.d.). *CommonMark specification*. https://commonmark.org/

@@ -1,11 +1,11 @@
 # Lesson 12: Global Find and Replace with Formatting
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 1: Universal Lessons
-> - \*\*Suggested time:\*\* about 2 hr 30 min
-> - \*\*Prerequisites:\*\* [Lesson 4](04-layout-styles.md), [Lesson 5](05-heading-levels.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 1: Universal Lessons
+- **Suggested time:** about 2 hr 30 min
+- **Prerequisites:** [Lesson 4](04-layout-styles.md), [Lesson 5](05-heading-levels.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Spot a Replace All that would damage a document before you run it.
 
 > [!TIP]
-> \*\*More practice:\*\* [Lab 8: A Safe Find-and-Replace Cleanup](../labs/lab-8-find-and-replace-cleanup.md), which includes a deliberate trap.
+> **More practice:** [Lab 8: A Safe Find-and-Replace Cleanup](../labs/lab-8-find-and-replace-cleanup.md), which includes a deliberate trap.
 
 > [!CAUTION]
 > Before using Replace All, inspect the exact match scope and test the replacement on a small, reversible sample. A global replacement can alter proper names, code, URLs, or text inside structures that were not part of the intended correction.
@@ -94,7 +94,7 @@ Replace All is powerful because it acts everywhere the search matches. A teacher
 6. Run **Find**, **Replace**, or **Replace All** as with a plain text search — the results are now filtered by the formatting condition as well as by any text entered.
 
 > [!NOTE]
-> Click \*\*Reset\*\* to clear all selected formatting conditions and checkboxes at once. The most recently searched text itself is preserved in the Find Text and Replace With fields even after a Reset, so you can re-scope a search without retyping the search term.
+> Click **Reset** to clear all selected formatting conditions and checkboxes at once. The most recently searched text itself is preserved in the Find Text and Replace With fields even after a Reset, so you can re-scope a search without retyping the search term.
 
 ---
 
@@ -210,88 +210,42 @@ This is unsafe. Without Whole Word, `the` can occur inside longer words. Replace
 
 ---
 
-## Source Citations
+## Integrated practice: Safe Find and Replace
 
-- BrailleBlaster User Guide, at [brailleblaster.org/docs/manual/manual.php](https://brailleblaster.org/docs/manual/manual.php): "Finding and Replacing Text and Styles" (Finding Text, Replacing Text, Finding Formatted Text, Replacing Formatted Text, Resetting Find and Replace, Repeating the Last Search).
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
 
----
-
-## Integrated practice: Global Find Replace Formatting
+A document has these instances. Decide what to run before replacing.
 
 ### Practice Document
 
-#### Scenario 1 — whole-word text replacement
-
 ```text
-Find: "cat"
-Replace: "dog"
-
-Text:
-The cat slept.
-The catalog was on the desk.
-A cat climbed the tree.
+Goal: change "Mr" to "Mr." (add the period)
+Text includes: Mr Lee, Mrs Park, Mr Wu, the word mrad, and MR DOS
+Goal 2: change every Heading style to a different style
 ```
 
-#### Scenario 2 — capitalization correction
+### Tasks
 
-```text
-Find: "ueB"
-Replace: "UEB"
-
-Text:
-UEB is used here.
-ueB appears here.
-UEB appears again.
-```
-
-#### Scenario 3 — repeated style error
-
-```text
-Ten ordinary paragraphs have accidentally been assigned Heading 3.
-One legitimate Heading 3 also exists.
-```
-
-#### Scenario 4 — emphasis error
-
-```text
-Every occurrence of the word "important" has bold emphasis,
-but only the instances in the vocabulary section should be bold.
-```
-
-#### Scenario 5 — dangerous Replace All
-
-```text
-Find: "the"
-Replace: "a"
-Whole Word: unchecked
-```
-
----
+1. What options make the "Mr" replacement safe?
+2. What should you do before pressing Replace All?
+3. Which feature handles Goal 2, and what limit applies?
 
 ### Answer Key
 
-#### Scenario 1
-
-Check **Whole Word**. Otherwise `cat` can match inside `catalog`.
-
-#### Scenario 2
-
-Use **Match Case** when the intent is to target the specific capitalization pattern rather than every case variation.
-
-#### Scenario 3
-
-Do not globally replace Heading 3 unless the legitimate Heading 3 can be excluded. Use contextual selection or a more specific workflow. Formatting-aware Find and Replace is powerful, but it does not understand semantic exceptions automatically.
-
-#### Scenario 4
-
-If the formatting pattern itself is reliable, use Formatting. If only a specific section should retain bold, scope the selection rather than replacing every occurrence globally.
-
-#### Scenario 5
-
-This is unsafe. Without Whole Word, `the` can occur inside longer words. Replace All should not be used until the match scope has been verified.
-
-#### Core principle
-
-**Search broadly; replace narrowly.** Formatting-aware search is most valuable when it eliminates repetitive manual correction without erasing intentional exceptions.
+1. Turn on **Match Case** and **Whole Word** so Mrs, mrad, and MR are not changed.
+2. Run a plain **Find** pass and confirm every match should change, then use Replace All.
+3. The **Formatting** panel, searching by style. Only one formatting condition can be active per box, so multi-condition changes need several passes.
 
 ---
+
+## Source Citations
+
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Other sources used
+
+- BBUG3, "Finding and Replacing Text and Styles": Finding Text, Replacing Text, Finding Formatted Text, Replacing Formatted Text, Resetting Find and Replace, and Repeating the Last Search.
+
+### References
+
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

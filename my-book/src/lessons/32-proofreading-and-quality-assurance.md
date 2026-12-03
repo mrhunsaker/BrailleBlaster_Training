@@ -1,11 +1,11 @@
 # Lesson 32: Proofreading and Quality Assurance
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 4: Specialized Content
-> - \*\*Suggested time:\*\* about 2 hours
-> - \*\*Prerequisites:\*\* [Lesson 4](04-layout-styles.md), [Lesson 5](05-heading-levels.md), [Lesson 13](13-paper-size-and-embossers.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 4: Specialized Content
+- **Suggested time:** about 2 hours
+- **Prerequisites:** [Lesson 4](04-layout-styles.md), [Lesson 5](05-heading-levels.md), [Lesson 13](13-paper-size-and-embossers.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -18,10 +18,10 @@ By the end of this lesson you will be able to:
 - Use the Help menu to check your version, view the log, and report an error to APH.
 
 > [!NOTE]
-> \*\*Handbook:\*\* [Lesson 53](53-error-gallery.md) is a gallery of common errors by symptom, [Lesson 51](51-accessible-workflow.md) covers proofreading by sight, speech, and touch, and [Lesson 54](54-a-model-job-capstone-walkthrough.md) shows a completed error log.
+> **Handbook:** [Lesson 53](53-error-gallery.md) is a gallery of common errors by symptom, [Lesson 51](51-accessible-workflow.md) covers proofreading by sight, speech, and touch, and [Lesson 54](54-a-model-job-capstone-walkthrough.md) shows a completed error log.
 
 > [!TIP]
-> \*\*More practice:\*\* the \*\*Proofreading Error Log\*\* in the [Job Aids](../reference/job-aids.md), and the [Production Checklist](../reference/job-aids.md).
+> **More practice:** the **Proofreading Error Log** in the [Job Aids](../reference/job-aids.md), and the [Production Checklist](../reference/job-aids.md).
 
 > [!WARNING]
 > A clean-looking Print View or a successful export does not establish that the braille is correct. Proofread the source, structure, translation, page layout, and final BRF in separate passes; a single pass tends to miss errors outside its immediate focus.
@@ -101,7 +101,7 @@ These are common professional practices and not rules from a braille authority, 
 If a program error (an exception) appears, **revert to your most recent save** and try again. Then use the button **Tell APH About This Error So They Can Fix It** in the pop-up, instead of dismissing it, so that the problem can be fixed for everyone.
 
 > [!CAUTION]
-> \*\*Help > Reset BB\*\* deletes \*all\* user data, including your translation changes, page settings, and font size. Use it only when an APH employee tells you to.
+> **Help > Reset BB** deletes *all* user data, including your translation changes, page settings, and font size. Use it only when an APH employee tells you to.
 
 ---
 
@@ -213,5 +213,23 @@ The bracketed notes in the draft show the style or emphasis that was applied. Th
 
 ## Source Citations
 
-- BrailleBlaster User Guide (the 3.x documentation), at [aphtech.github.io/brailleblaster-docs](https://aphtech.github.io/brailleblaster-docs/) and the source repository [github.com/aphtech/brailleblaster-docs](https://github.com/aphtech/brailleblaster-docs): "Using the Help Menu," "Reporting BrailleBlaster Issues," and the Braille Preview and page-number sections.
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 1.1** — Basic Principles and General Formats: Fundamentals.
+
+### Other sources used
+
+- BBUG3, "Previewing Your File as an Embossed Braille Document" and "Help > Reporting BrailleBlaster Issues."
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

@@ -1,11 +1,11 @@
 # Lesson 42: PDFs, Scans, and OCR
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 2 hours
-> - \*\*Prerequisites:\*\* [Lesson 33](33-what-makes-a-good-source.md), [Lesson 41](41-text-encoding-and-braille-characters.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 2 hours
+- **Prerequisites:** [Lesson 33](33-what-makes-a-good-source.md), [Lesson 41](41-text-encoding-and-braille-characters.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -26,7 +26,7 @@ A PDF is a picture of a page that happens to contain some text. It was built to 
 Sometimes a PDF is all you can get. This lesson shows how to get the most out of one, how to tell how bad it is before you start, and how to ask for something better.
 
 > [!NOTE]
-> \*\*About the tests in this lesson.\*\* Where this lesson says what BrailleBlaster does with a file, the statement comes from reading BrailleBlaster's conversion script and from running that script on the sample files with Pandoc 3.12.1, the version the program bundles. It has \*\*not\*\* been confirmed by opening the files in the application. Treat each as an expectation, check it in your own copy, and report differences.
+> **About the tests in this lesson.** Where this lesson says what BrailleBlaster does with a file, the statement comes from reading BrailleBlaster's conversion script and from running that script on the sample files with Pandoc 3.12.1, the version the program bundles. It has **not** been confirmed by opening the files in the application. Treat each as an expectation, check it in your own copy, and report differences.
 
 ---
 
@@ -35,7 +35,7 @@ Sometimes a PDF is all you can get. This lesson shows how to get the most out of
 Read **The Concept** and the **tool table**. If you have a PDF handy, run the commands on it. The OCR exercise at the end asks you to find the errors in a deliberately damaged passage.
 
 > [!NOTE]
-> The commands in this lesson use \*\*poppler\*\* (`pdfinfo`, `pdffonts`, `pdfimages`, `pdftotext`, `pdftoppm`) and \*\*Tesseract\*\*, all free. They were run on test files made for this lesson. `ocrmypdf` is also free, and its options are taken from its documentation but were not run here.
+> The commands in this lesson use **poppler** (`pdfinfo`, `pdffonts`, `pdfimages`, `pdftotext`, `pdftoppm`) and **Tesseract**, all free. They were run on test files made for this lesson. `ocrmypdf` is also free, and its options are taken from its documentation but were not run here.
 
 ---
 
@@ -218,7 +218,18 @@ is about 6,65O kilometers long. In l998, the town buih a new bridge. The rivers 
 
 ## Source Citations
 
-- Poppler, *poppler-utils* (`pdfinfo`, `pdffonts`, `pdfimages`, `pdftotext`, `pdftoppm`), at [poppler.freedesktop.org](https://poppler.freedesktop.org/).
-- The Tesseract OCR project, at [github.com/tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract), and OCRmyPDF, at [ocrmypdf.readthedocs.io](https://ocrmypdf.readthedocs.io/).
-- The tests were run on a generated test PDF and a generated scan with poppler and Tesseract 5.3.4.
-- [Policy and Standards Background](../reference/policy-background.md), for questions about copying and accessible formats.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Other sources used
+
+- poppler-utils (pdfinfo, pdffonts, pdfimages, pdftotext, pdftoppm).
+- Tesseract OCR (tests used 5.3.4).
+- OCRmyPDF.
+- Policy and Standards Background.
+
+### References
+
+- Poppler. (n.d.). *poppler-utils*. https://poppler.freedesktop.org/
+- Tesseract OCR Project. (n.d.). *Tesseract OCR*. GitHub. https://github.com/tesseract-ocr/tesseract
+- OCRmyPDF Project. (n.d.). *OCRmyPDF documentation*. https://ocrmypdf.readthedocs.io/
+- Course document: *Policy and Standards Background* (../reference/policy-background.md).

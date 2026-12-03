@@ -1,11 +1,11 @@
 # Lesson 33: What Makes a Good Source
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 90 minutes
-> - \*\*Prerequisites:\*\* [Lesson 2](02-opening-word-documents.md), [Lesson 14](14-importing-markdown-and-opendocument.md), [Lesson 16](16-choosing-an-import-workflow.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 90 minutes
+- **Prerequisites:** [Lesson 2](02-opening-word-documents.md), [Lesson 14](14-importing-markdown-and-opendocument.md), [Lesson 16](16-choosing-an-import-workflow.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -88,7 +88,7 @@ These came from running BrailleBlaster's own conversion script, with the bundled
 10. **Characters that are not allowed in XML 1.0 are deleted** from a plain text file, with only a log entry to show for it. Clean control characters first ([Lesson 41](41-text-encoding-and-braille-characters.md)).
 
 > [!IMPORTANT]
-> Rules 1 to 3 lose content \*\*silently\*\*. No error appears, and the Braille View looks tidy. The only defense is a deliberate comparison with the source after every import. Make "count the figures, read the first and last paragraph of every chapter" part of your routine ([Lesson 32](32-proofreading-and-quality-assurance.md)).
+> Rules 1 to 3 lose content **silently**. No error appears, and the Braille View looks tidy. The only defense is a deliberate comparison with the source after every import. Make "count the figures, read the first and last paragraph of every chapter" part of your routine ([Lesson 32](32-proofreading-and-quality-assurance.md)).
 
 ### What good source looks like: a short requirements list
 
@@ -177,6 +177,16 @@ A Markdown file has: a YAML title block, a poem written with `|` line blocks, a 
 
 ## Source Citations
 
-- The BrailleBlaster program source (the conversion script `bbx.lua` and the Pandoc loader), read at commit `369176b`, with the conversion tests run using Pandoc 3.12.1, the version BrailleBlaster bundles.
-- BrailleBlaster User Guide (the 3.x documentation), at [aphtech.github.io/brailleblaster-docs](https://aphtech.github.io/brailleblaster-docs/): "Opening Files."
-- [Policy and Standards Background](../reference/policy-background.md), for NIMAS.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Other sources used
+
+- BBUG3, "Basic File Operations > Opening Files" (recognized file types).
+- BrailleBlaster program source (conversion script bbx.lua and the Pandoc loader), read at commit 369176b, with conversion tests run on Pandoc 3.12.1, the version BrailleBlaster bundles.
+- Policy and Standards Background (NIMAS).
+
+### References
+
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- **BBSRC.** American Printing House for the Blind. (n.d.). *BrailleBlaster* [Source code, read at commit 369176b]. GitHub. https://github.com/aphtech/brailleblaster
+- Course document: *Policy and Standards Background* (../reference/policy-background.md).

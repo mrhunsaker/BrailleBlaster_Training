@@ -1,11 +1,11 @@
 # Lesson 46: Image Description and Tactile Graphics: Methods and Resources
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 2 hours
-> - \*\*Prerequisites:\*\* [Lesson 22](22-transcribers-notes.md), [Lesson 27](27-images-and-tactile-graphics.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 2 hours
+- **Prerequisites:** [Lesson 22](22-transcribers-notes.md), [Lesson 27](27-images-and-tactile-graphics.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -211,7 +211,35 @@ A key says: solid line = bus route
 
 ## Source Citations
 
-- DIAGRAM Center, *Image Description Guidelines*, at [diagramcenter.org](http://diagramcenter.org/standards-and-practices.html). NCAM / WGBH, *Image Description Guidelines*, at [wgbh.org](https://www.wgbh.org/ncam-resources/2026-08-19/image-description-guidelines).
-- Braille Authority of North America, *Guidelines and Standards for Tactile Graphics*, 2010 (web manual at [brailleauthority.org/tg](https://www.brailleauthority.org/tg/)), with a 2022 revision available from BANA.
-- Path to Literacy, *Tactile Graphics*, at [pathstoliteracy.org](https://www.pathstoliteracy.org/tactile-graphics).
-- BrailleBlaster User Guide (the 3.x documentation), at [aphtech.github.io/brailleblaster-docs](https://aphtech.github.io/brailleblaster-docs/): "Working with Tactile Graphics."
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **GSTG Sec. 1.1–1.8, p. 1-1** — Criteria for Including a Tactile Graphic, including the decision tree (1.8, p. 1-2).
+- **GSTG Sec. 3.6, p. 3-15** — Simplification.
+- **GSTG Sec. 5.4, p. 5-10** — Description of Print Illustrations.
+- **GSTG Sec. 10.1–10.3, p. 10-1** — Quality Control: Proofreading the Tactile Graphic.
+- **BF2016 Sec. 6.3, 6.11** — Descriptions; When a Tactile Graphic Is Not Produced.
+
+### Other sources used
+
+- BBUG3, "Working with Tactile Graphics."
+- DIAGRAM Center, Image description guidelines.
+- WGBH NCAM, Image description guidelines.
+- Paths to Literacy, Tactile graphics.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+| GSTG Sec. X.X, p. NNN | *Guidelines and Standards for Tactile Graphics*, 2022 ed. Braille Authority of North America (BANA). Section number and page number. | Governing standard for all tactile graphic production and proofreading. |
+
+### References
+
+- Braille Authority of North America. (2022). *Guidelines and standards for tactile graphics* (2022 ed.). Braille Authority of North America. https://www.brailleauthority.org/guidelines-and-standards-tactile-graphics
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- DIAGRAM Center. (n.d.). *Image description guidelines*. DIAGRAM Center. http://diagramcenter.org/standards-and-practices.html
+- WGBH National Center for Accessible Media. (n.d.). *Image description guidelines*. WGBH. https://www.wgbh.org/ncam-resources/2026-08-19/image-description-guidelines
+- Paths to Literacy. (n.d.). *Tactile graphics*. Paths to Literacy. https://www.pathstoliteracy.org/tactile-graphics

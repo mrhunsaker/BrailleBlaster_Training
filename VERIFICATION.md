@@ -15,7 +15,8 @@ Two kinds of checking are recorded separately, because they are not the same:
 | ------ | ---------- | ---- |
 | BrailleBlaster program source, `aphtech/brailleblaster` | commit `369176b9402d331be2674c8d4c707c4240ef396b` | 2026-10-19 |
 | BrailleBlaster 3.x User Guide source, `aphtech/brailleblaster-docs` | commit `81c1742885a317636bfe2ffef0fda5d491e131b8` | 2026-09-30 |
-| BrailleBlaster 2.x User Guide (older web manual) | `brailleblaster.org/docs/manual/manual.php`, read in the first review pass | Not dated |
+| BrailleBlaster 3.x User Manual (BrailleBlaster user documentation 3.0) | `aphtech.github.io/brailleblaster-docs`, read in full for the citation update | Current at the time of this update |
+| BrailleBlaster 2.x User Guide (older web manual) | `brailleblaster.org/docs/manual/manual.php`. Still the reference for the Debug-menu tools (TOC Builder, Volume Manager, T-Page Generator, Alphabetic Reference) | Not dated |
 | eBraille 1.0 specification (DAISY Consortium) | `daisy.github.io/ebraille/published/1.0/` | 2025 |
 
 ## Corrections made by checking the source (version 2.2.0)
@@ -37,7 +38,7 @@ Two kinds of checking are recorded separately, because they are not the same:
 | Lesson | Items confirmed in source or the 3.x guide |
 | ------ | ------------------------------------------ |
 | 1 | Menu names and shortcuts; BBX and BBZ; three Braille Preview modes; Navigate menu; Debug-menu toggle |
-| 4 | Loadout shortcuts; Unwrap Element; Breadcrumbs |
+| 4 | Loadout shortcuts; selecting a container in Breadcrumbs and converting it to Body Text; Breadcrumbs |
 | 11 | Relaxer dialog text, the 13 drop-down choices, and the absence of a shortcut |
 | 13 | **File > Export > Save BRF/PEF**; Page Properties defaults; embosser profile fields |
 | 19 | eBraille exporter menu, command line, and package layout |

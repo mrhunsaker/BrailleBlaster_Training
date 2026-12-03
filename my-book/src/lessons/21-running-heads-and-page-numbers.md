@@ -1,11 +1,11 @@
 # Lesson 21: Running Heads and Page Numbering
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 3: Transcriber-Focused Lessons
-> - \*\*Suggested time:\*\* about 2 hr 30 min
-> - \*\*Prerequisites:\*\* [Lesson 5](05-heading-levels.md), [Lesson 13](13-paper-size-and-embossers.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 3: Transcriber-Focused Lessons
+- **Suggested time:** about 2 hr 30 min
+- **Prerequisites:** [Lesson 5](05-heading-levels.md), [Lesson 13](13-paper-size-and-embossers.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Edit and delete page numbers deliberately and review them in the Page Change List.
 
 > [!TIP]
-> \*\*More practice:\*\* [Lab 6: Running Heads and Page Numbers](../labs/lab-6-running-heads-and-page-numbers.md) and the [Page Numbering and Running Head Plan](../reference/job-aids.md).
+> **More practice:** [Lab 6: Running Heads and Page Numbers](../labs/lab-6-running-heads-and-page-numbers.md) and the [Page Numbering and Running Head Plan](../reference/job-aids.md).
 
 > [!CAUTION]
 > Print page numbers, braille page numbers, and ordinal page positions serve different purposes. Never copy one numbering system into another without checking the book's front matter, preliminary pages, and volume plan.
@@ -79,7 +79,7 @@ The **Running Head** is text that appears at the top of every braille page in th
 3. Click **OK** to save.
 
 > [!NOTE]
-> Before finalizing a running head, confirm its length actually fits at the top of the braille page alongside the print page number for \*every\* print page number the document will use — including the longest ones — as required by \*Braille Formats 2016\*. A running head that fits comfortably next to "5" may not fit next to "247" or a hyphenated combined page number; check the longest cases, not just the first one.
+> Before finalizing a running head, confirm its length actually fits at the top of the braille page alongside the print page number for *every* print page number the document will use — including the longest ones — as required by *Braille Formats 2016*. A running head that fits comfortably next to "5" may not fit next to "247" or a hyphenated combined page number; check the longest cases, not just the first one.
 
 ### Adding Page Numbers
 
@@ -228,87 +228,60 @@ Use the Page Number Dialog to edit the continuation letter rather than manually 
 
 ---
 
-## Source Citations
+## Integrated practice: Running Heads and Page Numbers
 
-- BrailleBlaster current documentation — Setting a Running Head.
-- BrailleBlaster current documentation — Setting, adding, editing, and changing page numbers.
-- *Braille Formats 2016*, especially the provisions governing running heads and print/braille page numbering.
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
 
----
-
-## Integrated practice: Running Heads Page Numbering
+A new job: a 90-page print book with roman-numeral front matter.
 
 ### Practice Document
 
-#### Scenario 1 — running head
-
 ```text
-Running head requested:
-"INTRODUCTION TO BIOLOGY"
-
-The document is 120 braille pages long.
+Book title: "The Story of Rivers and Lakes"
+Front matter: pages i to vi
+Body: pages 1 to 84
+A print page that spans two braille pages
 ```
 
-#### Scenario 2 — print page break
+### Tasks
 
-```text
-The source changes from print page 57 to print page 58
-in the middle of a braille page.
-```
-
-#### Scenario 3 — preliminary pages
-
-```text
-A preliminary section should use P-page numbering.
-The main body should later return to ordinary braille page numbering.
-```
-
-#### Scenario 4 — transcriber-generated pages
-
-```text
-A transcriber-created section is inserted before the main text.
-The agency requires T-page numbering.
-```
-
-#### Scenario 5 — page number correction
-
-```text
-The current print page number is 84b,
-but it should be 84c because an additional continuation page was inserted.
-```
-
----
+1. Write a running head that fits, and say how you test the fit.
+2. Which braille page types are used for front matter?
+3. How does a single print page that spans two braille pages show its continuation?
+4. Where do you review every manual page-number change?
 
 ### Answer Key
 
-#### Scenario 1
-
-Use **Insert > Running Head** and verify its length and interaction with page-number lines.
-
-#### Scenario 2
-
-Insert or verify the print-page indicator at the correct source boundary. Do not manually type a page number into ordinary body text and assume it will behave as a page indicator.
-
-#### Scenario 3
-
-Use the Page Number Dialog to select **P-page** behavior for the preliminary section and return to the normal type when the main text begins.
-
-#### Scenario 4
-
-Use **T-page** numbering for the transcriber-generated material when required by the production specification.
-
-#### Scenario 5
-
-Use the Page Number Dialog to edit the continuation letter rather than manually changing the visible text. Verify that following continuation pages update appropriately.
-
-#### Core principle
-
-**Running heads identify; print-page indicators locate the source; braille page numbers locate the braille volume.**
+1. Shorten the title (for example, "Rivers and Lakes") and test it against the longest page number the document will use.
+2. T-pages for transcriber-generated front matter and P-pages for other preliminary material.
+3. A lettered continuation sequence on the braille side.
+4. The Page Change List.
 
 ---
 
-### Source Citations
+## Source Citations
 
-- BrailleBlaster current documentation — Setting a Running Head.
-- BrailleBlaster current documentation — Setting, adding, editing, and changing page numbers.
-- *Braille Formats 2016*, especially the provisions governing running heads and print/braille page numbering.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 1.8** — Titles and Running Heads.
+- **BF2016 Sec. 1.11** — Print Page Numbers.
+- **BF2016 Sec. 1.14** — Numeric and Alphabetic Print Page Numbers.
+- **BF2016 Sec. 1.15** — Braille Page Numbers.
+- **BF2016 Sec. 2.2** — Transcriber-Generated Page Basics (T-pages).
+
+### Other sources used
+
+- BBUG3, "Setting Up Your Document > Setting a Running Head" and "Setting Page Numbering," and "Working with Page Numbers" (Adding, Editing, Deleting, and Viewing Page Number Changes).
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

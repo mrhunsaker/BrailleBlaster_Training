@@ -1,11 +1,11 @@
 # Lesson 10: Spatial Number Lines
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 1: Universal Lessons
-> - \*\*Suggested time:\*\* about 2 hr 30 min
-> - \*\*Prerequisites:\*\* [Lesson 9](09-spatial-math-editor.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 1: Universal Lessons
+- **Suggested time:** about 2 hr 30 min
+- **Prerequisites:** [Lesson 9](09-spatial-math-editor.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -192,86 +192,64 @@ The documentation notes that decimal values can require attention to translation
 
 ---
 
-## Source Citations
+## Integrated practice: Reading Number Lines
 
-- BrailleBlaster User Guide, at [brailleblaster.org/docs/manual/manual.php](https://brailleblaster.org/docs/manual/manual.php): "Making Spatial Math," "Settings Specific to Number Lines," and "Create a Number Line" (Math Entry and User Text, Interval and Points, start and end interval types, Reduce Fraction, Beveled Fraction, arrows, Stretch Across Page, Remove Leading Zeros).
-- The Nemeth Code and *The Rules of Unified English Braille* for the braille representation of number lines and fractions.
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
 
----
-
-## Integrated practice: Spatial Number Lines
+Match each print description to the Number Line Editor settings.
 
 ### Practice Document
 
-#### 1. Single point
-
 ```text
-0  1  2  3  4  5
-      ●
+A. A line from 0 to 10, labels every 2, a solid dot at 4
+B. A line from -3 to 3, labels every 1, open circle at -1, arrow to the right
+C. A line from 0 to 1, labels every 1/4, solid dots at 1/4 and 3/4
+D. The interval 2 < x <= 8, open at 2 and closed at 8
 ```
 
-#### 2. Open interval
+### Tasks
 
-```text
-0  1  2  3  4  5
-      ○────────○
-```
-
-Interpret the endpoints as open.
-
-#### 3. Closed interval
-
-```text
-0  1  2  3  4  5
-      ●────────●
-```
-
-Interpret the endpoints as closed.
-
-#### 4. Mixed endpoints
-
-```text
-0  1  2  3  4  5
-      ○────────●
-```
-
-#### 5. User-text labels
-
-```text
-cold       comfortable       hot
- |-------------|--------------|
-```
-
-Use labels that are not merely numerical math expressions. (Note, this one has an error and I leave it to your discretion to fix it)
-
----
+1. For each, give Line Start, Line End, and Count By.
+2. State the endpoint type for each marked point.
+3. Which uses a fraction option, and which option?
+4. Why must open and closed endpoints be confirmed against the source?
 
 ### Answer Key
 
-#### 1. Single point
-
-Use **Points** and place one point at the designated value.
-
-#### 2. Open interval
-
-Use **Interval**, with **Empty Circle** at both ends.
-
-#### 3. Closed interval
-
-Use **Interval**, with **Full Circle** at both ends.
-
-#### 4. Mixed endpoints
-
-Use **Interval**, with an Empty Circle at the open endpoint and Full Circle at the closed endpoint.
-
-#### 5. User-text labels
-
-Use **User Text** because the labels are words rather than mathematical values. The Line Marker option may be used when multiple labeled locations are needed. 
-
-The trick here was using the word comfortable makes the numberline too long. I personally replaced it with "comfy" and it worked great. 
-
-#### Translation check
-
-The documentation notes that decimal values can require attention to translation. For example, `0.5` appears as `.5` in braille. Always verify number-line labels in Braille View rather than assuming the Print View gives the final code.
+1. A: 0, 10, 2. B: -3, 3, 1. C: 0, 1, 1/4. D: choose a start and end that include 2 and 8, such as 0 to 10, Count By 1.
+2. A: closed at 4. B: open at -1. C: closed at both. D: open at 2, closed at 8.
+3. C. Set fraction options (Reduce Fraction or Beveled Fraction) before entering values.
+4. They state whether the boundary value is included, which changes the mathematics.
 
 ---
+
+## Source Citations
+
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **GSTG Sec. 6.5, p. 6-16** — Line Formations, including the number-line examples (Examples 6-3 to 6-8).
+- **UEB3 Sec. 11.3** — Fractions in number-line labels.
+- **NEM2022 (general)** — Nemeth Code rules for the notation taught in this lesson. Section numbers are not itemized here; consult the Index of NEM2022.
+
+### Other sources used
+
+- BBUG3, "Making Math > Making Spatial Math > Editing Math Number Lines": Settings Specific to Number Lines (Reduce Fraction, Beveled Fraction, Add Arrows to Line, Stretch Across Page, Remove Leading Zeros, Number Line View, Interval/Points, Start and End Interval Type) and Create a Number Line.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
+| GSTG Sec. X.X, p. NNN | *Guidelines and Standards for Tactile Graphics*, 2022 ed. Braille Authority of North America (BANA). Section number and page number. | Governing standard for all tactile graphic production and proofreading. |
+| NEM2022 Sec. X | *The Nemeth Braille Code for Mathematics and Science Notation* (2022). Braille Authority of North America (BANA). Section number. | Nemeth Code mathematics and science notation within UEB contexts. Replaces the 1972 Revision and its updates. |
+
+*Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
+
+### References
+
+- Braille Authority of North America. (2022). *Guidelines and standards for tactile graphics* (2022 ed.). Braille Authority of North America. https://www.brailleauthority.org/guidelines-and-standards-tactile-graphics
+- International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
+- Braille Authority of North America. (2022). *The Nemeth braille code for mathematics and science notation 2022*. Braille Authority of North America. https://brailleauthority.org/nemeth-code
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

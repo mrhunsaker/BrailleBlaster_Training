@@ -1,11 +1,11 @@
 # Lesson 20: Importing and Working with NIMAS Files
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 3: Transcriber-Focused Lessons
-> - \*\*Suggested time:\*\* about 2 hr 30 min
-> - \*\*Prerequisites:\*\* [Lesson 4](04-layout-styles.md), [Lesson 15](15-importing-latex-xml-nimas-epub.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 3: Transcriber-Focused Lessons
+- **Suggested time:** about 2 hr 30 min
+- **Prerequisites:** [Lesson 4](04-layout-styles.md), [Lesson 15](15-importing-latex-xml-nimas-epub.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -17,10 +17,10 @@ By the end of this lesson you will be able to:
 - Proofread an imported NIMAS file for missing headings and nested lists.
 
 > [!NOTE]
-> \*\*Handbook:\*\* [Lessons 37](37-reading-xml.md), [38](38-dtbook-nimas-and-mathml.md), and [39](39-inside-the-packages.md) teach how to read XML, the DTBook element map, and the inside of the package files.
+> **Handbook:** [Lessons 37](37-reading-xml.md), [38](38-dtbook-nimas-and-mathml.md), and [39](39-inside-the-packages.md) teach how to read XML, the DTBook element map, and the inside of the package files.
 
 > [!TIP]
-> \*\*More practice:\*\* [Lab 4: A NIMAS-Style File](../labs/lab-4-nimas-style-file.md), and the legal context in [Policy and Standards Background](../reference/policy-background.md).
+> **More practice:** [Lab 4: A NIMAS-Style File](../labs/lab-4-nimas-style-file.md), and the legal context in [Policy and Standards Background](../reference/policy-background.md).
 
 > [!WARNING]
 > A valid NIMAS file set is a source package, not a finished braille book. Check that the OPF manifest and spine point to the intended files, and inspect the imported content for missing structure, images, math, page markers, and production notes.
@@ -200,87 +200,62 @@ Use the Book Tree and other navigation tools rather than scrolling linearly. A s
 
 ---
 
-## Source Citations
+## Integrated practice: Working with a NIMAS File
 
-- BrailleBlaster User Guide, at [brailleblaster.org/docs/manual/manual.php](https://brailleblaster.org/docs/manual/manual.php): "Opening Files," "Using a NIMAS XML File," and "Operations Specific To NIMAS Files" (Image Describer, Publisher's Production Notes, Navigating a NIMAS File, Dividing a NIMAS File into Multiple Files, Book Tree, Alphabetic Reference).
-- 20 U.S.C. §1412(a)(23) and 34 CFR §300.172, summarized in [Policy and Standards Background](../reference/policy-background.md).
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
 
----
-
-## Integrated practice: NIMAS XML
+Work through these decisions on a new NIMAS book.
 
 ### Practice Document
 
-#### Scenario 1 — clean NIMAS structure
-
-```xml
-<section>
-  <h1>Plants</h1>
-  <h2>Roots</h2>
-  <p>Roots anchor a plant and absorb water.</p>
-</section>
-```
-
-#### Scenario 2 — missing heading tag
-
-```xml
-<p>Chapter 6: Weather</p>
-<p>Weather describes short-term atmospheric conditions.</p>
-```
-
-#### Scenario 3 — production note
-
 ```text
-Publisher production note:
-"Place the color plate after page 42 in the final print edition."
+1. The Book Tree shows chapters 1 to 12 but chapter 7 has no heading text.
+2. A Publisher's Production Note says "Image reviewed by editor."
+3. A nested list shows only one level after import.
+4. The book is 600 pages and two transcribers share the work.
 ```
 
-#### Scenario 4 — nested list
+### Tasks
 
-```xml
-<ol>
-  <li>Mammals
-    <ol>
-      <li>Dogs</li>
-      <li>Cats</li>
-    </ol>
-  </li>
-</ol>
-```
-
-#### Scenario 5 — long textbook
-
-```text
-A 700-page NIMAS file has imported successfully.
-The Book Tree contains hundreds of sections.
-```
-
----
+1. What do you do for each situation?
+2. Should every production note be kept?
+3. How is a long NIMAS file divided and rejoined?
 
 ### Answer Key
 
-#### Scenario 1
-
-The heading hierarchy and paragraph should be recognized from the XML structure. Verify the imported styles and resulting braille.
-
-#### Scenario 2
-
-The text may look like a heading in Print View, but the XML structure does not identify it as one. Human review is required.
-
-#### Scenario 3
-
-Treat it as a production note, not as ordinary body text. Decide whether it should be kept, hidden, or removed based on its usefulness to the production workflow.
-
-#### Scenario 4
-
-The nested list structure is meaningful and should be preserved as a nested list in BrailleBlaster.
-
-#### Scenario 5
-
-Use the Book Tree and other navigation tools rather than scrolling linearly. A successful import still requires systematic inspection of headings, lists, tables, page numbers, and production notes.
-
-#### Core principle
-
-**NIMAS gives BrailleBlaster structure to work with; it does not give the transcriber permission to stop checking the work.**
+1. Compare chapter 7 with the print and repair the heading; check the production note for context; correct the list levels; divide the file at publisher-designated sections.
+2. No. Decide whether each note should be kept, hidden, or removed.
+3. Use the NIMAS division feature along designated sections, then rejoin into one final file.
 
 ---
+
+## Source Citations
+
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 4.1, 8.5** — Headings: Fundamentals; Nested Lists. Structures to proofread after import.
+
+### Other sources used
+
+- BBUG3, "Opening Files > Using a NIMAS XML File," and "Operations Specific to NIMAS Files" (Using Publisher's Production Notes; Navigating a NIMAS File with the Book Tree).
+- BBUM2, "Opening Files," "Using a NIMAS XML File," and "Operations Specific To NIMAS Files" (Image Describer, Publisher's Production Notes, Navigating a NIMAS File, Dividing a NIMAS File into Multiple Files, Book Tree, Alphabetic Reference). In 3.x, tools beyond the Book Tree and Production Note Manager are reached through the Debug menu, and this manual still describes how they work.
+- IDEA, 20 U.S.C. § 1412(a)(23).
+- 34 C.F.R. § 300.172.
+- Policy and Standards Background (course document).
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- **BBUM2.** American Printing House for the Blind. (2023). *BrailleBlaster user manual* (Version 2.1). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php
+- Individuals with Disabilities Education Act, 20 U.S.C. § 1412(a)(23) (2004).
+- Access to instructional materials, 34 C.F.R. § 300.172 (2006).
+- Course document: *Policy and Standards Background* (../reference/policy-background.md).

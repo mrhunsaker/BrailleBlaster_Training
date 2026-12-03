@@ -1,11 +1,11 @@
 # Lesson 18: Advanced Formatting: Boxes, Plays, Poems, and Deep Lists
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 2: Advanced Lessons
-> - \*\*Suggested time:\*\* about 3 hours
-> - \*\*Prerequisites:\*\* [Lesson 4](04-layout-styles.md), [Lesson 5](05-heading-levels.md), [Lesson 6](06-list-formatting.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 2: Advanced Lessons
+- **Suggested time:** about 3 hours
+- **Prerequisites:** [Lesson 4](04-layout-styles.md), [Lesson 5](05-heading-levels.md), [Lesson 6](06-list-formatting.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Format deep lists with the correct list style and margins.
 
 > [!TIP]
-> \*\*More practice:\*\* [Lab 9: Special Structures Studio](../labs/lab-9-special-structures.md), with an original play, poem, and outline.
+> **More practice:** [Lab 9: Special Structures Studio](../labs/lab-9-special-structures.md), with an original play, poem, and outline.
 
 > [!CAUTION]
 > Do not choose a style because it looks most like the print page. First identify the function of the material—box, speaker label, stage direction, poetic line, or nested list—then select the structure that communicates that function to the braille reader.
@@ -238,116 +238,58 @@ Preserve the distinction between the vocabulary heading and its definitions. The
 
 ---
 
-## Source Citations
+## Integrated practice: Boxes, Plays, Poems, and Deep Lists
 
-- BrailleBlaster current documentation — formatting styles, poetry styles, line numbering, and nested lists.
-- *Braille Formats 2016* — provisions for lists, poetry, plays, and special material.
-- BrailleBlaster User Manual — line numbering and formatting styles.
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
 
----
-
-## Integrated practice: Advanced Formatting
+Choose the BrailleBlaster style and describe the structure.
 
 ### Practice Document
 
-#### 1. Boxed material
-
 ```text
-[BOX]
-Key Idea:
-Evaporation changes liquid water into water vapor.
-[/BOX]
+1. A shaded call-out titled "Did You Know?" beside the chapter text
+2. A play excerpt: "NORA (opening the door): Who is there?"
+3. A four-line poem with a blank line before the next stanza
+4. An outline with five nested levels
 ```
 
-#### 2. Play
+### Tasks
 
-```text
-ACT I
-
-LENA: Are you ready?
-
-SAM: Almost.
-
-[LENA picks up the book.]
-
-LENA: Now I am ready.
-```
-
-#### 3. Poem
-
-```text
-Winter Morning
-
-Snow rests
-on every branch.
-
-The quiet road
-waits for footsteps.
-```
-
-#### 4. Poem with line numbers
-
-```text
-1 The first light appears.
-2 The houses wake.
-3 The street becomes bright.
-4 The day begins.
-```
-
-#### 5. Deep list
-
-```text
-- Animals
-  - Vertebrates
-    - Mammals
-      - Primates
-        - Great Apes
-```
-
-#### 6. Mixed sidebar
-
-```text
-Vocabulary
-adaptation — a trait that helps an organism survive
-habitat — the place where an organism lives
-```
-
----
+1. Which style fits each item?
+2. For the poem, which container is correct when line numbers are needed?
+3. How do you decide whether a visual box is really a box?
 
 ### Answer Key
 
-#### 1. Boxed material
-
-Identify the box's function first. If it is a key idea or warning, the reader should receive that information as distinguished material. Do not reproduce the print border as decoration.
-
-#### 2. Play
-
-Use play-oriented structure so speaker names and stage directions remain distinguishable. "LENA picks up the book." is a stage direction, not dialogue.
-
-#### 3. Poem
-
-Preserve the two stanzas and their line boundaries. Do not reflow the poem as ordinary prose.
-
-#### 4. Poem with line numbers
-
-Use the Line Number Tools and the appropriate poetic structure rather than typing the numbers as ordinary text.
-
-#### 5. Deep list
-
-Treat the entire section as one nested list. The deepest branch determines the list-level margin scheme for the section.
-
-#### 6. Mixed sidebar
-
-Preserve the distinction between the vocabulary heading and its definitions. The sidebar's print appearance does not automatically determine its braille style.
-
-#### Core principle
-
-**Ask what the print structure means before deciding how to encode it.**
+1. Box (or Full Box); a Play style with the speaker and the stage direction kept distinct; Poetic Stanza; List styles at five levels.
+2. **Poetic Stanza**, not Prose.
+3. Ask whether the print truly sets the text apart and whether the reader needs to know it. Purely decorative boxes become plain Body Text.
 
 ---
 
-### Source Citations
+## Source Citations
 
-- BrailleBlaster current documentation — formatting styles, poetry styles, line numbering, and nested lists.
-- *Braille Formats 2016* — provisions for lists, poetry, plays, and special material.
-- BrailleBlaster User Manual — line numbering and formatting styles.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 7.1, 7.3** — Boxed Material: Fundamentals; Boxes.
+- **BF2016 Sec. 13.1, 13.3–13.4** — Poetry: Fundamentals; Stanza or Verse Form; Separation of Stanzas.
+- **BF2016 Sec. 14.1–14.5** — Plays: Fundamentals; Cast of Characters; Scene Settings; Stage Directions; Prose Plays.
+- **BF2016 Sec. 15.5** — Line-Numbered Poetry.
+- **BF2016 Sec. 8.5** — Nested Lists.
+
+### Other sources used
+
+- BBUG3, "Line Numbering," "Formatting Styles," and Appendix A: Formatting Styles (List Styles, Poetry Styles, Play Styles, and Miscellaneous Styles with the Boxes Options table).
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

@@ -1,11 +1,11 @@
 # Lesson 13: Paper Size and Connecting an Embosser
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 1: Universal Lessons
-> - \*\*Suggested time:\*\* about 3 hours
-> - \*\*Prerequisites:\*\* [Lesson 1](01-navigating-the-interface.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 1: Universal Lessons
+- **Suggested time:** about 3 hours
+- **Prerequisites:** [Lesson 1](01-navigating-the-interface.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -17,10 +17,10 @@ By the end of this lesson you will be able to:
 - Troubleshoot a bad emboss in a sensible order.
 
 > [!NOTE]
-> \*\*Handbook:\*\* [Lesson 45](45-page-geometry-and-volume-sizing.md) covers the arithmetic of page geometry and volume sizing, and [Lesson 50](50-embosser-operation-and-maintenance.md) covers operating and maintaining an embosser.
+> **Handbook:** [Lesson 45](45-page-geometry-and-volume-sizing.md) covers the arithmetic of page geometry and volume sizing, and [Lesson 50](50-embosser-operation-and-maintenance.md) covers operating and maintaining an embosser.
 
 > [!TIP]
-> \*\*More practice:\*\* [Lab 5: Page Properties and the Test Emboss](../labs/lab-5-test-page-and-embosser.md) and the [Embosser Profile Log](../reference/job-aids.md).
+> **More practice:** [Lab 5: Page Properties and the Test Emboss](../labs/lab-5-test-page-and-embosser.md) and the [Embosser Profile Log](../reference/job-aids.md).
 
 > [!WARNING]
 > Do not emboss a production job until the document's page geometry, paper stock, interpoint setting, and selected embosser profile agree. A profile that merely connects successfully can still produce unusable pages.
@@ -98,7 +98,7 @@ A teacher should understand the distinction:
 3. Click **OK** to send the job to the embosser, or **Cancel** to back out without embossing.
 
 > [!NOTE]
-> BrailleBlaster prints the \*Print View\* when you use \*\*File > Print\*\*, and embosses the \*Braille View\* when you use \*\*File > Emboss\*\* — these are two different output paths for two different audiences (a sighted proofreader vs. a braille reader), and it's easy for a new transcriber to reach for the wrong one when they mean "get this out of the computer."
+> BrailleBlaster prints the *Print View* when you use **File > Print**, and embosses the *Braille View* when you use **File > Emboss** — these are two different output paths for two different audiences (a sighted proofreader vs. a braille reader), and it's easy for a new transcriber to reach for the wrong one when they mean "get this out of the computer."
 
 ---
 
@@ -256,79 +256,61 @@ When embossed output doesn't match expectations, work through the problem in thi
 
 ---
 
-## Source Citations
+## Integrated practice: Page Setup and Embossing
 
-- BrailleBlaster User Guide, at [brailleblaster.org/docs/manual/manual.php](https://brailleblaster.org/docs/manual/manual.php): "Setting up Your Document" (Translation Settings, Page Numbers, Page Properties), "Printing and Embossing," and "Setting up an Embosser" (profile fields and the Generic Text only, Text with margins, and Graphics Embosser choices).
-- Braille Authority of North America, *Braille Formats 2016*, for page-layout principles.
+This is extra practice with new content that tests the same ideas as the lesson. Work it without looking at the lesson's own worked examples.
 
----
-
-## Integrated practice: Paper Size Embosser Setup
+Work through each new situation.
 
 ### Practice Document
 
-#### Scenario 1 — paper mismatch
-
 ```text
-BrailleBlaster:
-Page Size = 11.5 x 11 inches
-Cells Per Line = 40
-Lines Per Page = 25
-
-Loaded paper:
-8.5 x 11 inches
+1. The embosser holds 11 x 11.5 inch paper, but the job says letter size.
+2. Output must be double-sided.
+3. The embosser model is not in the list.
+4. You press File > Print and a regular printer starts.
+5. The first page embosses with text running off the edge.
 ```
 
-#### Scenario 2 — correct paper, wrong interpoint assumption
+### Tasks
 
-```text
-Document:
-Interpoint = Yes
-
-Embosser:
-Configured for single-sided production
-```
-
-#### Scenario 3 — unknown embosser
-
-```text
-Embosser:
-Manufacturer = not listed
-Model = not listed
-
-BrailleBlaster:
-Generic manufacturer is available.
-```
-
-#### Scenario 4 — production job
-
-```text
-A 180-page textbook is ready to emboss.
-The document has never been physically test-embossed.
-```
-
----
+1. What should you confirm first in each case?
+2. Which setting controls case 2?
+3. What is the fallback in case 3?
 
 ### Answer Key
 
-#### Scenario 1
-
-The page geometry is incompatible with the loaded paper. Change the document page settings or load the correct paper before embossing. Do not solve a physical paper problem by reducing text arbitrarily.
-
-#### Scenario 2
-
-The document and embosser assumptions disagree. Confirm the desired production mode and configure the document and embosser consistently before starting the job.
-
-#### Scenario 3
-
-Use the Generic manufacturer configuration when appropriate, with the available text-only or text-with-margins options. Test the output because a generic configuration is a compatibility fallback, not proof that every embosser-specific feature is supported.
-
-#### Scenario 4
-
-Do not immediately emboss all 180 pages. Produce a short test, inspect the physical braille, verify page geometry, and then proceed.
-
-#### Production rule
-
-**Paper → Page Properties → Embosser → Test → Full production.**
+1. Match page geometry to the physical paper and the agency's specification before transcribing; confirm interpoint; create or choose an embosser profile; use File > Emboss for braille; check margins and cells per line.
+2. **Interpoint**.
+3. Generic with Text only or Text with margins.
+4. File > Print sends the Print View to a printer. File > Emboss (`Ctrl+E`) sends the Braille View to an embosser.
+5. Re-check Page Properties and the embosser profile margins, then emboss a test page.
 
 ---
+
+## Source Citations
+
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 1.7** — Page Size, Line Length, and Line Spacing.
+- **BF2016 Sec. 1.15** — Braille Page Numbers.
+- **GSTG Sec. 3.4.2, p. 3-7** — Overall size of a graphic on 11.5 by 11-inch paper (40 cells by 25 lines).
+
+### Other sources used
+
+- BBUG3, "Setting Up Your Document" (Setting Braille Translation, Setting Page Numbering, Adjusting Page Properties, Margins, and Interpoint); "Printing and Embossing" (Setting Up a Printer, Setting Up an Embosser, Embossing a Document); and Appendix C: Troubleshooting Embosser Issues.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+| GSTG Sec. X.X, p. NNN | *Guidelines and Standards for Tactile Graphics*, 2022 ed. Braille Authority of North America (BANA). Section number and page number. | Governing standard for all tactile graphic production and proofreading. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- Braille Authority of North America. (2022). *Guidelines and standards for tactile graphics* (2022 ed.). Braille Authority of North America. https://www.brailleauthority.org/guidelines-and-standards-tactile-graphics
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

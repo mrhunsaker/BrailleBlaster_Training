@@ -1,11 +1,11 @@
 # Lesson 41: Text Encoding, Clean Text, and Braille Characters
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 2 hr 30 min
-> - \*\*Prerequisites:\*\* [Lesson 33](33-what-makes-a-good-source.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 2 hr 30 min
+- **Prerequisites:** [Lesson 33](33-what-makes-a-good-source.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Convert between dot numbers, Unicode braille, and Braille ASCII, and read a BRF file as text.
 
 > [!TIP]
-> \*\*Practice file:\*\* make your own test with the script in this lesson, or use any text you have copied from a PDF or a web page.
+> **Practice file:** make your own test with the script in this lesson, or use any text you have copied from a PDF or a web page.
 
 > [!WARNING]
 > Do not change a file's encoding or normalize characters in place without keeping an untouched copy. A conversion can silently replace characters or alter byte interpretation; inspect the result and confirm that braille cells, punctuation, and non-English text remain intact.
@@ -53,7 +53,7 @@ A computer stores a file as **bytes**. An **encoding** is the rule for turning b
 **Use UTF-8.** BrailleBlaster reads its text and XML in UTF-8. A file saved in Windows-1252 shows `é` as a nonsense pair of characters when read as UTF-8.
 
 > [!NOTE]
-> A \*\*byte-order mark\*\* (BOM) is the three bytes `EF BB BF` at the start of some UTF-8 files, written by some Windows programs. It is the character U+FEFF. It is harmless in many programs and a nuisance in others. Remove it if it appears as a stray character at the top of your text.
+> A **byte-order mark** (BOM) is the three bytes `EF BB BF` at the start of some UTF-8 files, written by some Windows programs. It is the character U+FEFF. It is harmless in many programs and a nuisance in others. Remove it if it appears as a stray character at the top of your text.
 
 ### The invisible troublemakers
 
@@ -159,7 +159,7 @@ For the six-dot cells, **the Unicode character is U+2800 plus the sum of 2 raise
 **Worked example: *hello*.** The letters are dots 125, 15, 123, 123, 135. Their values are 19, 17, 7, 7, and 21. In Unicode that is `⠓⠑⠇⠇⠕`, and in Braille ASCII it is `HELLO`. For the letters *a* to *z*, Braille ASCII is the same letter in capitals.
 
 > [!NOTE]
-> The letters match, but the punctuation and the digits do not. In Braille ASCII, the character `1` is \*\*dot 2\*\*, not the numeral one. The numeral one is the cell for \*a\* with a numeric indicator before it. The capital sign (dot 6) is the comma `,`, and the numeric indicator (dots 3456) is the number sign `#`.
+> The letters match, but the punctuation and the digits do not. In Braille ASCII, the character `1` is **dot 2**, not the numeral one. The numeral one is the cell for *a* with a numeric indicator before it. The capital sign (dot 6) is the comma `,`, and the numeric indicator (dots 3456) is the number sign `#`.
 
 ### The full table
 
@@ -304,6 +304,28 @@ A BRF is a plain text file in Braille ASCII, usually with a **fixed line length*
 
 ## Source Citations
 
-- The BrailleBlaster program source (the conversion script `bbx.lua` and the Pandoc loader), read at commit `369176b`, with the conversion tests run using Pandoc 3.12.1, the version BrailleBlaster bundles, including the text loader, which treats each non-blank line as a paragraph and removes characters that XML 1.0 forbids.
-- The Unicode Consortium, *The Unicode Standard*, the *Braille Patterns* block (U+2800 to U+28FF), at [unicode.org](https://www.unicode.org/charts/PDF/U2800.pdf).
-- The Braille ASCII table and the letter and digit patterns were checked by computation. See also [Lesson 44](44-quick-reference-cards.md).
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **UEB3 Sec. 1.1** — Definition of braille (1.1.2, braille order).
+- **UEB3 Appendix 3** — Symbols List.
+
+### Other sources used
+
+- BrailleBlaster program source (conversion script bbx.lua and the Pandoc loader), read at commit 369176b, with conversion tests run on Pandoc 3.12.1, the version BrailleBlaster bundles.
+- Unicode Braille Patterns block.
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
+
+*Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
+
+### References
+
+- International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
+- **BBSRC.** American Printing House for the Blind. (n.d.). *BrailleBlaster* [Source code, read at commit 369176b]. GitHub. https://github.com/aphtech/brailleblaster
+- Unicode Consortium. (n.d.). *Braille patterns (U+2800–U+28FF)* [Code chart]. Unicode Consortium. https://www.unicode.org/charts/PDF/U2800.pdf

@@ -1,11 +1,11 @@
 # Lesson 48: Job Intake and the Agency Style Sheet
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 5: Handbook (Supplemental)
-> - \*\*Suggested time:\*\* about 2 hours
-> - \*\*Prerequisites:\*\* [Lesson 33](33-what-makes-a-good-source.md), [Lesson 43](43-braille-formats-crosswalk.md)
-> - \*\*You will need:\*\* A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
+**Lesson at a glance**
+
+- **Unit:** Unit 5: Handbook (Supplemental)
+- **Suggested time:** about 2 hours
+- **Prerequisites:** [Lesson 33](33-what-makes-a-good-source.md), [Lesson 43](43-braille-formats-crosswalk.md)
+- **You will need:** A computer, and the sample files from the [Sample Files](../samples/index.md) page where a lesson uses them.
 
 ## Learning objectives
 
@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Keep a log of exceptions, so that a decision made once is not made again from scratch.
 
 > [!TIP]
-> \*\*Templates:\*\* the blank \*\*Job Intake Ticket\*\* and \*\*Agency Style Sheet\*\* are in the [Job Aids](../reference/job-aids.md), as Aids 10 and 11.
+> **Templates:** the blank **Job Intake Ticket** and **Agency Style Sheet** are in the [Job Aids](../reference/job-aids.md), as Aids 10 and 11.
 
 > [!IMPORTANT]
 > Do not begin production on an ambiguous request by silently choosing defaults. Resolve the intended code, audience, source authority, deliverables, deadlines, and approval path; record unresolved items as questions or assumptions in the intake ticket.
@@ -180,6 +180,21 @@ Two transcribers at the same agency handle a glossary differently: one keeps the
 
 ## Source Citations
 
-- Braille Authority of North America, *Braille Formats: Principles of Print-to-Braille Transcription, 2016*, at [brailleauthority.org/formats/formats2016.html](https://www.brailleauthority.org/formats/formats2016.html), on the choices it leaves to the transcriber and the agency.
-- [Lessons 33](33-what-makes-a-good-source.md), [43](43-braille-formats-crosswalk.md), [45](45-page-geometry-and-volume-sizing.md), and [49](49-file-management-and-student-privacy.md).
-- The example agency, Lakeside Braille Services, and its decisions are fictional and were written for this lesson.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Sections cited in this lesson
+
+- **BF2016 Sec. 1.7** — Page Size, Line Length, and Line Spacing.
+- **BF2016 Appendix B** — Agency Decisions.
+
+The example agency, Lakeside Braille Services, and its decisions are fictional and were written for this lesson. Related lessons: [33](33-what-makes-a-good-source.md), [43](43-braille-formats-crosswalk.md), [45](45-page-geometry-and-volume-sizing.md), [49](49-file-management-and-student-privacy.md).
+
+### Reference Key
+
+| Abbreviation | Full Citation | Governing Standard |
+| --- | --- | --- |
+| BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+
+### References
+
+- Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)

@@ -1,0 +1,80 @@
+/* =========================================================
+   A. SIDEBAR CHAPTER NUMBERS (Left Navigation)
+   ========================================================= */
+
+/* Option 1: Completely hide default 1., 1.1. sidebar numbers */
+/* (Useful if you write custom numbers directly in SUMMARY.md) */
+.chapter li.chapter-item strong {
+    display: none;
+}
+
+/* Option 2: Style the default sidebar numbers instead of hiding them
+.chapter li.chapter-item strong {
+   color: #888;
+    font-weight: normal;
+    margin-right: 0.4em;
+}
+*/
+
+/* =========================================================
+   B. IN-PAGE HEADING NUMBERS (Pure CSS Alternative)
+   Use this ONLY if you disable [preprocessor.numbering.heading]
+   ========================================================= */
+
+/*
+main {
+    counter-reset: h1-counter;
+}
+
+main h1 {
+    counter-reset: h2-counter;
+}
+
+main h2 {
+    counter-reset: h3-counter;
+}
+
+main h1::before {
+    counter-increment: h1-counter;
+    content: counter(h1-counter, upper-roman) ". ";
+}
+
+main h2::before {
+    counter-increment: h2-counter;
+    content: counter(h2-counter, upper-alpha) ". ";
+}
+
+main h3::before {
+    counter-increment: h3-counter;
+    content: counter(h3-counter) ". ";
+}
+*/
+/* Alternating table rows for mdBook HTML output */
+.content table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.25rem 0;
+}
+
+.content table th,
+.content table td {
+    padding: 0.5rem 0.75rem;
+}
+
+/* Light themes (including Rust) */
+.content table tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.content table tbody tr:nth-child(even) {
+    background-color: #eaf3fb;
+}
+
+/* Dark themes (such as Navy, Coal, Ayu) */
+:is(.navy, .coal, .ayu) .content table tbody tr:nth-child(odd) {
+    background-color: transparent;
+}
+
+:is(.navy, .coal, .ayu) .content table tbody tr:nth-child(even) {
+    background-color: rgba(120, 175, 225, 0.14);
+}

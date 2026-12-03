@@ -1,11 +1,11 @@
 # Lesson 16: Choosing an Import Workflow
 
-> \*\*Lesson at a glance\*\*
->
-> - \*\*Unit:\*\* Unit 2: Advanced Lessons
-> - \*\*Suggested time:\*\* about 90 minutes
-> - \*\*Prerequisites:\*\* [Lesson 14](14-importing-markdown-and-opendocument.md), [Lesson 15](15-importing-latex-xml-nimas-epub.md)
-> - \*\*You will need:\*\* BrailleBlaster open and ready, and a way to copy text from this page.
+**Lesson at a glance**
+
+- **Unit:** Unit 2: Advanced Lessons
+- **Suggested time:** about 90 minutes
+- **Prerequisites:** [Lesson 14](14-importing-markdown-and-opendocument.md), [Lesson 15](15-importing-latex-xml-nimas-epub.md)
+- **You will need:** BrailleBlaster open and ready, and a way to copy text from this page.
 
 ## Learning objectives
 
@@ -16,10 +16,10 @@ By the end of this lesson you will be able to:
 - Apply the six core principles of importing and a production checklist.
 
 > [!NOTE]
-> \*\*Handbook:\*\* [Lesson 33](33-what-makes-a-good-source.md) gives the \*\*source ladder\*\* and the ten safety rules, [Lesson 42](42-pdfs-scans-and-ocr.md) covers PDFs and scans, and [Lesson 52](52-decision-trees.md) has an import decision tree.
+> **Handbook:** [Lesson 33](33-what-makes-a-good-source.md) gives the **source ladder** and the ten safety rules, [Lesson 42](42-pdfs-scans-and-ocr.md) covers PDFs and scans, and [Lesson 52](52-decision-trees.md) has an import decision tree.
 
 > [!TIP]
-> \*\*More practice:\*\* the [Import Log job aid](../reference/job-aids.md) and [Lab 2](../labs/lab-2-import-comparison.md).
+> **More practice:** the [Import Log job aid](../reference/job-aids.md) and [Lab 2](../labs/lab-2-import-comparison.md).
 
 ---
 
@@ -560,8 +560,17 @@ BrailleBlaster opens Markdown, OpenDocument, LaTeX, plain text, HTML/XHTML, EPUB
 
 ## Source Citations
 
-* **BrailleBlaster current documentation** — supported opening formats and file-import behavior, including Markdown, OpenDocument, LaTeX, XML, EPUB, and other supported formats.
-* **BrailleBlaster FAQ** — supported Markdown, ODT, DOCX, HTML, EPUB3, XML, and TXT files.
-* **BrailleBlaster User Manual** — LaTeX, Pandoc-supported document types, and mathematical import/conversion.
-* **BrailleBlaster User Manual** — NIMAS-specific operations, Book Tree, and Production Note Manager.
-* **BrailleBlaster release information** — EPUB importer and NIMAS/XML improvements.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+
+### Other sources used
+
+- BBUG3, "Basic File Operations > Opening Files" (the list of recognized file types and the note on LaTeX conversion) and "Using a NIMAS XML File."
+- BBUG3, "Making Math" (Pandoc-supported document types, LaTeX, and the TeX4ht suggestion) and "Saving Files" (BBZ).
+- BBUG3, "Operations Specific to NIMAS Files" (Publisher's Production Notes; Navigating a NIMAS File with the Book Tree).
+- BBREL: EPUB importer and NIMAS/XML improvements.
+- BBREL: EPUB importer and NIMAS/XML improvements.
+
+### References
+
+- **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- **BBREL.** American Printing House for the Blind. (n.d.). *BrailleBlaster releases* [Release notes]. GitHub. https://github.com/aphtech/brailleblaster/releases
