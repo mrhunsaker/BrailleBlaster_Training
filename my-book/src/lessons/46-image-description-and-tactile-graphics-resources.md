@@ -211,15 +211,16 @@ A key says: solid line = bus route
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
 - **GSTG Sec. 1.1–1.8, p. 1-1** — Criteria for Including a Tactile Graphic, including the decision tree (1.8, p. 1-2).
 - **GSTG Sec. 3.6, p. 3-15** — Simplification.
 - **GSTG Sec. 5.4, p. 5-10** — Description of Print Illustrations.
-- **GSTG Sec. 10.1–10.3, p. 10-1** — Quality Control: Proofreading the Tactile Graphic.
+- **GSTG Sec. 10.1–10.3, p. 10-1** — Quality Control: Proofreading the Tactile Graphic; Tactile Graphic Proofreading Procedures; Proofreading Tactile Graphic Copies.
 - **BF2016 Sec. 6.3, 6.11** — Descriptions; When a Tactile Graphic Is Not Produced.
+- **NFB-MATH Lesson 18, Sec. 18.8–18.9** — Figures and Diagrams: Which Code?; Switch Indicators and Tactile Graphics.
 
 ### Other sources used
 
@@ -234,11 +235,13 @@ A key says: solid line = bus route
 | --- | --- | --- |
 | BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
 | GSTG Sec. X.X, p. NNN | *Guidelines and Standards for Tactile Graphics*, 2022 ed. Braille Authority of North America (BANA). Section number and page number. | Governing standard for all tactile graphic production and proofreading. |
+| NFB-MATH Lesson N, Sec. N.N | *An Introduction to Braille Mathematics Using UEB with Nemeth*, 2nd ed. (2025; rev. 2026). Revised by L. B. Walton. NFB for the National Library Service. Lesson and section number. | Practical training reference for UEB with Nemeth. Secondary to the standards above. |
 
 ### References
 
 - Braille Authority of North America. (2022). *Guidelines and standards for tactile graphics* (2022 ed.). Braille Authority of North America. https://www.brailleauthority.org/guidelines-and-standards-tactile-graphics
 - Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- Walton, L. B. (2025). *An introduction to braille mathematics using UEB with Nemeth: A course for transcribers* (2nd ed.; B. Taffet, advisor; 2026 revision incorporating errata). National Library Service for the Blind and Print Disabled, Library of Congress; National Federation of the Blind. https://www.nfb.org/programs-services/braille-certification/mathematics-braille-transcribing
 - **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
 - DIAGRAM Center. (n.d.). *Image description guidelines*. DIAGRAM Center. http://diagramcenter.org/standards-and-practices.html
 - WGBH National Center for Accessible Media. (n.d.). *Image description guidelines*. WGBH. https://www.wgbh.org/ncam-resources/2026-08-19/image-description-guidelines

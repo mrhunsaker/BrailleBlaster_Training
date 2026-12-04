@@ -262,12 +262,13 @@ tesseract page-1.png out -l eng
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
 - **UEB3 Appendix 3** — Symbols List.
-- **NEM2022 (general)** — Nemeth Code rules for the notation taught in this lesson. Section numbers are not itemized here; consult the Index of NEM2022.
+- **NEM2022 Appendix B** — Placement of Code Switch Indicators.
+- **NEM2022 Appendix D** — Index of Nemeth Braille Symbols.
 
 ### Other sources used
 
@@ -278,7 +279,7 @@ tesseract page-1.png out -l eng
 | Abbreviation | Full Citation | Governing Standard |
 | --- | --- | --- |
 | UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
-| NEM2022 Sec. X | *The Nemeth Braille Code for Mathematics and Science Notation* (2022). Braille Authority of North America (BANA). Section number. | Nemeth Code mathematics and science notation within UEB contexts. Replaces the 1972 Revision and its updates. |
+| NEM2022 Sec. X | *The Nemeth Braille Code for Mathematics and Science Notation* (2022). Braille Authority of North America (BANA). Rule and section number (for example, Sec. 13.2 is in Rule 13). | Nemeth Code mathematics and science notation within UEB contexts. Replaces the 1972 Revision and its updates. |
 
 *Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
 

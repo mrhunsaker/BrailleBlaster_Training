@@ -174,7 +174,7 @@ Key idea: The sun supplies the energy that drives every stage of the cycle.
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
@@ -187,6 +187,7 @@ Key idea: The sun supplies the energy that drives every stage of the cycle.
 ### Other sources used
 
 - BBUG3, "Formatting Styles": Viewing Applied Styles (Breadcrumbs and the Style View), Applying Styles, Repeating the Last Used Style, and Adjusting the Number of Style Levels; and Appendix A: Formatting Styles (the specification tables).
+- BBUG21, "Formatting Styles > Configuring Style Loadouts" (Styles > Configure > Loadouts; Alt plus a number).
 
 The 3.x user manual's section "Removing a Style" still describes Tools > Unwrap Element. This course follows the current program, where that command has been replaced by selecting the container in Breadcrumbs and applying Body Text.
 
@@ -200,3 +201,4 @@ The 3.x user manual's section "Removing a Style" still describes Tools > Unwrap 
 
 - Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
 - **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
+- **BBUG21.** American Printing House for the Blind. (2021). *BrailleBlaster user guide* (January 6, 2021 ed.). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php

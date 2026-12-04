@@ -172,7 +172,7 @@ For a production-oriented sequence and quality-control checklist, see the [Index
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
@@ -182,7 +182,8 @@ For a production-oriented sequence and quality-control checklist, see the [Index
 ### Other sources used
 
 - BBUG3, Appendix A: Glossary Styles and Index Styles; and "Working with Emphasis > Removing Emphasis" (Removing All Emphasis from Alphabetic Reference Entry Words).
-- BBUM2: Alphabetic Reference tools, including guide words. In 3.x these are reached through the Debug menu, and this manual still describes how they work.
+- BBUG21, "Working with Alphabetic References" (Selecting the Entire Glossary or Index; Adding, Editing, and Removing Guide Words; Adding Alphabetic Divisions; Adjusting Spacing for Alphabetic References; Working with Glossaries with Pronunciation). In 3.x this tool is reached through the Debug menu. The 2.1 manual no longer includes this section.
+- BBUM2, "Working with Emphasis > Removing Emphasis > Removing All Emphasis from Alphabetic Reference Entry Words."
 
 ### Reference Key
 
@@ -194,4 +195,5 @@ For a production-oriented sequence and quality-control checklist, see the [Index
 
 - Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
 - **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
-- **BBUM2.** American Printing House for the Blind. (2023). *BrailleBlaster user manual* (Version 2.1). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php
+- **BBUG21.** American Printing House for the Blind. (2021). *BrailleBlaster user guide* (January 6, 2021 ed.). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php
+- **BBUM2.** American Printing House for the Blind. (2023). *BrailleBlaster user manual* (Version 2.1, February 2023). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manualV2_1.php (Archived copy: https://web.archive.org/web/20250119222047/https://brailleblaster.org/docs/manual/manualV2_1.php)

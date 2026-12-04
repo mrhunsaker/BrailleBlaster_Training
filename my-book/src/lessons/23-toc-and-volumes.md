@@ -53,12 +53,12 @@ Verify volume/page numbers
 Proofread
 ```
 
-BrailleBlaster's User Guide specifically includes **Building the Table of Contents (TOC)**, **Formatting a Table of Contents Entry**, and **Disperse to Volumes** as TOC functions.  BrailleBlaster also supports volume-aware navigation. 
+BrailleBlaster's older User Guide (January 2021 edition) specifically includes **Building the Table of Contents (TOC)**, **Formatting a Table of Contents Entry**, and **Disperse to Volumes** as TOC functions.  BrailleBlaster also supports volume-aware navigation. 
 
 ### How this works in BrailleBlaster: the Volume Manager and the TOC Builder
 
 > [!IMPORTANT]
-> **Where these tools live depends on your BrailleBlaster version.** The older 2.x User Guide describes the Volume Manager and the TOC Builder as an ordinary tool. In the current 3.x source code, however, it sits in a **Debug** menu that stays hidden until you press `Ctrl+Shift+` ` (the backtick key) in the Print View. The 3.x User Guide does not document it, so it may be unfinished. To find out what your version does, press `Ctrl+Shift+` ` and look for a **Debug** item in the menu bar. If there is one, use it and **proofread everything it produces**. If it is missing or does not work, use the manual method described below.
+> **Where these tools live depends on your BrailleBlaster version.** The older User Guide (January 2021 edition) describes the Volume Manager and the TOC Builder as an ordinary tool. In the current 3.x source code, however, it sits in a **Debug** menu that stays hidden until you press `Ctrl+Shift+` ` (the backtick key) in the Print View. The 3.x User Guide does not document it, so it may be unfinished. To find out what your version does, press `Ctrl+Shift+` ` and look for a **Debug** item in the menu bar. If there is one, use it and **proofread everything it produces**. If it is missing or does not work, use the manual method described below.
 
 In the practice documents below, a line such as `[END OF VOLUME]` is a plain-text stand-in that shows you *where* a break belongs. In BrailleBlaster you do not type that marker. You insert a real **volume break** with the Volume Manager, and BrailleBlaster adds the End of Volume statement and records which text belongs to which volume. Defining volumes this way is what lets the T-Page Generator, the TOC Builder, and BRF saving work correctly, so do it first.
 
@@ -282,17 +282,18 @@ Chapter 6 ends at sheet 91 and chapter 7 begins right after
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
 - **BF2016 Sec. 2.10** — Table of Contents.
 - **BF2016 Sec. 1.6, 1.17** — Volume Information; Volume Labels.
+- **NFB-LIT Lesson 19, Sec. 19.1–19.2** — Braille Book Format in General; Front matter.
 
 ### Other sources used
 
 - BBUG3, "Navigating Files > Navigating to a Particular Page" (volume breaks and the Go To Page volume option) and the Glossary entry for TOC Builder.
-- BBUM2: Building the Table of Contents, Formatting a TOC Entry, Disperse to Volumes, and volume breaks. In 3.x these tools are in the Debug menu, and this manual still describes how they work.
+- BBUG21, "Building the Table of Contents (TOC)" (Creating a Table of Contents Entry; Formatting a Table of Contents Entry, including Overriding the TOC Margins, Creating Table of Contents Headings, and Converting Page Numbers; Disperse to Volumes) and "Working with Smart Volumes" (Inserting Volumes; Making the Most of Smart Volumes). In 3.x this tool is reached through the Debug menu. The 2.1 manual no longer includes these sections.
 
 **Training-set planning estimate:** 35–50 braille paper sheets per volume, as set for this exercise. It is not presented as a Braille Formats requirement.
 
@@ -301,9 +302,11 @@ Chapter 6 ends at sheet 91 and chapter 7 begins right after
 | Abbreviation | Full Citation | Governing Standard |
 | --- | --- | --- |
 | BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+| NFB-LIT Lesson N, Sec. N.N | *Instruction Manual for Braille Transcribing* (2015; front matter updated 2016). National Federation of the Blind (NFB). Lesson and section number. | Practical training reference for literary transcribing. Secondary to the standards above. The manual cites UEB2 (2013) section numbers, so verify any rule against UEB3. |
 
 ### References
 
 - Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- National Federation of the Blind. (2015). *Instruction manual for braille transcribing* (front matter last updated November 28, 2016). National Federation of the Blind. https://nfb.org/programs-services/braille-certification/literary-braille-transcribing
 - **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
-- **BBUM2.** American Printing House for the Blind. (2023). *BrailleBlaster user manual* (Version 2.1). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php
+- **BBUG21.** American Printing House for the Blind. (2021). *BrailleBlaster user guide* (January 6, 2021 ed.). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php

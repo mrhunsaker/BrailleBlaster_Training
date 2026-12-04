@@ -16,7 +16,8 @@ Two kinds of checking are recorded separately, because they are not the same:
 | BrailleBlaster program source, `aphtech/brailleblaster` | commit `369176b9402d331be2674c8d4c707c4240ef396b` | 2026-10-19 |
 | BrailleBlaster 3.x User Guide source, `aphtech/brailleblaster-docs` | commit `81c1742885a317636bfe2ffef0fda5d491e131b8` | 2026-09-30 |
 | BrailleBlaster 3.x User Manual (BrailleBlaster user documentation 3.0) | `aphtech.github.io/brailleblaster-docs`, read in full for the citation update | Current at the time of this update |
-| BrailleBlaster 2.x User Guide (older web manual) | `brailleblaster.org/docs/manual/manual.php`. Still the reference for the Debug-menu tools (TOC Builder, Volume Manager, T-Page Generator, Alphabetic Reference) | Not dated |
+| BrailleBlaster User Manual 2.1 (February 2023) | `brailleblaster.org/docs/manual/manualV2_1.php` (archived copy on the Wayback Machine, 2025-01-19) | February 2023 |
+| BrailleBlaster User Guide, January 6, 2021 edition (older web manual) | `brailleblaster.org/docs/manual/manual.php`. Still the reference for the Debug-menu tools (TOC Builder, Volume Manager, T-Page Generator, Alphabetic Reference) | Not dated |
 | eBraille 1.0 specification (DAISY Consortium) | `daisy.github.io/ebraille/published/1.0/` | 2025 |
 
 ## Corrections made by checking the source (version 2.2.0)

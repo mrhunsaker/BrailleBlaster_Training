@@ -231,7 +231,7 @@ Work through these decisions on a new NIMAS book.
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
@@ -240,10 +240,11 @@ Work through these decisions on a new NIMAS book.
 ### Other sources used
 
 - BBUG3, "Opening Files > Using a NIMAS XML File," and "Operations Specific to NIMAS Files" (Using Publisher's Production Notes; Navigating a NIMAS File with the Book Tree).
-- BBUM2, "Opening Files," "Using a NIMAS XML File," and "Operations Specific To NIMAS Files" (Image Describer, Publisher's Production Notes, Navigating a NIMAS File, Dividing a NIMAS File into Multiple Files, Book Tree, Alphabetic Reference). In 3.x, tools beyond the Book Tree and Production Note Manager are reached through the Debug menu, and this manual still describes how they work.
 - IDEA, 20 U.S.C. § 1412(a)(23).
 - 34 C.F.R. § 300.172.
 - Policy and Standards Background (course document).
+- BBUM2, "Opening Files > Using a NIMAS XML File," and "Operations Specific To NIMAS Files" (Using Publisher's Production Notes; Navigating A NIMAS File with the Book Tree).
+- BBUG21, "Operations Specific To NIMAS Files" (Describing Images with the Image Describer; Dividing a NIMAS file into Multiple Files; Book Tree; Alphabetic Reference), and "Saving Files > Creating Multiple Saved Files." In 3.x this tool is reached through the Debug menu. The 2.1 manual no longer includes these sections.
 
 ### Reference Key
 
@@ -255,7 +256,8 @@ Work through these decisions on a new NIMAS book.
 
 - Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
 - **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
-- **BBUM2.** American Printing House for the Blind. (2023). *BrailleBlaster user manual* (Version 2.1). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php
 - Individuals with Disabilities Education Act, 20 U.S.C. § 1412(a)(23) (2004).
 - Access to instructional materials, 34 C.F.R. § 300.172 (2006).
 - Course document: *Policy and Standards Background* (../reference/policy-background.md).
+- **BBUM2.** American Printing House for the Blind. (2023). *BrailleBlaster user manual* (Version 2.1, February 2023). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manualV2_1.php (Archived copy: https://web.archive.org/web/20250119222047/https://brailleblaster.org/docs/manual/manualV2_1.php)
+- **BBUG21.** American Printing House for the Blind. (2021). *BrailleBlaster user guide* (January 6, 2021 ed.). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php

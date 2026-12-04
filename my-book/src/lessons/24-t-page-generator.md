@@ -25,7 +25,7 @@ By the end of this lesson you will be able to:
 
 ## How to use this lesson
 
-The **T-Page Generator** is an automated BrailleBlaster tool for creating transcriber-generated pages. The User Guide lists functions for creating a Title Page, Secondary Title Page, Transcriber's Notes Page, and Special Symbols Page. 
+The **T-Page Generator** is an automated BrailleBlaster tool for creating transcriber-generated pages. The older User Guide (January 2021 edition) lists functions for creating a Title Page, Secondary Title Page, Transcriber's Notes Page, and Special Symbols Page. 
 
 This lesson covers three generated pages, in the order you will usually make them:
 
@@ -50,7 +50,7 @@ The generator automates structure; it does not remove the need for proofreading.
 ### Where to find the generator
 
 > [!IMPORTANT]
-> **Where these tools live depends on your BrailleBlaster version.** The older 2.x User Guide describes the T-Page Generator as an ordinary tool. In the current 3.x source code, however, it sits in a **Debug** menu that stays hidden until you press `Ctrl+Shift+` ` (the backtick key) in the Print View. The 3.x User Guide does not document it, so it may be unfinished. To find out what your version does, press `Ctrl+Shift+` ` and look for a **Debug** item in the menu bar. If there is one, use it and **proofread everything it produces**. If it is missing or does not work, use the manual method described below.
+> **Where these tools live depends on your BrailleBlaster version.** The older User Guide (January 2021 edition) describes the T-Page Generator as an ordinary tool. In the current 3.x source code, however, it sits in a **Debug** menu that stays hidden until you press `Ctrl+Shift+` ` (the backtick key) in the Print View. The 3.x User Guide does not document it, so it may be unfinished. To find out what your version does, press `Ctrl+Shift+` ` and look for a **Debug** item in the menu bar. If there is one, use it and **proofread everything it produces**. If it is missing or does not work, use the manual method described below.
 
 ### Before you open the generator
 
@@ -372,7 +372,7 @@ One transcriber's note about omitted maps
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
@@ -382,12 +382,13 @@ One transcriber's note about omitted maps
 - **UEB3 Sec. 3.13** — Dot locator for "mention," used in symbols lists.
 - **GSTG Sec. 5.13, p. 5-31** — Special Symbols Page.
 - **GSTG Sec. 5.14, p. 5-32** — Graphic Symbols Page.
-- **NFB-MATH Lesson 19** — Structuring a Textbook, 19.4 Transcriber-Generated Pages and Front Matter.
+- **NFB-LIT Lesson 19, Sec. 19.2** — Front matter.
+- **NFB-MATH Lesson 19, Sec. 19.4** — Structuring a Textbook: Transcriber-Generated Pages and Front Matter.
 
 ### Other sources used
 
 - BBUG3, "Working with Page Numbers > Editing Page Numbers > Changing Braille Page Numbers" (page number types Normal, T-page, and P-page).
-- BBUM2: the T-Page Generator. In 3.x it is in the Debug menu, and this manual still describes how it works.
+- BBUG21, "Generating T-Pages" (Creating a Title Page; Creating a Secondary Title Page; Creating the Transcriber's Notes Page; Generating the Special Symbols Page, including Adding Special Symbols, Making Changes to the Special Symbols List, and Editing How Special Symbols Are Automatically Found). In 3.x this tool is reached through the Debug menu. The 2.1 manual no longer includes these sections.
 
 ### Reference Key
 
@@ -396,7 +397,8 @@ One transcriber's note about omitted maps
 | BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
 | UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
 | GSTG Sec. X.X, p. NNN | *Guidelines and Standards for Tactile Graphics*, 2022 ed. Braille Authority of North America (BANA). Section number and page number. | Governing standard for all tactile graphic production and proofreading. |
-| NFB-MATH Lesson N | *Mathematics Braille Transcribing: UEB with Nemeth lesson manual*, 2nd ed. (2025). National Federation of the Blind (NFB). Lesson number. | Practical training reference for UEB with Nemeth. Secondary to the standards above. |
+| NFB-LIT Lesson N, Sec. N.N | *Instruction Manual for Braille Transcribing* (2015; front matter updated 2016). National Federation of the Blind (NFB). Lesson and section number. | Practical training reference for literary transcribing. Secondary to the standards above. The manual cites UEB2 (2013) section numbers, so verify any rule against UEB3. |
+| NFB-MATH Lesson N, Sec. N.N | *An Introduction to Braille Mathematics Using UEB with Nemeth*, 2nd ed. (2025; rev. 2026). Revised by L. B. Walton. NFB for the National Library Service. Lesson and section number. | Practical training reference for UEB with Nemeth. Secondary to the standards above. |
 
 *Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
 
@@ -405,6 +407,7 @@ One transcriber's note about omitted maps
 - Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
 - International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
 - Braille Authority of North America. (2022). *Guidelines and standards for tactile graphics* (2022 ed.). Braille Authority of North America. https://www.brailleauthority.org/guidelines-and-standards-tactile-graphics
-- National Federation of the Blind. (2025). *Mathematics braille transcribing: UEB with Nemeth lesson manual* (2nd ed.). National Federation of the Blind. https://www.nfb.org/programs-services/braille-certification/mathematics-braille-transcribing
+- National Federation of the Blind. (2015). *Instruction manual for braille transcribing* (front matter last updated November 28, 2016). National Federation of the Blind. https://nfb.org/programs-services/braille-certification/literary-braille-transcribing
+- Walton, L. B. (2025). *An introduction to braille mathematics using UEB with Nemeth: A course for transcribers* (2nd ed.; B. Taffet, advisor; 2026 revision incorporating errata). National Library Service for the Blind and Print Disabled, Library of Congress; National Federation of the Blind. https://www.nfb.org/programs-services/braille-certification/mathematics-braille-transcribing
 - **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
-- **BBUM2.** American Printing House for the Blind. (2023). *BrailleBlaster user manual* (Version 2.1). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php
+- **BBUG21.** American Printing House for the Blind. (2021). *BrailleBlaster user guide* (January 6, 2021 ed.). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php

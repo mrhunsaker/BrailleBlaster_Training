@@ -210,7 +210,7 @@ Use a different document from the one in the lesson: open any short text you hav
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
@@ -220,8 +220,7 @@ Use a different document from the one in the lesson: open any short text you hav
 
 - BBUG3, "Getting Started > Modifying the View" (Toggle Views, Rearrange Views, Changing Simulated Braille to ASCII, and Previewing Your File as an Embossed Braille Document, including Print, Braille, and Ordinal page navigation); "Basic File Operations" (Creating Files > Pasting Text; Navigating Files: Home, End, Go To Page).
 - BrailleBlaster release notes (BBREL): the 3.x version this course follows.
-
-The 3.x user manual does not describe Previous Element, Next Element, or Bookmarks. Those parts of this lesson come from the program itself.
+- BBUG21, "Basic File Operations > Navigating Files > Navigating Through Text Elements" (Previous Element, Ctrl+Up; Next Element, Ctrl+Down). The 3.x manual does not describe these commands.
 
 ### Reference Key
 
@@ -234,3 +233,4 @@ The 3.x user manual does not describe Previous Element, Next Element, or Bookmar
 - Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
 - **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/
 - **BBREL.** American Printing House for the Blind. (n.d.). *BrailleBlaster releases* [Release notes]. GitHub. https://github.com/aphtech/brailleblaster/releases
+- **BBUG21.** American Printing House for the Blind. (2021). *BrailleBlaster user guide* (January 6, 2021 ed.). American Printing House for the Blind. https://brailleblaster.org/docs/manual/manual.php

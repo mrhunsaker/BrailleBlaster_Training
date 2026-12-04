@@ -297,7 +297,7 @@ School Clubs
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
@@ -306,6 +306,7 @@ School Clubs
 - **BF2016 Sec. 8.5** — Nested Lists, especially the margin formula in 8.5.1.
 - **BF2016 Sec. 8.6** — Bulleted Lists.
 - **BF2016 Sec. 8.8** — Outlines.
+- **NFB-LIT Lesson 18, Sec. 18.2** — Lists, Columns and Tables.
 
 *Margin figures for one through four levels are quoted from BF2016 Sec. 8.5.1(b). Figures for five through eight levels extend that same stated formula.*
 
@@ -314,7 +315,9 @@ School Clubs
 | Abbreviation | Full Citation | Governing Standard |
 | --- | --- | --- |
 | BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+| NFB-LIT Lesson N, Sec. N.N | *Instruction Manual for Braille Transcribing* (2015; front matter updated 2016). National Federation of the Blind (NFB). Lesson and section number. | Practical training reference for literary transcribing. Secondary to the standards above. The manual cites UEB2 (2013) section numbers, so verify any rule against UEB3. |
 
 ### References
 
 - Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- National Federation of the Blind. (2015). *Instruction manual for braille transcribing* (front matter last updated November 28, 2016). National Federation of the Blind. https://nfb.org/programs-services/braille-certification/literary-braille-transcribing

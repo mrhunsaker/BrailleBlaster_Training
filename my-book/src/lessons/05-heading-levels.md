@@ -261,7 +261,7 @@ H4  Hurricanes
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
@@ -272,6 +272,7 @@ H4  Hurricanes
 - **BF2016 Sec. 4.5** — Cell-5 Headings.
 - **BF2016 Sec. 4.6** — Cell-7 Headings.
 - **BF2016 Sec. 4.8** — Paragraph Headings (4.8.1–4.8.3).
+- **NFB-LIT Lesson 17, Sec. 17.2** — Headings.
 
 *Section numbers were checked against the BF2016 table of contents. BANA's March 2024 updates to BF2016 are listed in the References.*
 
@@ -280,8 +281,10 @@ H4  Hurricanes
 | Abbreviation | Full Citation | Governing Standard |
 | --- | --- | --- |
 | BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
+| NFB-LIT Lesson N, Sec. N.N | *Instruction Manual for Braille Transcribing* (2015; front matter updated 2016). National Federation of the Blind (NFB). Lesson and section number. | Practical training reference for literary transcribing. Secondary to the standards above. The manual cites UEB2 (2013) section numbers, so verify any rule against UEB3. |
 
 ### References
 
 - Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
+- National Federation of the Blind. (2015). *Instruction manual for braille transcribing* (front matter last updated November 28, 2016). National Federation of the Blind. https://nfb.org/programs-services/braille-certification/literary-braille-transcribing
 - Braille Authority of North America. (2024). *Updates to Braille formats: Principles of print-to-braille transcription, 2016*. Braille Authority of North America. https://www.brailleauthority.org/sites/default/files/FormatsFiles/Updates_Braille_Formats_2016.pdf

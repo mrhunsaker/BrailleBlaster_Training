@@ -202,7 +202,7 @@ Markup key: `**bold**`, `*italic*`, `++underline++`, `~~strikethrough~~`, `[SCRI
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
@@ -217,7 +217,8 @@ Markup key: `**bold**`, `*italic*`, `++underline++`, `~~strikethrough~~`, `[SCRI
 - **UEB3 Sec. 9.6–9.9** — Small capitals; placement with punctuation; multiple indicators for the same text; passages across consecutive text elements.
 - **UEB3 Sec. 2.3** — Following print, including the treatment of print ornamentation (2.3.2).
 - **UEB3 Sec. 5.2–5.3** — Grade 1 symbol and word indicators, used before the capitalized letters in the practice items.
-- **NFB-LIT Lesson 15** — Typeform Indicators, Small Capital Letters. A secondary training resource for the two-word versus three-word threshold and the "symbols-sequence" terminology.
+- **NFB-LIT Lesson 12, Sec. 12.1–12.2** — Grade 1 Symbol Indicator; Grade 1 Word and Passage Indicators. Training reference for the grade 1 indicators used in the practice items.
+- **NFB-LIT Lesson 15, Sec. 15.1–15.2** — The Typeform Indicators (including the 15.1i summary of use); Small Capital Letters. A secondary training resource for the word and passage thresholds.
 
 *Section numbers were checked against the published tables of contents of BF2016 and UEB3.*
 
@@ -227,7 +228,7 @@ Markup key: `**bold**`, `*italic*`, `++underline++`, `~~strikethrough~~`, `[SCRI
 | --- | --- | --- |
 | BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
 | UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
-| NFB-LIT Lesson N | *Instruction Manual for Braille Transcribing: UEB Edition*. National Federation of the Blind (NFB). Lesson number. | Practical training reference for literary transcribing. Secondary to the standards above. |
+| NFB-LIT Lesson N, Sec. N.N | *Instruction Manual for Braille Transcribing* (2015; front matter updated 2016). National Federation of the Blind (NFB). Lesson and section number. | Practical training reference for literary transcribing. Secondary to the standards above. The manual cites UEB2 (2013) section numbers, so verify any rule against UEB3. |
 
 *Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
 
@@ -235,4 +236,4 @@ Markup key: `**bold**`, `*italic*`, `++underline++`, `~~strikethrough~~`, `[SCRI
 
 - Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
 - International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
-- National Federation of the Blind. (2015). *Instruction manual for braille transcribing: UEB edition*. National Federation of the Blind. https://nfb.org/programs-services/braille-certification/literary-braille-transcribing
+- National Federation of the Blind. (2015). *Instruction manual for braille transcribing* (front matter last updated November 28, 2016). National Federation of the Blind. https://nfb.org/programs-services/braille-certification/literary-braille-transcribing

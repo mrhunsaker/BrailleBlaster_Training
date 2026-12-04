@@ -207,12 +207,15 @@ For each item choose the container type (Matrix, Math Templates, Number Line Edi
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
 - **UEB3 Sec. 11.3, 11.8** — Fractions; Matrices and vectors.
-- **NEM2022 (general)** — Nemeth Code rules for the notation taught in this lesson. Section numbers are not itemized here; consult the Index of NEM2022.
+- **NEM2022 Sec. 25.1–25.5, 25.8** — Rule 25 Spatial Arrangements: Definition; Code Switching with Spatial Problems; Addition and Subtraction; Multiplication; Division; Determinants and Matrices.
+- **NFB-MATH Lesson 9, Sec. 9.14–9.18** — Introduction to Spatial Arrangements: Background; Separation Line; Alignment; Placement of Symbols; Side-by-Side Layout.
+- **NFB-MATH Lesson 10, Sec. 10.1–10.4, 10.13** — Spatial Arrangement with Multiplication; Spatial Representation of Division Problems.
+- **NFB-MATH Lesson 17, Sec. 17.12–17.13** — Determinants and Matrices.
 
 ### Other sources used
 
@@ -223,7 +226,8 @@ For each item choose the container type (Matrix, Math Templates, Number Line Edi
 | Abbreviation | Full Citation | Governing Standard |
 | --- | --- | --- |
 | UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
-| NEM2022 Sec. X | *The Nemeth Braille Code for Mathematics and Science Notation* (2022). Braille Authority of North America (BANA). Section number. | Nemeth Code mathematics and science notation within UEB contexts. Replaces the 1972 Revision and its updates. |
+| NEM2022 Sec. X | *The Nemeth Braille Code for Mathematics and Science Notation* (2022). Braille Authority of North America (BANA). Rule and section number (for example, Sec. 13.2 is in Rule 13). | Nemeth Code mathematics and science notation within UEB contexts. Replaces the 1972 Revision and its updates. |
+| NFB-MATH Lesson N, Sec. N.N | *An Introduction to Braille Mathematics Using UEB with Nemeth*, 2nd ed. (2025; rev. 2026). Revised by L. B. Walton. NFB for the National Library Service. Lesson and section number. | Practical training reference for UEB with Nemeth. Secondary to the standards above. |
 
 *Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
 
@@ -231,4 +235,5 @@ For each item choose the container type (Matrix, Math Templates, Number Line Edi
 
 - International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
 - Braille Authority of North America. (2022). *The Nemeth braille code for mathematics and science notation 2022*. Braille Authority of North America. https://brailleauthority.org/nemeth-code
+- Walton, L. B. (2025). *An introduction to braille mathematics using UEB with Nemeth: A course for transcribers* (2nd ed.; B. Taffet, advisor; 2026 revision incorporating errata). National Library Service for the Blind and Print Disabled, Library of Congress; National Federation of the Blind. https://www.nfb.org/programs-services/braille-certification/mathematics-braille-transcribing
 - **BBUG3.** American Printing House for the Blind. (n.d.). *BrailleBlaster user manual* (BrailleBlaster user documentation 3.0). American Printing House for the Blind. https://aphtech.github.io/brailleblaster-docs/

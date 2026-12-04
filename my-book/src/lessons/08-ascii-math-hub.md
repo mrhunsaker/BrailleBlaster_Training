@@ -189,7 +189,7 @@ Decide which tab or structure you would use, and what you would verify.
 
 ## Source Citations
 
-**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry.
+**How to read the citations.** Standards are cited in the text by abbreviation and section number, for example BF2016 Sec. 5.3.1 or UEB3 Sec. 9.3. The Reference Key below expands each abbreviation, and the References list gives the complete entry. The [Citation Key](../reference/citation-key.md) lists every abbreviation used in the course.
 
 ### Sections cited in this lesson
 
@@ -197,8 +197,13 @@ Decide which tab or structure you would use, and what you would verify.
 - **UEB3 Sec. 11.3–11.5** — Technical Material: Fractions; Superscripts and subscripts; Square roots and other radicals.
 - **UEB3 Sec. 11.8** — Matrices and vectors.
 - **BF2016 Sec. 1.2–1.3** — Technical and Specialized Materials; Partially Technical Works (disclosure on the Transcriber's Notes page).
-- **NEM2022 (general)** — Nemeth Code rules for the notation taught in this lesson. Section numbers are not itemized here; consult the Index of NEM2022.
-- **UEB-T Parts 6–7** — Fractions; Superscripts and Subscripts. For material transcribed in UEB Technical rather than Nemeth.
+- **UEB-T Sec. 6–7** — Parts 6 and 7, Fractions; Superscripts and Subscripts. For material transcribed in UEB Technical rather than Nemeth.
+- **NEM2022 Rules 13–14, 16, 18** — Fractions; Superscripts and Subscripts; Radicals; Function Names and Their Abbreviated Forms (such as limit).
+- **NEM2022 Sec. 23.12** — Integral.
+- **NEM2022 Sec. 25.8** — Determinants and Matrices.
+- **NFB-MATH Lesson 8, Sec. 8.1–8.6, 8.11–8.14** — Simple, Mixed, and Complex Fractions; Radical Expressions (terminology, termination indicator, spacing, index of radical).
+- **NFB-MATH Lesson 15, Sec. 15.7** — Function Notation, Integral Notation, Sigma Notation, and Pi Notation.
+- **NFB-MATH Lesson 17, Sec. 17.12–17.13** — Determinants and Matrices: Definition and Recognition; Transcription Rules.
 
 ### Reference Key
 
@@ -207,7 +212,8 @@ Decide which tab or structure you would use, and what you would verify.
 | BF2016 Sec. X.X | *Braille Formats: Principles of Print-to-Braille Transcription* (2016). Braille Authority of North America (BANA). Section and subsection number. | Literary/text formatting for all embossed braille transcription in the US. |
 | UEB3 Sec. X | *The Rules of Unified English Braille*, 3rd ed. (2024). International Council on English Braille (ICEB). Section number. | Primary operative UEB literary braille standard. All UEB literary braille citations in this course refer to this edition unless explicitly noted otherwise. |
 | UEB-T Sec. X | *Unified English Braille Guidelines for Technical Material* (2008, updated 2014). ICEB. Section number. | UEB rules for mathematics, science, and other technical notation. |
-| NEM2022 Sec. X | *The Nemeth Braille Code for Mathematics and Science Notation* (2022). Braille Authority of North America (BANA). Section number. | Nemeth Code mathematics and science notation within UEB contexts. Replaces the 1972 Revision and its updates. |
+| NEM2022 Sec. X | *The Nemeth Braille Code for Mathematics and Science Notation* (2022). Braille Authority of North America (BANA). Rule and section number (for example, Sec. 13.2 is in Rule 13). | Nemeth Code mathematics and science notation within UEB contexts. Replaces the 1972 Revision and its updates. |
+| NFB-MATH Lesson N, Sec. N.N | *An Introduction to Braille Mathematics Using UEB with Nemeth*, 2nd ed. (2025; rev. 2026). Revised by L. B. Walton. NFB for the National Library Service. Lesson and section number. | Practical training reference for UEB with Nemeth. Secondary to the standards above. |
 
 *Note on UEB editions:* All UEB literary braille citations in this course default to the 3rd edition (UEB3, 2024), which is the current operative standard. The 2nd edition (UEB2, 2013) is retained only for legacy use, such as proofreading documents transcribed before 2024 or when a section number does not correspond to the same content in the 3rd edition. When in doubt, verify against UEB3.
 
@@ -215,6 +221,7 @@ Decide which tab or structure you would use, and what you would verify.
 
 - International Council on English Braille. (2024). *The rules of Unified English Braille* (3rd ed.). International Council on English Braille. https://iceb.org/wp-content/uploads/2025/10/Rules-of-Unified-English-Braille-2024.pdf
 - Braille Authority of North America. (2016). *Braille formats: Principles of print-to-braille transcription*. Braille Authority of North America. https://www.brailleauthority.org/braille-formats-principles-print-braille-transcription-2016 (Section-by-section online edition: https://www.brailleauthority.org/formats/2016manual-web/frontmatter.html)
-- Braille Authority of North America. (2022). *The Nemeth braille code for mathematics and science notation 2022*. Braille Authority of North America. https://brailleauthority.org/nemeth-code
 - International Council on English Braille. (2014). *Unified English Braille guidelines for technical material* (2008, updated 2014). International Council on English Braille. https://iceb.org/guidelines_for_technical_material_2014.pdf
+- Braille Authority of North America. (2022). *The Nemeth braille code for mathematics and science notation 2022*. Braille Authority of North America. https://brailleauthority.org/nemeth-code
+- Walton, L. B. (2025). *An introduction to braille mathematics using UEB with Nemeth: A course for transcribers* (2nd ed.; B. Taffet, advisor; 2026 revision incorporating errata). National Library Service for the Blind and Print Disabled, Library of Congress; National Federation of the Blind. https://www.nfb.org/programs-services/braille-certification/mathematics-braille-transcribing
 - Braille Authority of North America. (n.d.). *Guidance for transcription using the Nemeth Code within UEB contexts*. Braille Authority of North America. https://brailleauthority.org/nemeth-code

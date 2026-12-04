@@ -211,6 +211,7 @@
 - [Pandoc Cookbook](reference/pandoc-cookbook.md)
 - [Converting LaTeX to HTML](reference/latex-to-html-conversion.md)
 - [Policy and Standards Background](reference/policy-background.md)
+- [Citation Key](reference/citation-key.md)
 - [Troubleshooting](reference/troubleshooting.md)
 - [Glossary](reference/glossary.md)
 - [Drill Bank](reference/drill-bank.md)
@@ -218,12 +219,8 @@
 # Back Matter
 - [Backmatter](Backmatter/backmatter.md)
 <<<<<<< Updated upstream
-<<<<<<< Updated upstream
 - [Contributors](Contributors.md)
 =======
->>>>>>> Stashed changes
-=======
-- [Indexing](indexing.md)
 >>>>>>> Stashed changes
 
 ---
