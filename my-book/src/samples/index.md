@@ -8,7 +8,7 @@ The lessons give you practice text to copy and paste. Several topics also need *
 - Or choose individual files from the tables on this page.
 
 > [!IMPORTANT]
-> These files were generated for this course by `tools/build_samples.py` in the repository. They are \*\*practice files\*\*, not production files. We confirmed their structure with other software (for example, that the well-structured Word file really contains Heading 1, 2, and 3 styles), but we have not opened every file in every BrailleBlaster release. When BrailleBlaster does something different from what a lab expects, \*\*record what you see\*\* and treat it as a finding. That is exactly the habit [Lesson 16](../lessons/16-choosing-an-import-workflow.md) teaches.
+> These files were generated for this course by `scripts/build_samples.py` in the repository. They are \*\*practice files\*\*, not production files. We confirmed their structure with other software (for example, that the well-structured Word file really contains Heading 1, 2, and 3 styles), but we have not opened every file in every BrailleBlaster release. When BrailleBlaster does something different from what a lab expects, \*\*record what you see\*\* and treat it as a finding. That is exactly the habit [Lesson 16](../lessons/16-choosing-an-import-workflow.md) teaches.
 
 ## Word documents (Lessons 2 and 12, Lab 1)
 
@@ -51,7 +51,7 @@ The content has two chapters, level-2 sections, a nested list, print page number
 | ---- | ------------- |
 | [upstream-test-cases.zip](upstream-test-cases.zip) | Six small files that reproduce import problems found in BrailleBlaster's conversion script: a Markdown line block, an image alone in a paragraph (in Markdown and in Word), a LaTeX figure, an HTML figure, and a LaTeX title block |
 
-Use them to **see the problems for yourself** and to report them. [`UPSTREAM_ISSUES.md`](https://github.com/mrhunsaker/BrailleBlaster_Training/blob/main/UPSTREAM_ISSUES.md) in the repository says what each case does, what was expected, and a tested fix.
+Use them to **see the problems for yourself** and to report them. [`project-docs/UPSTREAM_ISSUES.md`](https://github.com/mrhunsaker/BrailleBlaster_Training/blob/main/project-docs/UPSTREAM_ISSUES.md) in the repository says what each case does, what was expected, and a tested fix.
 
 ## Plain-text practice sources (Labs 5 to 9)
 
@@ -81,7 +81,7 @@ Everything on this page is produced by one script, so you can change the content
 
 ```bash
 pip install python-docx pypandoc_binary
-python3 tools/build_samples.py
+python3 scripts/build_samples.py
 ```
 
 ## Keep your originals

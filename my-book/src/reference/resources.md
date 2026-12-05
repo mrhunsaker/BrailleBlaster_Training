@@ -61,7 +61,7 @@
 
 - The program source: [github.com/aphtech/brailleblaster](https://github.com/aphtech/brailleblaster)
 - The user guide source: [github.com/aphtech/brailleblaster-docs](https://github.com/aphtech/brailleblaster-docs)
-- [`UPSTREAM_ISSUES.md`](https://github.com/mrhunsaker/BrailleBlaster_Training/blob/main/UPSTREAM_ISSUES.md), findings from this course that should be reported to the project
+- [`project-docs/UPSTREAM_ISSUES.md`](https://github.com/mrhunsaker/BrailleBlaster_Training/blob/main/project-docs/UPSTREAM_ISSUES.md), findings from this course that should be reported to the project
 
 ## Course reference desk
 

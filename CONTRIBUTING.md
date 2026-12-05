@@ -19,12 +19,22 @@ Menu paths and shortcuts change between releases, so the version matters.
 3. Run the checks before you open a pull request:
 
    ```bash
-   python3 tools/check_book.py
+   python3 scripts/check_book.py
    mdbook build my-book
    ```
 
 4. If you change a menu path or shortcut, say **which BrailleBlaster version you verified it with** in the pull request.
-5. If you change the sample files, edit `tools/build_samples.py` and re-run it. Do not edit the generated files by hand.
+5. If you change the sample files, edit `scripts/build_samples.py` and re-run it. Do not edit the generated files by hand.
+
+## Repository layout
+
+| Path | What it holds |
+| --- | --- |
+| `my-book/` | The mdBook project: `book.toml`, `src/` (all book content), `theme/`, `custom.css`, and `scripts/` (the preprocessors and LaTeX cleanup that `book.toml` and the PDF build call). |
+| `build_mdbook.sh` | The one build script: forms, mdBook, LaTeX cleanup, and the dated PDF. Run it from the repository root. |
+| `scripts/` | Everything else that generates or checks content: `build_downloadable_forms.py`, `build_samples.py`, `check_book.py`, `instructor_expansion.py`, and the Canvas exporter (see `scripts/CANVAS_EXPORT_README.md`). |
+| `project-docs/` | Project records: the curriculum review, the verification log, findings for the BrailleBlaster project, and the professionalization roadmap. |
+| `.github/` | Workflows and templates. |
 
 ## Standards for content
 

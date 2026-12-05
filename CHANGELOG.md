@@ -4,6 +4,16 @@ Historical entries below describe the curriculum at the time of each change; old
 
 All notable changes to this curriculum are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/), and versions follow [Semantic Versioning](https://semver.org/) with this meaning: **major** for a change in structure or lesson numbering, **minor** for new lessons, labs, or reference pages, and **patch** for corrections.
 
+## [Unreleased]
+
+### Changed
+- **Repository reorganized.** The duplicate root-level `src/`, `theme/`, `scripts/`, `book.toml`, `SUMMARY.md`, `custom.css`, `catpuccin-latte.css`, and `BrailleBlaster_Training.pdf` were removed; `my-book/` is the single mdBook project.
+- `build_script.sh` and `build_mdbook.sh` were combined into one `build_mdbook.sh`. It keeps the forms step and Biber support, and now stops with a clear message if `biber` or `makeindex` is needed but missing.
+- The content-generation and export scripts moved from `tools/` and the root into `scripts/`. Workflows, templates, and documentation point to the new paths.
+- `cleanup_admonition.sh` now lives only in `my-book/scripts/`, with the re-runnable backup behavior the build relied on.
+- `UPSTREAM_ISSUES.md`, `VERIFICATION.md`, `PROFESSIONALIZATION_ROADMAP.md`, and `CURRICULUM_REVIEW.md` moved to `project-docs/`. Links in the book were updated.
+- The README's links to book pages now point into `my-book/src/`.
+
 ## [2.3.0]
 
 ### Added

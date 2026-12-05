@@ -11,7 +11,7 @@ These notes support Lessons 33 to 54. The Handbook is **supplemental and indepen
 2. **Compare with the source.** Make counting figures and checking the title a routine after every import. The most serious problems in this unit lose content silently.
 
 > [!NOTE]
-> Most statements about what BrailleBlaster does with a file come from running its conversion script, not from the application. If a result differs in your copy, record it in `VERIFICATION.md` and consider reporting it ([`UPSTREAM_ISSUES.md`](https://github.com/mrhunsaker/BrailleBlaster_Training/blob/main/UPSTREAM_ISSUES.md)).
+> Most statements about what BrailleBlaster does with a file come from running its conversion script, not from the application. If a result differs in your copy, record it in `project-docs/VERIFICATION.md` and consider reporting it ([`project-docs/UPSTREAM_ISSUES.md`](https://github.com/mrhunsaker/BrailleBlaster_Training/blob/main/project-docs/UPSTREAM_ISSUES.md)).
 
 ---
 

@@ -1,20 +1,6 @@
 #!/usr/bin/env bash
-#
-# Convert escaped admonition markers such as:
-#   \textbackslash begin\{adm-tip\}
-#   ...content...
-#   \textbackslash end\{adm-tip\}
-#
-# into real LaTeX environments:
-#   \begin{adm-tip}
-#   ...content...
-#   \end{adm-tip}
-#
-# Usage:
-#   ./cleanup_admonition.sh [--dry-run] file.tex [file2.tex ...]
-#
-# Perl is required. Changed files are backed up as file.tex.bak.
-#
+# Convert mdBook/Pandoc's escaped admonition markers into LaTeX environments.
+# Usage: cleanup_admonition.sh [--dry-run] file.tex [file2.tex ...]
 
 set -euo pipefail
 
@@ -29,23 +15,22 @@ if [[ $# -eq 0 ]]; then
     exit 2
 fi
 
-if ! command -v perl >/dev/null 2>&1; then
+command -v perl >/dev/null 2>&1 || {
     echo "Error: Perl is required but was not found in PATH." >&2
     exit 1
-fi
+}
 
 status=0
-
 for file in "$@"; do
     if [[ ! -f "$file" ]]; then
-        echo "Skipping: not a regular file: $file" >&2
+        echo "Skipping missing file: $file" >&2
         status=1
         continue
     fi
 
     tmp=$(mktemp "${TMPDIR:-/tmp}/cleanup-admonition.XXXXXX")
+    trap 'rm -f "$tmp"' EXIT
 
-    # Read the whole file so admonition content may span multiple lines.
     perl -0777 -pe '
         s{
             \\textbackslash\ begin\\\{
@@ -56,13 +41,14 @@ for file in "$@"; do
             \1
             \\\}
         }{
-            "\\begin{" . $1 . "}\n" . $2 . "\n\\end{" . $1 . "}\n"
+            "\\begin{" . $1 . "}\n" . $2 . "\\end{" . $1 . "}\n"
         }gsex;
     ' "$file" > "$tmp"
 
     if cmp -s "$file" "$tmp"; then
         echo "No matching admonitions found: $file"
         rm -f "$tmp"
+        trap - EXIT
         continue
     fi
 
@@ -70,20 +56,24 @@ for file in "$@"; do
         echo "Would update: $file"
         diff -u -- "$file" "$tmp" || true
         rm -f "$tmp"
+        trap - EXIT
         continue
     fi
 
     backup="${file}.bak"
     if [[ -e "$backup" ]]; then
-        echo "Error: backup already exists; refusing to overwrite: $backup" >&2
-        rm -f "$tmp"
-        status=1
-        continue
+        backup="${file}.$(date '+%Y%m%d-%H%M%S').bak"
+        suffix=1
+        while [[ -e "$backup" ]]; do
+            backup="${file}.$(date '+%Y%m%d-%H%M%S').${suffix}.bak"
+            suffix=$((suffix + 1))
+        done
     fi
 
     cp -p -- "$file" "$backup"
     cat "$tmp" > "$file"
     rm -f "$tmp"
+    trap - EXIT
     echo "Updated: $file (backup: $backup)"
 done
 

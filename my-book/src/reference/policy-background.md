@@ -36,7 +36,7 @@ Braille production sits inside several professional pathways. These change over 
 
 - **Teachers of students with visual impairments (TVIs)** are certified or licensed by their states. Many states specify braille competency requirements.
 - **Braille transcriber certifications** are offered by organizations including the Library of Congress National Library Service for the Blind and Print Disabled, and the National Federation of the Blind. Check each program for its current exam content and whether it covers software-based transcription.
-- **Continuing education** credit may be available for training through your state or through professional organizations. If you plan to offer credit for this course, the roadmap in the repository's `PROFESSIONALIZATION_ROADMAP.md` lists what a provider usually needs to document.
+- **Continuing education** credit may be available for training through your state or through professional organizations. If you plan to offer credit for this course, the roadmap in the repository's `project-docs/PROFESSIONALIZATION_ROADMAP.md` lists what a provider usually needs to document.
 
 ## Where to read the primary sources
 
