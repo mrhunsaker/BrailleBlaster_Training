@@ -135,8 +135,10 @@ and leaves the shore a quiet floor,
 | E2 | **Transcriber's note indicators typed by hand** inside a Description | The style already adds them | Delete the typed indicators | [27](27-images-and-tactile-graphics.md) |
 | E3 | The **Description style covers only part** of the text | The whole item was not selected first | Select the entire item, then apply | [27](27-images-and-tactile-graphics.md) |
 | E4 | A **student's name saved globally** in a translation correction | **Save Translation Globally** sends it to APH | Save **locally**, and delete the entry | [28](28-editing-the-translation.md) |
-| E5 | **Code has contractions** | The Relaxer was used, which works on the document | Use **Change Translation** on the passage | [11](11-contraction-relaxer.md) |
+| E5 | **Code has contractions** | The Relaxer (in Translation Settings) was used, which works on the whole document | Use **Change Translation** on the passage | [11](11-contraction-relaxer.md) |
 | E6 | **A symbol shows as a name** in notes | No braille was defined for the character | **Define New Character** | [28](28-editing-the-translation.md) |
+| E7 | **The Relax Level list is dimmed** | The Braille Standard is not UEB-UNCONTRACTED or UEB-UNCONTRACTED-PLUS-NEMETH | Change the **Braille Standard**, then choose a level | [11](11-contraction-relaxer.md) |
+| E8 | **Print text comes out as braille cells** (or braille typed in a table cell comes out as print) | Six Key Mode is one setting shared by the Table Editor and the main window, and it was left on or off | Press `Alt+X` to check the state before typing | [25](25-tables.md) |
 
 ---
 

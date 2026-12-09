@@ -101,9 +101,9 @@ When you copy text from another document and paste it into BrailleBlaster, all o
 ### Files you will meet
 
 - `Ctrl+N` creates a new document and `Ctrl+O` opens a file.
-- BrailleBlaster saves a **BBX** file by default. A BBX is BrailleBlaster's own XML format. **Save** keeps your changes in the current file, and **Save As** writes a new file and leaves the original alone.
-- A **BBZ** is a zipped NIMAS file set. Saving a NIMAS ZIP produces a BBZ, which keeps the images with the document so the Image Describer works well.
-- A **BRF** is the finished, embosser-ready braille file, and a **PEF** is the Portable Embosser Format. You create either with **File > Export > Save BRF/PEF**. Neither can be edited in BrailleBlaster, so make every change first. See [Lesson 13](13-paper-size-and-embossers.md). If you must edit a BRF, the free BrailleZephyr editor is meant for that.
+- In BrailleBlaster 3.3, everything you save is a **BBZ**, the default file type. A BBZ is a zipped NIMAS file set, which keeps the images with the document so the Image Describer works well. **Save** keeps your changes in the current file, and **Save As** writes a new file and leaves the original alone.
+- A **BBX** is BrailleBlaster's older XML format. BrailleBlaster 3.3 still opens BBX files, including files made with BrailleBlaster 1.x and 2.0, but it no longer saves them as BBX.
+- A **BRF** is the finished, embosser-ready braille file, and a **PEF** is the Portable Embosser Format. You create either with **File > Export > Save BRF/PEF**, or without opening a window by using `brailleblaster-cli export brf` or `export pef` in a terminal (see the [Command-Line Reference](../reference/command-line.md)). Neither can be edited in BrailleBlaster, so make every change first. See [Lesson 13](13-paper-size-and-embossers.md). If you must edit a BRF, the free BrailleZephyr editor is meant for that.
 - **File > Open** lists every file type BrailleBlaster recognizes: BBX and BBZ, BRF (preview only), BRL, Word (`.docx`), EPUB, HTML and XHTML, Markdown, OpenDocument (`.odt`), LaTeX (`.tex`), plain text, and NIMAS XML or ZIP. [Lesson 2](02-opening-word-documents.md) and [Lessons 14](14-importing-markdown-and-opendocument.md) through [16](16-choosing-an-import-workflow.md) cover them.
 
 ### A map of the menus
@@ -116,11 +116,12 @@ This is where the tools in this course live. Use it as a table of contents for t
 - **View**: Toggle Views, Rearrange Views, View Braille, Increase and Decrease Font Size, toolbars. This lesson.
 - **Styles**: applying styles, Repeat Last Style (`Ctrl+R`), Options, Configure. See [Lessons 4](04-layout-styles.md), [5](05-heading-levels.md), and [6](06-list-formatting.md).
 - **Emphasis**: bold, italics, underline, script, and the other typeforms, plus the Remove Emphasis tools. See [Lesson 3](03-typeface-emphasis.md).
-- **Tools**: Contraction Relaxer, Change Translation, Correct Braille Translation, Six Key Mode, Spell Check, Line Number Tools, and Convert to Print Page Number. See [Lessons 4](04-layout-styles.md) and [11](11-contraction-relaxer.md).
+- **Tools**: Change Translation, Correct Braille Translation, Six Key Mode, Spell Check, Line Number Tools, and Convert to Print Page Number. See [Lessons 4](04-layout-styles.md), [11](11-contraction-relaxer.md), and [28](28-editing-the-translation.md). (In 3.3 the Contraction Relaxer is no longer here. It is in **Settings > Translation Settings**.)
 - **Math**: Toggle Math Translation, Nemeth Block and Inline, ASCII Math Hub, Spatial Math Editor. See [Lessons 7](07-math-translation-toggle.md) through [10](10-spatial-number-lines.md).
 - **Insert**: Running Head, Table, Image Manager (the image placeholder), Blank Print Page Indicator, Note Separation Line, and Insert Link. See [Lesson 21](21-running-heads-and-page-numbers.md).
-- **Settings**: Translation Settings, Page Properties, Embosser Settings, and Page Numbers. See [Lesson 13](13-paper-size-and-embossers.md) and [Lesson 21](21-running-heads-and-page-numbers.md).
-- **Window**, and **Debug**: the Debug menu is hidden by default. Press `Ctrl+Shift+` ` to show or hide it. In current 3.x source it holds the TOC Builder, T-Page Generator, Volume Manager, and Alphabetic Reference tools (see [Lesson 23](23-toc-and-volumes.md) and [Lesson 24](24-t-page-generator.md)).
+- **Settings**: Translation Settings (the Braille Standard, the default math table, and the **Contraction Relaxer** group), Page Properties, Embosser Settings, and Page Numbers. See [Lesson 11](11-contraction-relaxer.md), [Lesson 13](13-paper-size-and-embossers.md), and [Lesson 21](21-running-heads-and-page-numbers.md).
+- **Window**: **Next Document** and **Previous Document**, which move between open documents (`F6` and `Shift+F6`). In 3.3 you can have up to 10 documents open at once, each on its own tab labeled with its file name, and **File > Recent Document** reopens a file you used recently.
+- **Debug**: the Debug menu is hidden by default. Press `Ctrl+Shift+` ` to show or hide it. In current 3.x source it holds the TOC Builder, T-Page Generator, Volume Manager, and Alphabetic Reference tools (see [Lesson 23](23-toc-and-volumes.md) and [Lesson 24](24-t-page-generator.md)).
 - **Help**: Check For Updates, View Log, the BrailleBlaster Website, the **BrailleBlaster User Guide** (`F1`), About BrailleBlaster, Privacy settings, and Reset BB. The style specification tables, which list the margins and spacing for each style, are in Appendix A of the User Guide.
 
 ---
@@ -204,7 +205,7 @@ Use a different document from the one in the lesson: open any short text you hav
 4. The **ordinal page number** is the page's position in the document. The **print page number** is the pagination value assigned to it. They can differ, especially with front matter.
 5. Last element: `Ctrl+End` (Navigate > End), or Go To Page. Step by step: Next Element and Previous Element, or the equivalent Navigate menu commands.
 6. Check the user guide for your release, record your version, and find the equivalent command. Do not rely on a remembered menu path.
-7. Save the BBX, close it, reopen it from the same folder, confirm the text is unchanged, and confirm the three views and Braille Preview still open.
+7. Save the file (BrailleBlaster 3.3 saves a BBZ), close it, reopen it from the same folder, confirm the text is unchanged, and confirm the three views and Braille Preview still open.
 
 ---
 

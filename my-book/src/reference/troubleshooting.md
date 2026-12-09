@@ -20,6 +20,7 @@ Work from the symptom to the most likely cause, and always confirm in the Braill
 | Equation looks like ordinary prose in braille | Math was not flagged | Select it and press `Ctrl+M`. Flagged text turns pink | [7](../lessons/07-math-translation-toggle.md) |
 | Hyphens in compound words came out as minus signs | Too much text flagged as math | Remove the toggle from prose | [7](../lessons/07-math-translation-toggle.md) |
 | Inserted equation is not pink | Math was not flagged after insertion | Check the Print View and flag it | [8](../lessons/08-ascii-math-hub.md) |
+| Spaces typed in ASCII Math do not appear in the braille | In 3.3, spaces only separate symbols | Type a backslash and a space (`\ `) where a space is wanted | [8](../lessons/08-ascii-math-hub.md) |
 | Matrix or system is misaligned | Spaces were used instead of the spatial editor | Rebuild it in the Spatial Math Editor | [9](../lessons/09-spatial-math-editor.md) |
 | LaTeX math is wrong | A package or command was not understood | Convert to HTML first, then re-check | [15](../lessons/15-importing-latex-xml-nimas-epub.md), [17](../lessons/17-what-pandoc-does.md) |
 
@@ -38,6 +39,12 @@ Work from the symptom to the most likely cause, and always confirm in the Braill
 | ------- | ------------ | ---------- | ------ |
 | Braille emerges on the wrong paper layout | Page properties do not match the paper | Set **Settings > Page Properties** before transcribing | [13](../lessons/13-paper-size-and-embossers.md) |
 | Nothing embosses | Power, connection, wrong profile, or wrong default device | Check the device, then the profile | [13](../lessons/13-paper-size-and-embossers.md) |
+| `brailleblaster-cli` is "not found" | The launcher's folder is not on the `PATH` | Use the full path to the launcher, or add its folder to `PATH` | [Command-Line Reference](command-line.md) |
+| An export prints the licence message and converts nothing | BrailleBlaster has never been started normally, so the license is not accepted | Start BrailleBlaster once, accept the license, and run the command again | [13](../lessons/13-paper-size-and-embossers.md) |
+| An export prints `No Braille profile of '...' exists.` | The profile name is misspelled or not in capitals | Use a name from the profile table, for example `UEB` or `UEB-UNCONTRACTED` | [Command-Line Reference](command-line.md) |
+| A command-line export printed nothing and I cannot tell if it worked | A success prints nothing | Check the exit code (`0` is success) and look for the output file | [13](../lessons/13-paper-size-and-embossers.md) |
+| An export overwrote an earlier BRF | Existing output files are replaced without warning | Send outputs to their own folder and use versioned names | [49](../lessons/49-file-management-and-student-privacy.md) |
+| The **Relax Level** list is dimmed | The Braille Standard is not an uncontracted one | Choose **UEB-UNCONTRACTED** or **UEB-UNCONTRACTED-PLUS-NEMETH** | [11](../lessons/11-contraction-relaxer.md) |
 | Output is wrong on an embosser with a listed model | Wrong manufacturer or model selected | Recheck the profile. Try Generic Text Only as a diagnostic, then Advanced options last | [13](../lessons/13-paper-size-and-embossers.md) |
 | Sent the wrong thing to the embosser | **File > Print** sends the Print View to a printer | Use **File > Emboss** (`Ctrl+E`) | [13](../lessons/13-paper-size-and-embossers.md) |
 | Running head collides with the page number | Running head too long for the longest page number | Shorten it | [21](../lessons/21-running-heads-and-page-numbers.md) |

@@ -38,13 +38,13 @@ Each tree is a numbered list of **questions**. Answer the first one, and follow 
 
 ## Tree 1: Which translation control?
 
-1. Is the question about **what this learner has been taught** (their contraction sequence), for the **whole document**? **Yes:** use the **Contraction Relaxer** and choose the last unit taught ([Lesson 11](11-contraction-relaxer.md)). **No:** go to 2.
-2. Is it about **which braille code or grade** the whole document uses? **Yes:** **Settings > Translation Settings** ([Lesson 29](29-ueb-technical-and-numeric-material.md)). **No:** go to 3.
+1. Is the question about **what this learner has been taught** (their contraction sequence), for the **whole document**? **Yes:** use the **Contraction Relaxer** in **Settings > Translation Settings** (with UEB-UNCONTRACTED or UEB-UNCONTRACTED-PLUS-NEMETH selected) and choose the last unit taught ([Lesson 11](11-contraction-relaxer.md)). **No:** go to 2.
+2. Is it about **which braille code or grade** the whole document uses? **Yes:** the **Braille Standard** in **Settings > Translation Settings** ([Lesson 29](29-ueb-technical-and-numeric-material.md)). For fully contracted braille choose **UEB**. **No:** go to 3.
 3. Is the text **mathematics**? **Yes:** the **math toggle**, `Ctrl+M` ([Lesson 7](07-math-translation-toggle.md)). **No:** go to 4.
 4. Must the passage be **exact** (code, a file name, a code string), with no contractions? **Yes:** go to 5. **No:** go to 6.
 5. Do you need the **literal ASCII translation** that BrailleBlaster would not otherwise allow? **Yes:** **Change Translation: Direct** (`Ctrl+D`). **No:** **Change Translation: Uncontracted** (`Ctrl+Shift+T`) ([Lesson 28](28-editing-the-translation.md)).
 6. Is a **word or character** translating **wrongly or not at all**? **Yes:** **Correct Braille Translation** (`Ctrl+T`), saved **locally** unless you are sure ([Lesson 28](28-editing-the-translation.md)). **No:** go to 7.
-7. Do you need to **type braille directly**? **Yes:** **Six Key Mode** (`Alt+X`). **No:** leave the translation alone.
+7. Do you need to **type braille directly**? **Yes:** **Six Key Mode** (`Alt+X`). It also works inside a table entry, through **Translation > Six Key Mode** in the Table Editor ([Lesson 25](25-tables.md)). **No:** leave the translation alone.
 
 ## Tree 2: Which table type?
 

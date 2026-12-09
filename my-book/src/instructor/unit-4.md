@@ -20,18 +20,22 @@ These notes support Lessons 25 to 32. The lessons are independent, so teach them
 - Leaving out the Transcriber's Note when the format changes → Listed, Stairstep, and Linear all need one.
 - Guessing whether a Simple table fits → read **Total Width** and compare it with the cells per line.
 - Using Reformat Table to fix a layout problem → it turns the table into plain text and cannot be undone by the editor.
+- Leaving **Six Key Mode** on (new in the 3.3 Table Editor) → it is one setting shared with the main window, so the next typing in the Print View is braille too. Have learners check **Tools > Six Key Mode** when they close the editor.
+- Typing the print column in Six Key Mode → turn it off for print cells and on only for braille cells.
 
-**Going further.** Custom column widths, one or two cells between columns, guide dots, row headings, Swap Columns and Rows, and Advanced Reformat.
+**Going further.** Custom column widths, one or two cells between columns, guide dots, row headings, Swap Columns and Rows, Advanced Reformat, and typing braille into entries with Six Key Mode (Table E in the practice).
 
 **Practice tiers**
 
 - *Beginner:* Build a three-column Simple table.
 - *Intermediate:* Choose and justify a type for a wide table, with its note.
 - *Advanced:* Restructure a table that does not fit, and explain every change to the reader.
+- *Six Key extension:* Build a letter-and-cell table (Table E) and state which Six Key setting the main window shows afterward.
 
 ### Check for understanding
 
 - Chooses a type and can say why, using the page width.
+- Explains when a cell should be print, Direct, Math, or Six Key braille.
 - Writes the Transcriber's Note for a changed format.
 - Edits only through the Table Editor.
 
@@ -111,7 +115,8 @@ These notes support Lessons 25 to 32. The lessons are independent, so teach them
 
 - Saving a correction **globally** with a real name in it → it is submitted to APH. Practice locally.
 - Using Correct Word for a single character that has no braille → use Define New Character.
-- Expecting Six Key text to be translated → it is not.
+- Expecting Six Key text to be translated → it is not. This is true in the Table Editor too.
+- Looking for a separate Table Editor Six Key setting → it is the same setting as **Tools > Six Key Mode** in the main window.
 - Deleting the wrong entry in View Corrections → read it first.
 
 **Going further.** Entry methods (Six Key or ASCII), editing earlier corrections, and running Spell Check before translation.

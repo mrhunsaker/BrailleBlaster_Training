@@ -375,6 +375,8 @@ These notes support Lessons 33 to 54. The Handbook is **supplemental and indepen
 - Student names in file names.
 - Backups on the same disk.
 - Git for student data.
+- Running a command-line batch on the only copy of a source, or into the same folder as earlier BRFs → `brailleblaster-cli` replaces outputs without warning.
+- Saving the working file as a BBX → 3.3 saves a BBZ.
 
 ### Check for understanding
 

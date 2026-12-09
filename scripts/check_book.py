@@ -98,7 +98,10 @@ for file_path in files:
 
 BAD = [
     r"OpenSCAD", r"3DMake", r"Relaxer[^\n]{0,40}Ctrl\+Shift\+G", r"File → ",
-    r"BBZ\*\* is BrailleBlaster's default", r"Tools > Volume Manager",
+    r"saves a \*\*BBX\*\* file by default",  # 3.3 saves BBZ
+    r"(?:Open|open|Go to|go to|use|Use) \*\*Tools > Contraction Relaxer",  # 3.3: Settings > Translation Settings
+    r"(?<!-)\bbrailleblaster export (?:brf|pef|ebraille)",  # 3.3 launcher is brailleblaster-cli
+    r"Tools > Volume Manager",
     r"Tools > TOC Builder", r"Tools > T-Page",
     r"Contraction Relaxer\*\* and \x60Ctrl\+Shift\+T\x60", r"Relaxer, Ctrl\+Shift\+T",
     r"Help > Search", r"Style Appendix",

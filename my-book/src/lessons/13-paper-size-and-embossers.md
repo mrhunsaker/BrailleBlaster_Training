@@ -15,6 +15,7 @@ By the end of this lesson you will be able to:
 - Set interpoint correctly and explain what it changes.
 - Create and select an embosser profile, and tell **File > Print** from **File > Emboss**.
 - Troubleshoot a bad emboss in a sensible order.
+- Convert a document to a BRF or PEF from the command line with `brailleblaster-cli`, choose a braille profile, and check the exit code.
 
 > [!NOTE]
 > **Handbook:** [Lesson 45](45-page-geometry-and-volume-sizing.md) covers the arithmetic of page geometry and volume sizing, and [Lesson 50](50-embosser-operation-and-maintenance.md) covers operating and maintaining an embosser.
@@ -242,6 +243,65 @@ When embossed output doesn't match expectations, work through the problem in thi
 
 ---
 
+## Going further: exporting from the command line
+
+So far you have made a BRF with **File > Export > Save BRF/PEF**. BrailleBlaster 3.3 can also make a BRF or a PEF **without opening a window**, from a terminal. This is worth learning when you have a folder of files to convert, or when a script does the job. The [Command-Line Reference](../reference/command-line.md) has every command, profile name, and message.
+
+### Use the right launcher
+
+BrailleBlaster installs two launchers. Use **`brailleblaster-cli`** in a terminal. The plain `brailleblaster` launcher starts the desktop program, and on Windows it prints nothing in a Command Prompt or PowerShell window, so you would never see an error message.
+
+### The two export commands
+
+```text
+brailleblaster-cli export brf [--braille-profile <profile>] <input-file> <output-file>
+brailleblaster-cli export pef [--braille-profile <profile>] <input-file> <output-file>
+```
+
+- The **input file** can be any type BrailleBlaster opens: BBZ, DOCX, EPUB, HTML, Markdown, NIMAS XML, and so on. The input is never changed.
+- The **output file** is created, and **an existing file with that name is replaced without warning**.
+- The document is translated and formatted as if you had opened it in BrailleBlaster, using the translation and page settings saved in the document (or your defaults).
+- A **PEF** holds all volumes. Its stored title is the output file name without its extension.
+- `--braille-profile` picks the translation for that one conversion, for example `UEB-UNCONTRACTED`. It does not change the file or your defaults.
+- A success prints **nothing**. A failure prints a message, and the **exit code** is `0` for success, `1` for a file, profile, or license problem, and `2` for a mistyped command.
+
+### Before the first export
+
+1. Start BrailleBlaster normally **once** and accept the license. Until you do, the export commands print a message and convert nothing.
+2. Be logged in to a **desktop**. No window appears, but the commands do not work over a text-only connection.
+3. If you run BrailleBlaster with your own Java, it must be **Java 25 or later**.
+
+> [!WARNING]
+> A command-line export never stops to ask a question. Choose output names with care, keep outputs in their own folder, and never put a student's name in a file name. A PEF also stores its file name as its title.
+
+> [!NOTE]
+> There is no braille profile for a **Contraction Relaxer** level ([Lesson 11](11-contraction-relaxer.md)). The guide does not say whether a command-line export applies a relax level that you set in Translation Settings. Export one relaxed file both ways and compare the results before you trust a batch.
+
+### Practice: command-line export
+
+Work in a folder that has a copy of `word-01-well-structured.docx` from the [sample files](../samples/index.md). Open a terminal in that folder.
+
+1. Run `brailleblaster-cli --version` and record the line it prints.
+2. Run `brailleblaster-cli export brf --help` and find the option that chooses the translation.
+3. Convert the file to a BRF named `test-contracted.brf`, and then to a second BRF named `test-uncontracted.brf` using the `UEB-UNCONTRACTED` profile. Open both in **File > Open** (they open in the Braille Preview) and compare a paragraph.
+4. Run the same command a second time with the same output name. What happens to the first file?
+5. Mistype the profile as `UEB-CONTRACTED`. What message do you get, and what is the exit code?
+6. Write a short loop for your operating system that converts every `.docx` in a folder to a BRF in a separate `03_output` folder and reports any file that fails.
+
+### Answer Key
+
+1. The line shows the release number, the build commit, and the build date, for example `BrailleBlaster 3.2.5 commit: 1a2b3c4 built: 2026-10-01 14:30:00`. Yours will show your own version.
+2. `--braille-profile <profile>`.
+3. `brailleblaster-cli export brf word-01-well-structured.docx test-contracted.brf` and `brailleblaster-cli export brf --braille-profile UEB-UNCONTRACTED word-01-well-structured.docx test-uncontracted.brf`. The uncontracted BRF should be longer, because every contraction is written out.
+4. The first file is **replaced without warning**. That is why scripts need their own output folder and careful names.
+5. `No Braille profile of 'UEB-CONTRACTED' exists.` Nothing is converted, and the exit code is `1`. The correct profile for contracted UEB is `UEB`.
+6. A correct answer checks the exit code after each file. On macOS or Linux: `mkdir -p 03_output; for f in *.docx; do brailleblaster-cli export brf "$f" "03_output/${f%.docx}.brf" || echo "Failed: $f"; done`. In Windows PowerShell: `Get-ChildItem *.docx | ForEach-Object { brailleblaster-cli export brf $_.FullName (Join-Path "03_output" ($_.BaseName + ".brf")); if ($LASTEXITCODE -ne 0) { Write-Warning "Failed: $($_.Name)" } }` (create `03_output` first).
+
+> [!TIP]
+> A command-line BRF is the same as a File > Export BRF for the same document and settings. It does not replace the test emboss. Check the first BRF for cells per line and lines per page, as in the worked demonstration, before you convert a whole folder.
+
+---
+
 ## Key takeaways
 
 - Page setup lives in three related dialogs under **Settings**: Translation Settings, Page Numbers, and Page Properties.
@@ -252,6 +312,7 @@ When embossed output doesn't match expectations, work through the problem in thi
 - Each embosser needs its own profile under **Settings > Embosser Settings**, specifying Name, Device, Manufacturer, and Model.
 - Generic (Text only, Text with margins, or Graphics Embosser) is the correct fallback when a specific model isn't listed or isn't known.
 - Advanced embosser options (available for Generic profiles) control low-level byte-string behavior and should be treated as a last-resort troubleshooting tool, not a routine setting.
+- `brailleblaster-cli export brf` and `export pef` convert a document to a BRF or PEF without opening a window. Use `brailleblaster-cli`, not `brailleblaster`, in a terminal. Output files are replaced without warning, a success prints nothing, and the exit code tells a script whether it worked.
 - When embossed output looks wrong, check the Manufacturer/Model selection first, try Generic Text Only as a diagnostic isolation step second, and only then consider Advanced options.
 
 ---
@@ -301,6 +362,7 @@ Work through each new situation.
 
 ### Other sources used
 
+- BBUG3 (3.3 edition), "Appendix D: Using BrailleBlaster from the Command Line" (the two launchers, `export brf` and `export pef`, braille profiles, results and exit codes).
 - BBUG3, "Setting Up Your Document" (Setting Braille Translation, Setting Page Numbering, Adjusting Page Properties, Margins, and Interpoint); "Printing and Embossing" (Setting Up a Printer, Setting Up an Embosser, Embossing a Document); and Appendix C: Troubleshooting Embosser Issues.
 
 ### Reference Key

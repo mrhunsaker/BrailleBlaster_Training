@@ -43,7 +43,7 @@ Read **The Concept**, then use the **decision table** in the practice. Work with
 
 | Tool | Acts on | Use it when | Shortcut |
 | ---- | ------- | ----------- | -------- |
-| **Six Key Mode** | What you type next | You want to type braille directly, with no translation | `Alt+X` (on and off) |
+| **Six Key Mode** | What you type next, in the Print View or in a table entry | You want to type braille directly, with no translation | `Alt+X` (on and off) |
 | **Change Translation: Uncontracted** | The selected text | A passage must be in grade 1 braille, with no contractions | `Ctrl+Shift+T` |
 | **Change Translation: Direct** | The selected text | You must force the literal ASCII translation, when BrailleBlaster would not otherwise allow it | `Ctrl+D` |
 | **Correct Braille Translation** | A character or a word, for this and future documents | A character, proper noun, or foreign word is translating wrongly or not at all | `Ctrl+T` |
@@ -64,6 +64,8 @@ In Six Key Mode, six keys on the left and right of the home row stand for the si
 | L | 6 |
 
 You press the keys for a cell at the same time. BrailleBlaster does **not** translate what you type this way, so what shows in the Print View also shows in the Braille View. That is the point: you are typing braille, not print.
+
+Six Key Mode also works **inside the Table Editor** (**Translation > Six Key Mode**, or `Alt+X`), so you can type braille into individual table entries. It is the same setting in both places: turning it on or off in the Table Editor changes **Tools > Six Key Mode** in the main window, and the other way round. See [Lesson 25](25-tables.md).
 
 > [!NOTE]
 > If Six Key Mode does not work, the cause is most likely your keyboard. Not all keyboards register several letters pressed at once.
@@ -86,6 +88,7 @@ When BrailleBlaster meets a Unicode character it has no braille for, such as the
 1. Go to **Tools > Six Key Mode**, or press `Alt+X`.
 2. Press the keys for each cell together. For example, F alone is dot 1, and F with D is dots 1-2.
 3. Press `Alt+X` again to return to normal typing.
+4. To type braille in a table, open the Table Editor and use **Translation > Six Key Mode** or `Alt+X` there ([Lesson 25](25-tables.md)).
 
 ### Change a selection's translation
 
@@ -154,7 +157,7 @@ The code is a1b2c3. The Spanish word is ñandú.
 3. After saving locally, the corrected braille should appear for *Siobhan* in the second sentence too, because the correction is stored and used by later translations. If it does not, check that the second occurrence is spelled identically, including capitalization.
 4. **Define New Character**, because the triangle has no braille definition. (Use **Correct Character** only for a character that already translates but wrongly.)
 5. Choose a corrections entry, click **Edit Translation**, change it, and save. Selecting an entry and clicking **Delete Entry** removes it. After deleting, the word and the symbol return to the earlier translation.
-6. (a) **Direct**. (b) **Correct Word**, saved locally unless you have decided to share it. (c) **Uncontracted** on that selection, or the **Contraction Relaxer** if it is a whole document tied to a learner's sequence ([Lesson 11](11-contraction-relaxer.md)). (d) **Define New Character**.
+6. (a) **Direct**. (b) **Correct Word**, saved locally unless you have decided to share it. (c) **Uncontracted** on that selection, or the **Contraction Relaxer** in **Settings > Translation Settings** if it is a whole document tied to a learner's sequence ([Lesson 11](11-contraction-relaxer.md)). (d) **Define New Character**.
 
 > [!NOTE]
 > Never use a student's real name when you practice saving corrections, and never save such a name globally.
@@ -163,7 +166,7 @@ The code is a1b2c3. The Spanish word is ñandú.
 
 ## Key takeaways
 
-- **Six Key Mode** (`Alt+X`) types untranslated braille. **Change Translation** acts on a selection (Uncontracted `Ctrl+Shift+T`, Direct `Ctrl+D`). **Correct Braille Translation** (`Ctrl+T`) changes how BrailleBlaster translates in the future.
+- **Six Key Mode** (`Alt+X`) types untranslated braille, in the Print View and in Table Editor entries (one shared setting). **Change Translation** acts on a selection (Uncontracted `Ctrl+Shift+T`, Direct `Ctrl+D`). **Correct Braille Translation** (`Ctrl+T`) changes how BrailleBlaster translates in the future.
 - An undefined Unicode character shows as its **Unicode name in Transcriber's Notes** in the Braille View, until you define it.
 - **Save Translation Globally submits the correction to APH.** Use **Locally** for anything private.
 - **View Corrections** lets you edit or delete earlier entries.
@@ -182,6 +185,7 @@ The code is a1b2c3. The Spanish word is ñandú.
 
 ### Other sources used
 
+- BBUG3 (3.3 edition), "Automated Features and Tools > Working with Tables": the Six Key Mode option in the Table Editor's Translation menu.
 - BBUG3, "Modifying the Braille Translation": Entering Braille Directly into a Document (Six Key Mode), Changing the Text Translation, and Correcting the Braille Translation.
 - Liblouis, the translation engine.
 

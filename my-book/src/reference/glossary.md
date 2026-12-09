@@ -22,9 +22,13 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 **BANA** is the Braille Authority of North America, which publishes braille transcription standards and guidance, including Braille Formats 2016. **Where used:** Lessons 3–6, 18, 21–27, 29–32, 43.
 
-**BBX** is BrailleBlaster's native XML-based document format and its default save format. **Where used:** Lessons 1, 20, 33, 54; Capstone.
+**brailleblaster-cli** is the BrailleBlaster launcher for use in a terminal. It prints help, version, and error messages in the terminal and runs the `export` command that converts a file to BRF or PEF without opening a window. **Where used:** Lessons 13, 19, 49; Command-Line Reference.
 
-**BBZ** is a zipped NIMAS file set. Saving a NIMAS ZIP produces a BBZ package that keeps the document's related files, including images, together. **Where used:** Lessons 1, 20, 38–39.
+**Braille profile** is the name of a braille translation, such as `UEB` or `UEB-UNCONTRACTED`, that the command-line `--braille-profile` option uses for one conversion. **Where used:** Lesson 13; Command-Line Reference.
+
+**BBX** is BrailleBlaster's older native XML-based document format. BrailleBlaster 3.3 still opens it but saves everything as a BBZ. **Where used:** Lessons 1, 20, 33, 54; Capstone.
+
+**BBZ** is a zipped NIMAS file set, and the default BrailleBlaster save format in 3.3. A BBZ package keeps the document's related files, including images, together. **Where used:** Lessons 1, 20, 38–39.
 
 **Body Text** is the default paragraph style in BrailleBlaster, with a first-line indent and a defined runover margin. Pasted text commonly arrives in this style. **Where used:** Lessons 1, 4–6.
 
@@ -60,7 +64,7 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 **Container style** is a style that groups several elements as one structural unit, such as a list, poetry block, or box. **Where used:** Lessons 4, 6, 18.
 
-**Contraction Relaxer** is a BrailleBlaster tool for selectively reducing contractions in a document, commonly for instructional or reader-specific purposes. **Where used:** Lesson 11; Lab 7.
+**Contraction Relaxer** is a group on the **Settings > Translation Settings** tab (BrailleBlaster 3.3) that adds UEB contractions back to uncontracted UEB, one teaching unit at a time, commonly for instructional or reader-specific purposes. It is available only with the UEB-UNCONTRACTED and UEB-UNCONTRACTED-PLUS-NEMETH standards, and its **Relax Level** is a BrailleBlaster setting and is not saved in the document. **Where used:** Lesson 11; Lab 7.
 
 **Conversion** is the transformation of a source document from one file format or structural representation to another. Conversion does not guarantee that layout, semantics, or braille output are correct. **Where used:** Lessons 14–20, 33–42; Labs 1–4; Capstone.
 
@@ -258,7 +262,7 @@ This glossary covers terminology used across the 54-lesson course, its integrate
 
 **Simple table** is a conventional braille table with rows and columns, used when the table fits the braille page. **Where used:** Lessons 25, 52.
 
-**Six Key Mode** lets a transcriber enter braille directly by pressing combinations of the six braille keys; the entered cells are not translated from print text. **Where used:** Lesson 28.
+**Six Key Mode** lets a transcriber enter braille directly by pressing combinations of the six braille keys (F, D, S, J, K, L); the entered cells are not translated from print text. In BrailleBlaster 3.3 it also works in Table Editor entries, as one setting shared with the main window (`Alt+X`). **Where used:** Lessons 25 and 28.
 
 **Skip Number Lines** is a BrailleBlaster page-control feature that skips designated lines, such as running heads and guide words, when applying line numbering. **Where used:** Lessons 26, 30–31.
 

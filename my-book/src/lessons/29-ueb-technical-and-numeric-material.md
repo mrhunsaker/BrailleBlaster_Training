@@ -41,15 +41,17 @@ This lesson is more about **choosing and setting up** than about braille-code ru
 
 ### Codes BrailleBlaster can translate with
 
-Go to **Settings > Translation Settings**. The default is **UEB**. The other options listed in the guide are:
+Go to **Settings > Translation Settings**. The default **Braille Standard** is **UEB**. The 3.3 list has these choices:
 
-- **UEB Uncontracted**
-- **UEB with Nemeth** (contracted and uncontracted)
-- **EBAE** (English Braille, American Edition; contracted and uncontracted)
-- **Spanish US**
-- **Cherokee Plus Nemeth**
+- **UEB**
+- **UEB-UNCONTRACTED**
+- **UEB-PLUS-NEMETH**
+- **UEB-UNCONTRACTED-PLUS-NEMETH**
+- **SPANISH-US** and **SPANISH-US-CONTRACTED**
+- **CHEROKEE-PLUS-NEMETH**
+- **EBAE** and **EBAE-UNCONTRACTED**, marked **(Legacy)** because they are older translations (English Braille, American Edition)
 
-The same tab lets you choose your **default math translation table**.
+The same tab lets you choose your **default math translation table**. It also holds the **Contraction Relaxer** group, which adds contractions back to uncontracted UEB a few units at a time and is available only with **UEB-UNCONTRACTED** or **UEB-UNCONTRACTED-PLUS-NEMETH** ([Lesson 11](11-contraction-relaxer.md)). When you choose a Nemeth standard for a learner who is also being taught contractions, choose the uncontracted-plus-Nemeth standard so the Relaxer stays available.
 
 > [!NOTE]
 > Choosing a code sets the *default*. You can still change the translation of individual selections ([Lesson 28](28-editing-the-translation.md)), but changing the whole document's code is a decision to make once, at the start. Click **OK** to apply it to this document, or **Make Default** to apply it to future documents too.

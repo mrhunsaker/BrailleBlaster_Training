@@ -15,6 +15,7 @@ By the end of this lesson you will be able to:
 - Explain what the Auto, Simple, Listed, Stairstep, and Linear table types do.
 - Use Simple Table Options to control the cells between columns, guide dots, row headings, and column widths.
 - Write the Transcriber's Note that explains a changed table format.
+- Type braille directly into table entries with **Six Key Mode**, and explain why those entries are not translated.
 - Edit a table only through the Table Editor, and reformat or delete a table.
 - Decide whether a print table can stay a table in braille or must be restructured.
 
@@ -37,7 +38,7 @@ Tables are everywhere in textbooks, and they are among the hardest things to tra
 Read **The Concept**, then follow **Step by step**. Work through the practice tables in order, keeping the Table Editor open and the Braille View visible, and check yourself against the **Answer Key**.
 
 > [!NOTE]
-> This lesson follows the BrailleBlaster 3.x User Guide. Menu names can change between releases. If **Insert > Table** is not where you expect it, use the **BrailleBlaster User Guide** (**Help > BrailleBlaster User Guide**, or `F1`).
+> This lesson follows the BrailleBlaster 3.x User Guide and has been updated for **BrailleBlaster 3.3**, in which the Table Editor gained **Six Key Mode** (see [Type braille into a table](#type-braille-into-a-table-with-six-key-mode)). Menu names can change between releases. If **Insert > Table** is not where you expect it, use the **BrailleBlaster User Guide** (**Help > BrailleBlaster User Guide**, or `F1`).
 
 ---
 
@@ -69,9 +70,25 @@ There is no single rule, and *Braille Formats 2016* is the authority. These ques
 3. **Is the table nested or hierarchical?** A Stairstep format can show levels.
 4. **Can it be shortened without losing meaning?** Sometimes a wide table has an empty or decorative column. Do not drop content without a note.
 
+### An entry can be print, math, or braille
+
+Every cell in a table is translated according to how you entered it. BrailleBlaster 3.3 gives the Table Editor four translation controls, and you can mix them in one table:
+
+| The cell holds | Use this | What BrailleBlaster does | Shortcut in the Table Editor |
+| -------------- | -------- | ------------------------ | ---------------------------- |
+| Ordinary print text | Nothing special | Translates it with your document's braille standard | None needed |
+| Print text that must have no contractions | **Translation > Uncontracted** | Translates it with your standard, but without contractions | `Ctrl+Shift+T` |
+| Braille already written as ASCII characters | **Translation > Direct** | Uses the literal ASCII braille as typed | `Ctrl+D` |
+| An arithmetic or algebra expression | **Translation > Math** | Translates it as linear math with ASCII Math | `Ctrl+M` |
+| Braille you want to type cell by cell | **Translation > Six Key Mode** | Puts the keys you press into the cell as braille, with no translation | `Alt+X` |
+
+Ordinary, Uncontracted, and Math cells are **translated** from what you type. Direct and Six Key cells are **braille you supply**: with Direct you type the ASCII characters for the braille, and with **Six Key Mode** you press the dot keys yourself, so there is no print to translate. Use Six Key Mode when the table is *about* braille, for example a table that pairs print letters with braille cells, or when you must place an exact cell that the translator would not produce.
+
 ### Edits happen in the Table Editor
 
 Text inside a table **cannot be edited in the Print View**, even to fix a typo. To change it, place the cursor inside the table and reopen the Table Editor. If the cursor is not on a table, BrailleBlaster shows the message "Cursor is not on table."
+
+Because a table is one block, **Next Element** (`Ctrl+Down`) and **Previous Element** (`Ctrl+Up`) move past the whole table in a single step. They do not stop in each cell.
 
 ---
 
@@ -93,6 +110,31 @@ The shortcuts for emphasis and for changing the translation are the same in the 
 - **Emphasis.** Select text in the table and choose a typeform. To apply a typeform to every entry, use **Tools > Add Emphasis to All**. To remove it all, use **Tools > Remove All Emphasis**.
 - **Translation.** Select text and choose **Direct**, **Uncontracted**, or **Math**. **Direct** is for pre-translated ASCII braille. **Uncontracted** removes contractions while keeping your translation table. **Math** creates linear math with ASCII Math. If the whole table is mathematics, use **Tools > Add Math Translation to All**.
 - **Swap.** **Tools > Swap Columns and Rows** can improve fit.
+- **Six Key Mode.** **Translation > Six Key Mode** (`Alt+X`) lets you type braille into the entries with the keys F, D, S, J, K, and L. See the next section.
+
+The Table Editor has three menus on its toolbar. **Tools** holds Swap Columns and Rows, Add Emphasis to All, Add Math Translation to All, and Remove All Emphasis. **Emphasis** lists the typeforms. **Translation** lists Direct, Uncontracted, Math, and Six Key Mode.
+
+### Type braille into a table with Six Key Mode
+
+Use this when a cell must hold braille that you type yourself.
+
+1. Place the cursor in the cell where the braille should go.
+2. Turn Six Key Mode on with **Translation > Six Key Mode** or `Alt+X`.
+3. Press the keys for each cell together. The six keys stand for the six dots:
+
+   | Key | F | D | S | J | K | L |
+   | --- | - | - | - | - | - | - |
+   | Dot | 1 | 2 | 3 | 4 | 5 | 6 |
+
+   For example, F alone is dot 1 (the letter *a*), F with D is dots 1-2 (*b*), and F with J is dots 1-4 (*c*).
+4. Turn Six Key Mode off with `Alt+X` (or the same menu item) before you type ordinary print in the next cell.
+5. Select **Save**, then read the Braille View.
+
+> [!IMPORTANT]
+> Six Key Mode in the Table Editor is **the same setting** as **Tools > Six Key Mode** in the main window. Turning it on or off in one place changes both. If you leave the Table Editor with Six Key Mode still on, the next thing you type in the Print View will also be braille. Check the state before you type ordinary text.
+
+> [!NOTE]
+> As in the main window, what you type in Six Key Mode is braille and not print, so BrailleBlaster does not translate it. Check the Braille View to confirm that each cell came out as you pressed it. If Six Key Mode does not work, the cause is most likely your keyboard, because not every keyboard registers several letters pressed at once. See [Lesson 28](28-editing-the-translation.md) for the full explanation.
 
 ### Choose a type
 
@@ -137,6 +179,7 @@ Edit the default wording if your document needs it, then click **OK**.
 5. Save, and read the Braille View again. How does each row read now?
 6. Switch to **Simple**, open **Simple Table Options**, and change **Cells between columns** from 2 to 1. Watch **Total Width** change.
 7. Save. Try to type a word in the table from the Print View. The text should not accept edits there, because table text can only be changed in the Table Editor.
+8. Reopen the Table Editor and add a fourth row. In its first cell type the word *Cab*. In the second cell, turn on **Translation > Six Key Mode** and press F and J together (dots 1-4, the letter *c*), then F alone (*a*), then F and D together (*b*). Turn Six Key Mode off with `Alt+X`. Save, and compare the Braille View with the cells you pressed. Then close the Table Editor and open the **Tools** menu in the main window. Is **Six Key Mode** on or off? It is the same setting in both places, so put it back the way you want it before you continue.
 
 ---
 
@@ -152,6 +195,7 @@ Work through these four tables. Each starts in the Table Editor.
 | **B** | A wide table: six columns (*Planet*, *Diameter in kilometers*, *Distance from the Sun in millions of kilometers*, *Orbital period in days*, *Moons*, *Main gases in the atmosphere*) and four rows of data |
 | **C** | A table whose entries are all arithmetic expressions |
 | **D** | A table with a column of empty cells and one decorative column that holds only a small picture |
+| **E** | A two-column table for a braille lesson: the first column holds the print letters *a*, *b*, and *c*, and the second column must show the braille cell for each letter |
 
 ### Data
 
@@ -176,6 +220,12 @@ Expression | Value
 9 - 2 | 7
 6 x 2 | 12
 8 / 4 | 2
+
+Table E
+Print letter | Braille cell
+a | (type dot 1)
+b | (type dots 1-2)
+c | (type dots 1-4)
 ```
 
 ### Tasks
@@ -186,6 +236,7 @@ Expression | Value
 4. **Table D.** Describe in one sentence what you would do about the empty column and the decorative picture column, and what you would put in a Transcriber's Note.
 5. Put the cursor *outside* any table and try to open the Table Editor for editing. Record the message.
 6. Use **Actions > Reformat Table** on Table A. What does the result look like, and what warning came first?
+7. **Table E.** Build it with 4 rows and 2 columns, with the headings in row 1. Type the print letters normally. For each second-column entry, turn on **Translation > Six Key Mode**, press the keys for the cell, and turn it off. Record the keys you pressed for each letter. Save, and compare the Braille View with the cells you intended. Last, close the Table Editor and check whether **Tools > Six Key Mode** in the main window is on or off.
 
 ### Answer Key
 
@@ -195,6 +246,7 @@ Expression | Value
 4. A defensible answer says: do not leave an empty column unexplained. Either keep the column and the empty cells, or drop the column and say so in a note. Describe the picture's content if it is informative, or omit it with a note if it is purely decorative. A Transcriber's Note should record any change from the print.
 5. BrailleBlaster shows the message **"Cursor is not on table."**
 6. A warning appears first, saying that reformatting converts the table formatting to plain text and asking whether you are sure. The result is ordinary text in the style you chose. The table structure is gone, so use this only when you have decided against a table.
+7. **a** is dot 1, so press **F**. **b** is dots 1-2, so press **F and D** together. **c** is dots 1-4, so press **F and J** together. Typed in Six Key Mode, the three cells appear in the Braille View exactly as pressed, with no translation. Because the Table Editor and the main window share one Six Key setting, **Tools > Six Key Mode** shows whatever state you left it in. If it is still on, turn it off with `Alt+X` before typing print. A common mistake is leaving Six Key Mode on while typing the first column, which turns the print letters into braille cells. Turn it off for column 1 and on only for column 2.
 
 > [!TIP]
 > Whenever you change a table's format, ask: "Would the reader know the print was a table, and how to read this?" If not, expand the Transcriber's Note.
@@ -207,6 +259,7 @@ Expression | Value
 - Table types are **Auto, Simple, Listed, Stairstep, and Linear**. Listed, Stairstep, and Linear change the print format and need a Transcriber's Note.
 - **Total Width** in the Simple Table Options tells you whether a Simple table fits the page.
 - Text in a table can only be edited in the Table Editor. The Print View will not let you.
+- **Six Key Mode** (`Alt+X`, or **Translation > Six Key Mode** in the Table Editor) types braille directly into entries. It is not translated, and it is the same setting as **Tools > Six Key Mode** in the main window, so check its state when you leave the Table Editor.
 - **Reformat Table** turns a table into plain text. **Delete Table** removes it.
 
 ---
@@ -225,7 +278,9 @@ Expression | Value
 
 ### Other sources used
 
-- BBUG3, "Automated Features and Tools > Working with Tables": Inserting/Creating an Unformatted Table, Creating Formatted Tables (Simple, Listed, Stairstep, Linear), Editing Tables, and Reformatting Tables.
+- BBUG3 (3.3 edition), "Automated Features and Tools > Working with Tables": Inserting/Creating an Unformatted Table (including the Tools, Emphasis, and Translation menus and Six Key Mode), Creating Formatted Tables (Simple, Listed, Stairstep, Linear), Editing Tables, and Reformatting Tables.
+- BBUG3 (3.3 edition), "Modifying the Braille Translation > Entering Braille Directly into a Document": the F, D, S, J, K, and L keys and the Alt+X toggle that the Table Editor shares.
+- BBUG3 (3.3 edition), "Navigating Files > Navigating Through Text Elements": a table counts as one element.
 
 ### Reference Key
 

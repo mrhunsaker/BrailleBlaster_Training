@@ -21,7 +21,7 @@ By the end of this lesson you will be able to:
 
 ## Why this matters
 
-Braille production produces a lot of files for one job: the source, a working copy, the BBX, one or more BRFs, notes, and images. Within a month, nobody can tell which is current. A crash takes the afternoon's work. Worse, a file name carries a student's full name into an email, or a log is sent to a support service with a school's folder paths in it.
+Braille production produces a lot of files for one job: the source, a working copy, the saved BrailleBlaster file (a BBZ in 3.3), one or more BRFs, notes, and images. Within a month, nobody can tell which is current. A crash takes the afternoon's work. Worse, a file name carries a student's full name into an email, or a log is sent to a support service with a school's folder paths in it.
 
 Good file habits prevent the first two problems, and good privacy habits prevent the third. Both are cheap to build and expensive to skip.
 
@@ -48,7 +48,7 @@ Keep the stages of a job apart, so that a source is never overwritten by your ed
 ```text
 2026-11-12_S4471_Energy-and-Motion/
   01_source/        the files exactly as received. Never edited
-  02_working/       your BBX and any converted copies
+  02_working/       your BBZ and any converted copies
   03_output/        the BRF or PEF for each volume, ready to emboss
   04_notes/         the ticket, the production log, the error log, questions
   05_archive/       older versions, kept until the job is closed
@@ -62,7 +62,7 @@ A good name says **when**, **for whom** (by ID), **what**, and **which version**
 
 | Pattern | Example |
 | ------- | ------- |
-| `YYYY-MM-DD_StudentID_Title_vN.ext` | `2026-11-12_S4471_Energy-and-Motion_v3.bbx` |
+| `YYYY-MM-DD_StudentID_Title_vN.ext` | `2026-11-12_S4471_Energy-and-Motion_v3.bbz` |
 | BRF per volume | `2026-11-12_S4471_Energy-and-Motion_vol1.brf` |
 
 - **Increase the version number** when you make a significant change. Do not name anything *final*, *final2*, or *newest*.
@@ -82,9 +82,9 @@ A backup you have **never restored** is a hope. Once a term, open a backup file 
 **Check that a copy is intact** with a checksum, a short fingerprint of the file's contents:
 
 ```bash
-sha256sum file.bbx                 # Linux
-shasum -a 256 file.bbx             # macOS
-Get-FileHash file.bbx -Algorithm SHA256   # Windows PowerShell
+sha256sum file.bbz                 # Linux
+shasum -a 256 file.bbz             # macOS
+Get-FileHash file.bbz -Algorithm SHA256   # Windows PowerShell
 ```
 
 Two copies with the same checksum are identical.
@@ -166,6 +166,17 @@ APH's privacy policy, which ships with the program, says that if you press the *
 4. **Back up** at the end of each session, and verify with a checksum.
 5. Keep **no names** in file names, logs, or notes.
 
+### Convert a batch from the command line safely
+
+BrailleBlaster 3.3's `brailleblaster-cli export brf` and `export pef` commands ([Lesson 13](13-paper-size-and-embossers.md), [Command-Line Reference](../reference/command-line.md)) can convert a whole folder, but they never ask before replacing a file. Protect the job with these habits:
+
+1. **Convert copies.** Point the command at files in `02_working`, never at the only copy of a source.
+2. **Send output to `03_output`** and use the versioned names from this lesson, so a repeated command cannot replace a good BRF with a bad one.
+3. **Test one file first.** Check its BRF, then run the folder.
+4. **Check the exit code** after every file, and write failures to a log. A success prints nothing, so a missing check hides problems.
+5. **Keep student names out of the names and the log.** A PEF stores its file name, without the extension, as its title.
+6. **Keep the log with the job**, and delete it under the same retention rule as the other job files.
+
 ### Close a job safely
 
 1. Confirm **delivery**.
@@ -186,7 +197,7 @@ Desktop/
   Maria Gonzalez IEP notes.docx
   science chapter FINAL.docx
   science chapter FINAL2.docx
-  science chapter FINAL2 (copy).bbx
+  science chapter FINAL2 (copy).bbz
   chapter4.brf
   email to Mrs Chen about Jason.txt
   BB log sent to support.txt
@@ -207,13 +218,13 @@ Desktop/
 1. The problems:
    1. A **student's full name** in a file name (*Maria Gonzalez IEP notes*), and **IEP notes**, which are sensitive records, on a desktop.
    2. **`FINAL`, `FINAL2`, and `(copy)`**: nothing says which is current.
-   3. **A `.docx` and a `.bbx` mixed together** with no folder structure.
+   3. **A `.docx` and a `.bbz` mixed together** with no folder structure.
    4. A **BRF with no date, student ID, or version** (`chapter4.brf`).
    5. **A text file named for a teacher and a student** (*Mrs Chen about Jason*), which looks like student information in a loose file.
    6. **A log "sent to support"** that may carry file paths and names.
    7. **A backup on the same disk**, which is not a backup.
    8. **Everything on the desktop**, with no stages, no archive, and no retention plan.
-2. Example names: `2026-11-12_S4471_Energy-and-Motion_v1.docx` (the source, in `01_source`), `2026-11-12_S4471_Energy-and-Motion_v2.bbx` (the working file), and `2026-11-12_S4471_Energy-and-Motion_vol1.brf` (the output). Any consistent version scheme is acceptable.
+2. Example names: `2026-11-12_S4471_Energy-and-Motion_v1.docx` (the source, in `01_source`), `2026-11-12_S4471_Energy-and-Motion_v2.bbz` (the working file), and `2026-11-12_S4471_Energy-and-Motion_vol1.brf` (the output). Any consistent version scheme is acceptable.
 3. If the disk fails or is stolen, the original and the backup are **lost together**. A backup needs a **different** storage device, and one copy elsewhere.
 4. **Read it first.** Look for **file paths, names, and text** that identify a student or a school, and remove or redact them, or ask the administrator. Send only what support needs.
 5. **Ask the teacher** whether the student's name needs to appear, and **replace it with an ID** in the file name for your own files. Reply on the approved channel, and keep the original only as policy allows.
@@ -225,6 +236,7 @@ Desktop/
 
 - Separate the stages: **source, working, output, notes, archive**. Never edit the source.
 - Name files `YYYY-MM-DD_StudentID_Title_vN.ext`. **No student names**, and no *final2*.
+- A command-line export replaces existing output files without warning. Convert copies, write to `03_output`, test one file, and check exit codes.
 - Follow **3-2-1**, verify with a **checksum**, and **test a restore**. Use **File > Recent Auto Saves** after a crash.
 - **Git** suits text sources in a **private** repository, and never public student data.
 - **Handle everything about a student as confidential.** Check logs and error reports first, and use **Help > Privacy settings** with your administrator's agreement.

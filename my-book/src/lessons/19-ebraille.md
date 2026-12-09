@@ -71,13 +71,22 @@ BrailleBlaster 3.x includes an eBraille exporter. It converts the document's str
 
 **From the menus.** Press `Ctrl+Shift+` ` (the backtick key) in the Print View to show the hidden **Debug** menu. The debug mode then adds **File > Export > Export to eBraille**. Choose it, pick a file name, and BrailleBlaster writes a file with the extension `.ebrl`.
 
-**From the command line.** BrailleBlaster can convert a file without opening the program window. Run the program with the `export` command:
+**From the command line.** In BrailleBlaster 3.3 the command-line launcher is **`brailleblaster-cli`**. It converts a file without opening a window, and it is useful for converting many files at once. The 3.3 User Guide documents two export formats, `brf` and `pef`:
 
-```bash
-brailleblaster export ebraille <input-file> <output-file>
+```text
+brailleblaster-cli export brf <input-file> <output-file>
+brailleblaster-cli export pef <input-file> <output-file>
 ```
 
-The same `export` command also creates `brf` and `pef` files, and accepts `--braille-profile <profile>` to choose the braille settings. The command line is useful for converting many files at once. The name of the program on your computer depends on how it was installed.
+Both accept `--braille-profile <profile>` to choose the translation for one conversion. See [Lesson 13](13-paper-size-and-embossers.md) and the [Command-Line Reference](../reference/command-line.md) for the details, including exit codes.
+
+The guide does **not** list an eBraille format. Earlier versions of this lesson showed an `export ebraille` command run through the plain `brailleblaster` launcher, taken from the program source. The launcher name has since changed. Treat that command as **unverified for 3.3**. To find out, run:
+
+```text
+brailleblaster-cli export --help
+```
+
+That command lists the export formats your build offers. If it lists `ebraille`, the form is `brailleblaster-cli export ebraille <input-file> <output-file>`. If it does not, use the menu route above.
 
 **What the package contains.** As the exporter is written today, the `.ebrl` file is a zip container holding:
 
@@ -153,7 +162,7 @@ If you can obtain a sample `.ebrl` file (see the DAISY eBraille page in the sour
 - eBraille is a DAISY Consortium standard (version 1.0, August 2025) for digital, reflowable braille reading, built on an EPUB 3-compatible file set and packaged as `.ebrl`.
 - A BRF assumes one fixed page size. eBraille content reflows to fit whatever braille display it is opened on.
 - Its core idea, applying structural tags to braille content, mirrors how BrailleBlaster already reads structural tags from NIMAS files, just in the opposite direction.
-- BrailleBlaster 3.x has an experimental eBraille exporter (**File > Export > Export to eBraille** in debug mode, or `brailleblaster export ebraille` on the command line). Inspect its output before you rely on it.
+- BrailleBlaster 3.x has an experimental eBraille exporter (**File > Export > Export to eBraille** in debug mode, or `brailleblaster-cli export ebraille` where `brailleblaster-cli export --help` lists it). Inspect its output before you rely on it.
 - eBraille supplements BRF and physical embossing. It does not replace them.
 
 ---
@@ -170,6 +179,7 @@ The [legacy eBraille export note](../BrailleBlaster/Ebraille_Export.md) is retai
 
 ### Other sources used
 
+- BBUG3 (3.3 edition), "Appendix D: Using BrailleBlaster from the Command Line": the `brailleblaster-cli` launcher and the `brf` and `pef` export formats. The guide does not list an eBraille format.
 - DAISY Consortium, eBraille 1.0: EPUB 3 compatibility and the .ebrl extension.
 - DAISY eBraille overview: release timing and the reflow description.
 - APH, Meet eBraille: the development partnership.

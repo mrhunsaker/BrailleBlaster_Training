@@ -50,6 +50,9 @@ Simple math — a single fraction, one exponent, one variable — is fast to typ
    - If you're revising a previously entered equation, choose **Replace Current Math** instead, and use the **Previous Math** / **Next Math** buttons to step through every math element already in the document.
 6. Back in the Print View, confirm the inserted equation is highlighted bright pink — the same visual cue used for any math-flagged text.
 
+> [!NOTE]
+> **Spaces in ASCII Math (BrailleBlaster 3.3).** Spaces in ASCII Math now only separate symbols, so `x + y` and `x+y` give the same braille, and the spaces in the practice equations below do not appear in the braille. When you want a space in the braille, type a backslash followed by a space (`\ `). Earlier versions handled spaces the opposite way, so check any older notes that rely on them.
+
 ---
 
 ## Practice Equations

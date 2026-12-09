@@ -60,6 +60,7 @@ These are the statements about keyboard use and accessibility that were found in
 | Help | `Alt+H` | | |
 
 - **A full shortcut list** is on the [Shortcuts page](../reference/shortcuts.md), taken from Appendix B of the guide. It includes the context menu (`Shift+F10`), moving between elements (`Ctrl+Up` and `Ctrl+Down`), going to a page (`Ctrl+G`), the Braille Preview (`Alt+Home`), and the User Guide (`F1`).
+- **The command-line launcher, `brailleblaster-cli`, writes its help, version, and error messages to the terminal,** and a successful `export brf` or `export pef` prints nothing and sets exit code `0` ([Command-Line Reference](../reference/command-line.md)). That makes it a possible way to produce a BRF with less window navigation. The guide does not say how any screen reader handles it, and the commands still need a desktop session and a license accepted in a normal start, so **test it** and do not assume it.
 - **BrailleBlaster is built with the SWT toolkit**, as the program source shows. This toolkit draws the operating system's own windows and controls. What that means for any particular screen reader should be **tested**, not assumed.
 
 ### Screen reader support named in the guide

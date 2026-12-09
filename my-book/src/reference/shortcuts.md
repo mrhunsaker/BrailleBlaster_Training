@@ -27,7 +27,8 @@ Shortcuts follow **Appendix B** of the BrailleBlaster 3.x User Guide, with the l
 | `Ctrl+Z` / `Ctrl+Y` | Undo / redo |
 | `Ctrl+X`, `Ctrl+C`, `Ctrl+V` | Cut, copy, paste |
 | `Ctrl+F` | Open Find and Replace ([Lesson 12](../lessons/12-find-and-replace.md)) |
-| `F3` | Repeat the last search |
+| `F3` / `Shift+F3` | Find the next / previous instance of the last search |
+| `F6` / `Shift+F6` | Go to the next / previous open document (BrailleBlaster 3.3 can have up to 10 open) |
 | `F7` | Spell check |
 | `Shift+Enter` | Insert a line break |
 | `Ctrl+Enter` | Insert a page break |
@@ -43,10 +44,10 @@ Shortcuts follow **Appendix B** of the BrailleBlaster 3.x User Guide, with the l
 | `Ctrl+Shift+T` | **Change Translation: Uncontracted**, for the selected text ([Lesson 11](../lessons/11-contraction-relaxer.md)) |
 | `Ctrl+D` | **Change Translation: Direct**, for the selected text |
 | `Ctrl+T` | Correct Braille Translation ([Lesson 28](../lessons/28-editing-the-translation.md)) |
-| `Alt+X` | Six Key Mode on and off |
+| `Alt+X` | Six Key Mode on and off. It works in the Print View and in the Table Editor, and it is one shared setting ([Lesson 25](../lessons/25-tables.md)) |
 | `Ctrl+Shift+` ` | Show or hide the **Debug** menu |
 
-The **Contraction Relaxer** has no shortcut.
+The **Contraction Relaxer** has no shortcut. In BrailleBlaster 3.3 it is in **Settings > Translation Settings**. In the Table Editor, the shortcuts for emphasis and translation (`Ctrl+Shift+T`, `Ctrl+D`, `Ctrl+M`, `Alt+X`) are the same as in the Print View.
 
 ## Navigation
 
@@ -94,7 +95,7 @@ A **loadout** (see [Lesson 4](../lessons/04-layout-styles.md)) is a set of style
 | `Ctrl+Shift+C` | Caption |
 | `Ctrl+Shift+N` | Notes |
 | `Ctrl+Shift+U` | Numeric |
-| `Ctrl+Shift+M` | Miscellaneous |
+| `Ctrl+Shift+0` | Miscellaneous (the 3.3 User Guide lists `0`. Earlier editions of this page listed `M`, so verify on your build) |
 | `Alt+1` to `Alt+8` | Apply the style level for the current loadout |
 
 ## Where tools live
@@ -109,15 +110,17 @@ A **loadout** (see [Lesson 4](../lessons/04-layout-styles.md)) is a set of style
 | Nemeth Block / Inline | **Math > Nemeth Block**, **Nemeth Inline** | [7](../lessons/07-math-translation-toggle.md) |
 | ASCII Math Hub | **Math > ASCII Math Hub** | [8](../lessons/08-ascii-math-hub.md) |
 | Spatial Math Editor | **Math > Spatial Math Editor** | [9](../lessons/09-spatial-math-editor.md) |
-| Contraction Relaxer | **Tools > Contraction Relaxer** | [11](../lessons/11-contraction-relaxer.md) |
+| Contraction Relaxer | **Settings > Translation Settings > Contraction Relaxer** (needs UEB-UNCONTRACTED or UEB-UNCONTRACTED-PLUS-NEMETH) | [11](../lessons/11-contraction-relaxer.md) |
 | Change translation | **Tools > Change Translation** | [11](../lessons/11-contraction-relaxer.md) |
 | Find and Replace | **Edit > Find and Replace** | [12](../lessons/12-find-and-replace.md) |
 | Page properties | **Settings > Page Properties** | [13](../lessons/13-paper-size-and-embossers.md) |
 | Embosser settings | **Settings > Embosser Settings** | [13](../lessons/13-paper-size-and-embossers.md) |
 | Save a BRF or PEF | **File > Export > Save BRF/PEF** | [13](../lessons/13-paper-size-and-embossers.md) |
+| Convert files without opening a window | `brailleblaster-cli export brf` or `export pef` in a terminal | [Command-Line Reference](command-line.md) |
 | Go to a page | **Navigate > Go To Page** | [1](../lessons/01-navigating-the-interface.md) |
 | Braille Preview | **File > Braille Preview** | [1](../lessons/01-navigating-the-interface.md) |
-| Translation code and grade | **Settings > Translation Settings** | [7](../lessons/07-math-translation-toggle.md) |
+| Translation code and grade | **Settings > Translation Settings > Braille Standard** | [7](../lessons/07-math-translation-toggle.md), [29](../lessons/29-ueb-technical-and-numeric-material.md) |
+| Type braille into a table cell | **Table Editor > Translation > Six Key Mode** (`Alt+X`) | [25](../lessons/25-tables.md) |
 | Volume breaks | **Volume Manager > Insert** (Debug menu in 3.x) | [23](../lessons/23-toc-and-volumes.md) |
 | Table of Contents | **TOC Builder** (Debug menu in 3.x) | [23](../lessons/23-toc-and-volumes.md) |
 | T-pages | **T-Page Generator** (Debug menu in 3.x) | [24](../lessons/24-t-page-generator.md) |

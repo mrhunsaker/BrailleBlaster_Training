@@ -87,8 +87,9 @@ For choosing between the Relaxer, Change Translation, and the math toggle ([Lab 
 
 | Item | Choice |
 | ---- | ------ |
-| Translation code and grade (Settings > Translation Settings) | |
-| Contraction Relaxer unit (the last unit the learner has been taught), or "none" | |
+| Braille Standard (Settings > Translation Settings). The Relaxer needs UEB-UNCONTRACTED or UEB-UNCONTRACTED-PLUS-NEMETH | |
+| Relax Level in the Contraction Relaxer group (the last unit the learner has been taught), or "none" | |
+| Reset to the agency default after this job? (The relax level is a BrailleBlaster setting, not part of the file) | [ ] |
 | Why this unit, and who decided | |
 
 **Passage-level decisions**
@@ -98,7 +99,7 @@ For choosing between the Relaxer, Change Translation, and the math toggle ([Lab 
 |          |         |                                                     |        | [ ]                      | [ ]              |
 |          |         |                                                     |        | [ ]                      | [ ]              |
 
-**Two questions, in order:** (1) Is this about what the learner has been taught? If so, set the Relaxer once for the document. (2) Would contractions change the meaning or make this impossible to read exactly? If so, use Change Translation on that passage.
+**Two questions, in order:** (1) Is this about what the learner has been taught? If so, set the Relaxer in Translation Settings once for the document. (2) Would contractions change the meaning or make this impossible to read exactly? If so, use Change Translation on that passage.
 
 **Sample note wording:** *Computer code is shown uncontracted so that every character can be read exactly.*
 

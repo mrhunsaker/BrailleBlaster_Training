@@ -5,6 +5,8 @@ BrailleBlaster opens many formats directly, including `.tex` (LaTeX), `.md`, `.o
 You will only need Pandoc yourself when you want a **fallback**: a file BrailleBlaster does not open cleanly, converted to something it does. This page is a short cookbook for that situation.
 
 > [!NOTE]
+> To turn a finished document into a BRF or PEF without opening a window, see the [Command-Line Reference](command-line.md). Pandoc is only for the import side.
+
 > Pandoc converts *document structure* between formats. It does not apply braille formatting rules, and it does not convert anything *to* BrailleBlaster. You always finish in BrailleBlaster.
 
 ## BrailleBlaster bundles its own Pandoc

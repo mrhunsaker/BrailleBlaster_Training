@@ -216,6 +216,7 @@ Provide learners a one-page excerpt combining a boxed sidebar, a short two-chara
 - Believing eBraille replaces BRF → it supplements it.
 - Overstating tool support → check the installed version.
 - Editing an eBraille package by hand → inspect, do not edit.
+- Typing an old `export ebraille` command with the plain `brailleblaster` launcher → the 3.3 launcher is `brailleblaster-cli`, and the guide lists only `brf` and `pef`. Have learners run `brailleblaster-cli export --help` to see what their build offers.
 
 **Going further.** Packaging, and the relationship to NIMAS tags.
 

@@ -6,6 +6,19 @@ All notable changes to this curriculum are recorded here. The format follows [Ke
 
 ## [Unreleased]
 
+### Added
+- **Command-Line Reference** (`reference/command-line.md`) for BrailleBlaster 3.3: the `brailleblaster-cli` launcher, `export brf` and `export pef`, braille profiles, exit codes, and batch examples. A command-line section with practice and answer key in Lesson 13, and a batch-safety section in Lesson 49.
+- Six Key Mode in the Table Editor (Lesson 25): a table-entry type chart, a how-to, practice Table E, and answer key.
+- A "What changed in 3.3" box on the setup page.
+- Glossary terms, troubleshooting rows, and error gallery rows E7 and E8 for the new behavior.
+- `scripts/update_audit_prompt.json`, an LLM prompt specification for auditing the book against a new BrailleBlaster release for three kinds of change: new capabilities, relocated features, and new command-line tools.
+
+### Changed (BrailleBlaster 3.3)
+- **Contraction Relaxer** moved from a standalone Tools dialog into **Settings > Translation Settings**. Lesson 11, Lab 7, Lessons 1, 17, 28, and 29, Job Aid 5, drills F1 to F4, the decision trees, the error gallery, the glossary, the shortcuts page, and the instructor notes now describe the new path, the uncontracted-standard requirement, the removal of a "Fully Contracted" entry, and that the relax level is a BrailleBlaster setting and is not saved in the document.
+- **Command line.** Lesson 19 no longer shows `brailleblaster export ebraille`. The launcher is `brailleblaster-cli`, and the guide lists only `brf` and `pef`, so the eBraille command is marked unverified.
+- **BBZ is the default save format** and up to 10 documents can be open (Lesson 1, Lesson 49, glossary). The checker no longer bans that claim and now flags the old BBX-default and old-launcher wording.
+- ASCII Math spacing note in Lesson 8, and `Ctrl+Shift+0`, `F3`/`Shift+F3`, and `F6`/`Shift+F6` on the shortcuts page.
+
 ### Changed
 - **Repository reorganized.** The duplicate root-level `src/`, `theme/`, `scripts/`, `book.toml`, `SUMMARY.md`, `custom.css`, `catpuccin-latte.css`, and `BrailleBlaster_Training.pdf` were removed; `my-book/` is the single mdBook project.
 - `build_script.sh` and `build_mdbook.sh` were combined into one `build_mdbook.sh`. It keeps the forms step and Biber support, and now stops with a clear message if `biber` or `makeindex` is needed but missing.

@@ -222,7 +222,7 @@ This is expected behavior for a general document converter. Pandoc's internal re
 
 ### Scenario 5
 
-This is **not a Pandoc decision**. It is an instructional BrailleBlaster decision. Use the Contraction Relaxer or an appropriate translation setting to implement the teacher's instructional goal.
+This is **not a Pandoc decision**. It is an instructional BrailleBlaster decision. Use the Contraction Relaxer in **Settings > Translation Settings** (with an uncontracted Braille Standard) to implement the teacher's instructional goal.
 
 ### Core principle
 

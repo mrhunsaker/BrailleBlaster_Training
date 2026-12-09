@@ -490,16 +490,19 @@ Give learners two print number lines to reproduce: one showing a deliberately un
 
 ### Teaching strategy and practice design
 
-**Strategy.** Frame it as a *teaching sequence*. The Relaxer takes a unit number, and every earlier unit comes along with it, so the learner's program decides the choice. Keep it apart from Change Translation, which acts on one selection.
+**Strategy.** Frame it as a *teaching sequence*. The Relaxer takes a unit number, and every earlier unit comes along with it, so the learner's program decides the choice. Keep it apart from Change Translation, which acts on one selection. In BrailleBlaster 3.3 the Relaxer lives in **Settings > Translation Settings**, so start the class there. Learners with older notes may look for **Tools > Contraction Relaxer**, which is gone.
 
 **Common pitfalls and fixes**
 
 - Picking the units to *switch off* → the Relaxer is cumulative: choose the **last unit taught**.
 - Using the Relaxer for a single passage such as code → use Change Translation (`Ctrl+Shift+T` or `Ctrl+D`).
 - Looking for a Relaxer shortcut → there is none. `Ctrl+Shift+T` belongs to Change Translation.
-- Not documenting the unit → record the unit and reason beside the file.
+- Finding the Relax Level list dimmed → the Braille Standard is not UEB-UNCONTRACTED or UEB-UNCONTRACTED-PLUS-NEMETH.
+- Looking for "Fully Contracted" in the list → it is not there. Set the Braille Standard to **UEB** instead.
+- Not documenting the unit → record the Braille Standard, the relax level, and the reason beside the file. The relax level is a BrailleBlaster setting and is not saved in the document.
+- Carrying a relax level into the next learner's job → check **Translation Settings** at the start of each job.
 
-**Going further.** Work in passes: transcribe, identify, apply, verify, document. Compare with Direct translation and No Translate, and check **Settings > Translation Settings** after a Relaxer change.
+**Going further.** Work in passes: transcribe, identify, apply, verify, document. Compare with Direct translation and No Translate. Use **View Contractions** to show the class exactly which contractions a level allows.
 
 **Practice tiers**
 
@@ -511,20 +514,20 @@ Give learners two print number lines to reproduce: one showing a deliberately un
 
 ### Demonstration idea
 
-Take one short sentence and walk it through three settings while the class watches the Braille View: **Fully Contracted**, **Unit 3**, and **Fully Uncontracted**. Ask the class to predict which words will change before each step. Then show **Tools > Change Translation** on a single word to make the contrast: the Relaxer changes the *whole document* by teaching unit, and Change Translation changes only the *selection*.
+Take one short sentence and walk it through three settings while the class watches the Braille View: Braille Standard **UEB** (fully contracted), then **UEB-UNCONTRACTED** at **Unit 3**, and then **Fully Uncontracted**. Ask the class to predict which words will change before each step. Then show **Tools > Change Translation** on a single word to make the contrast: the Relaxer changes the *whole document* by teaching unit, and Change Translation changes only the *selection*.
 
 ### Tips and pitfalls
 
 > [!TIP]
 > Connect back to [Lesson 3](../lessons/03-typeface-emphasis.md)'s closing point about judgment. The Relaxer is a tool for a considered instructional accommodation. It is not a way to avoid learning standard contracted braille.
 
-A common misunderstanding is to treat the Relaxer like a switch for individual contractions. It is not. The learner's program decides the unit, and every earlier unit comes with it. Another is to confuse it with **Settings > Translation Settings**, which changes the document's code and grade directly.
+A common misunderstanding is to treat the Relaxer like a switch for individual contractions. It is not. The learner's program decides the unit, and every earlier unit comes with it. Another is to confuse it with the **Braille Standard** on the same tab, which changes the document's code and grade directly. The Relaxer only works once an uncontracted standard is chosen.
 
 ### Check for understanding
 
 - Explains why the Relaxer takes the *last unit taught* and not a list of units to switch off.
 - Uses the Relaxer for the document and Change Translation (`Ctrl+Shift+T`, `Ctrl+D`) for a selection, and can say why.
-- Writes a short, reusable record of the unit chosen and the reason.
+- Writes a short, reusable record of the Braille Standard, the unit chosen, and the reason.
 
 ### Extension activity
 
@@ -602,6 +605,8 @@ Give learners a document with a spelling inconsistency repeated at least five ti
 - Ignoring interpoint → it uses both sides of the sheet.
 
 **Going further.** Generic profiles (Text only, Text with margins, Graphics), multi-embosser management, profile maintenance, and a test-page protocol.
+
+**Command-line extension (3.3).** The new section on `brailleblaster-cli` suits learners who convert many files. Demonstrate one export, then the same command twice to show that the output is replaced without warning. Common pitfalls: using `brailleblaster` instead of `brailleblaster-cli` in a terminal (Windows shows nothing), expecting a success message (there is none; check the exit code), exporting before accepting the license in a normal start, lowercase profile names, and assuming a Contraction Relaxer level is applied (the guide does not say).
 
 **Practice tiers**
 

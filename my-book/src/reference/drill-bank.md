@@ -189,7 +189,7 @@ Rain, Snow, Sleet, Hail    (four List Bullet paragraphs)
 
 ## F. Translation controls (Lesson 11)
 
-**F1.** Say which control you would use for each item, and why. Your choices are the **Contraction Relaxer**, **Change Translation: Uncontracted**, **Change Translation: Direct**, and the **math toggle**.
+**F1.** Say which control you would use for each item, and why. Your choices are the **Contraction Relaxer** (in Translation Settings), **Change Translation: Uncontracted**, **Change Translation: Direct**, and the **math toggle**.
 
 - a learner who has been taught only the earliest contraction units reads the whole handout;
 - a line of computer code in the middle of a paragraph;
@@ -199,9 +199,15 @@ Rain, Snow, Sleet, Hail    (four List Bullet paragraphs)
 
 **F2.** A teacher says, "Use the Contraction Relaxer to uncontract this one function name." What do you say?
 
+**F3.** You open **Settings > Translation Settings** and the **Relax Level** list is dimmed. Your Braille Standard is **UEB**. What do you change, and what happens to the braille when the Relaxer becomes available?
+
+**F4.** A colleague opens the file you relaxed to Unit 9 and says the braille is fully contracted. Give one reason, and say what you should have recorded.
+
 **Key**
 
 - **F1.** The **learner**: the Relaxer, choosing the last unit the learner has been taught, because that is a whole-document, instructional decision. The **code line**: Change Translation, Uncontracted (`Ctrl+Shift+T`), because every character must be exact and the decision applies to one passage. The **pre-translated ASCII string**: Change Translation, Direct (`Ctrl+D`), which gives the literal ASCII translation. **O(log n)**: the math toggle, because it is mathematics. **"Binary search"**: no special control. It stays as the Relaxer's unit and the document's translation setting dictate.
 - **F2.** The Relaxer works on the whole document by teaching unit. For a single function name, select it and use **Tools > Change Translation**: Uncontracted, or Direct if it must be exact.
+- **F3.** The Relaxer works only with an uncontracted standard. Change the **Braille Standard** to **UEB-UNCONTRACTED** (or **UEB-UNCONTRACTED-PLUS-NEMETH** with Nemeth math). The braille becomes uncontracted until you choose a Relax Level above **Fully Uncontracted**, which then adds back the contractions through that unit.
+- **F4.** The relax level is a BrailleBlaster setting and is not stored in the document, so it does not travel with the file. (A different Braille Standard on the colleague's machine would also explain it.) Record the Braille Standard, the relax level, and the reason with the job.
 
 The deciding questions are: *is this about what the learner has been taught, or about one passage?* and *would contractions change the meaning or make it impossible to read exactly?*

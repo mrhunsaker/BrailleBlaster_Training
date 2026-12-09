@@ -209,6 +209,7 @@
 - [Keyboard Shortcuts and Menu Paths](reference/shortcuts.md)
 - [Job Aids](reference/job-aids.md)
 - [Pandoc Cookbook](reference/pandoc-cookbook.md)
+- [Command-Line Reference](reference/command-line.md)
 - [Converting LaTeX to HTML](reference/latex-to-html-conversion.md)
 - [Policy and Standards Background](reference/policy-background.md)
 - [Citation Key](reference/citation-key.md)

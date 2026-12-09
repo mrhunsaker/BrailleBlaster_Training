@@ -1,0 +1,222 @@
+{
+  "$comment": "Prompt specification for auditing the BrailleBlaster training book against a new BrailleBlaster release. Render it with any script or tool: replace each {{placeholder}} with the value from 'variables' (do the replacement twice, because text inserted from a pass can itself contain {{release_version}} or {{book_root}}), send 'system' as the system prompt, then send each pass's 'user_prompt' as a separate request (passes are independent and may run in parallel). Validate every reply against 'output_schema' before using it.",
+  "name": "brailleblaster-training-update-audit",
+  "version": "1.0.0",
+  "description": "Finds places in the training book that are out of date because a new BrailleBlaster release (a) added a capability to an existing feature, (b) moved, renamed, or changed how an existing feature is used, or (c) added or changed command-line tools. Produces structured findings and, optionally, exact-match patches.",
+  "variables": {
+    "release_version": {
+      "description": "The new BrailleBlaster release being audited.",
+      "example": "3.3"
+    },
+    "previous_version": {
+      "description": "The release the book currently describes.",
+      "example": "3.2"
+    },
+    "official_docs_url": {
+      "description": "Official user documentation for the new release.",
+      "example": "https://aphtech.github.io/brailleblaster-docs/"
+    },
+    "official_docs_source": {
+      "description": "Optional. Source of the documentation, such as a clone of the docs repository, so the model can read the full text instead of a rendered page that may be cut off.",
+      "example": "https://github.com/aphtech/brailleblaster-docs (source/index.md, source/command_line.md)"
+    },
+    "book_root": {
+      "description": "Path to the book's Markdown sources.",
+      "example": "my-book/src/"
+    },
+    "known_changes": {
+      "description": "Optional. A short list of changes the maintainer already knows about, used as seed examples. Leave as an empty array to let the model discover changes from the documentation.",
+      "example": [
+        "Six Key Mode was added to the Table Editor's Translation menu.",
+        "The Contraction Relaxer moved from a standalone Tools dialog into Settings > Translation Settings.",
+        "brailleblaster-cli export brf and export pef convert files without opening a window."
+      ]
+    }
+  },
+  "system": "You are a careful technical editor and curriculum maintainer for a BrailleBlaster training course. You compare the course text with the official documentation for a specific BrailleBlaster release and report exactly where the course no longer matches. Rules you always follow: (1) The official documentation for {{release_version}} at {{official_docs_url}} is the source of truth. Read the full text, not only the first part of a page. If a page is cut off, say so and use {{official_docs_source}} if given. (2) Never invent menu paths, shortcuts, option names, command names, or behavior. Quote the exact label or command from the documentation in 'evidence'. (3) If the documentation does not state something the course claims, do not assume it is wrong or right. Report it with status 'unverified' and say how to check it, for example by running a command with --help. (4) Search the whole book, not only the obvious lesson. Instructions hide in labs, drill banks, job aids, decision trees, error galleries, glossary entries, shortcut tables, troubleshooting tables, instructor notes, and answer keys. (5) Report every occurrence, with the file path and line number. (6) Keep the course's voice: plain, short sentences, bold for interface labels, backticks for keys and commands, and no wording copied from the documentation. (7) Do not edit anything outside what a finding requires. (8) Return only JSON that matches the output schema.",
+  "shared_procedure": [
+    "Read the official documentation for {{release_version}} in full. List every feature, menu item, option, shortcut, file format, and command it describes.",
+    "Read the book's index and table of contents under {{book_root}} to learn the lesson order, then build a map from each documented feature to the files that teach or mention it.",
+    "For the update type of the current pass, find candidate changes by comparing the documentation with the book (see the pass's 'detection_signals').",
+    "For each candidate, search the whole book for every place that depends on the old behavior (see the pass's 'search_hints'). Use both the feature's names and its old paths.",
+    "Classify each place as 'wrong' (contradicts the documentation), 'incomplete' (true but missing the new capability), 'unverified' (the documentation is silent), or 'ok'. Report only the first three.",
+    "For each reported place, propose the smallest correct change. Where possible, give an exact-match patch (old_string and new_string) that appears once in the file.",
+    "Add the follow-on changes: practice tasks, answer keys, key takeaways, source citations, glossary, shortcuts, troubleshooting rows, and instructor notes that the change affects."
+  ],
+  "passes": [
+    {
+      "id": "new_capability",
+      "title": "A new capability was added to an existing feature",
+      "definition": "A feature the book already teaches can now do something it could not do before, and the book neither mentions nor practices it.",
+      "worked_example": "In 3.3 the Table Editor gained Six Key Mode. Lesson 25 (Tables) had no mention of it, and Lesson 28 described Six Key Mode as a main-window feature only. Correct handling: add the capability to the table lesson with a how-to, a practice task, an answer key, and a key takeaway; point Lesson 28, the shortcuts page, the glossary, the decision trees, the error gallery, and the instructor notes at it; and note that the Table Editor and the main window share one setting.",
+      "detection_signals": [
+        "A documented menu, toolbar, option, or keyboard shortcut inside a feature that the book's lesson for that feature never names.",
+        "A sentence in the documentation such as 'also', 'now', 'you can also', or a new subsection under a feature the book covers.",
+        "A control that is described as 'the same as' or 'shared with' another control elsewhere.",
+        "Tables in the book (shortcut lists, menu maps, 'which tool' tables) that lack the new row."
+      ],
+      "search_hints": [
+        "The feature's name and its lesson file.",
+        "Every table in the book that lists controls for the feature (shortcuts, menu maps, comparison tables).",
+        "Practice tasks and answer keys that enumerate the feature's options.",
+        "Decision trees, error galleries, drill banks, glossary, troubleshooting, and instructor notes that list the feature's options."
+      ],
+      "must_check": [
+        "Does the new capability change any existing procedure, for example a setting that must now be turned off before typing, or a shared state that can leak between two places?",
+        "Does a navigation or editing rule change, for example a table counting as one element?",
+        "Does the book's practice material let a learner actually use the new capability, with an answer key?"
+      ]
+    },
+    {
+      "id": "relocated_or_changed",
+      "title": "A feature was moved, renamed, or changed how it is used",
+      "definition": "A feature the book teaches still exists, but its location, name, prerequisites, defaults, stored location, or steps are different.",
+      "worked_example": "In 3.3 the Contraction Relaxer moved from a standalone Tools dialog into Settings > Translation Settings. It now works only with the UEB-UNCONTRACTED or UEB-UNCONTRACTED-PLUS-NEMETH Braille Standard, its list has no 'Fully Contracted' entry (choose the UEB standard instead), and its setting is a BrailleBlaster setting that is not saved in the document. Correct handling: rewrite the lesson steps, the worked demonstration, the practice rounds, the answer key, and the takeaways; fix every other lesson, lab, job aid, drill, decision tree, error gallery entry, glossary entry, shortcut table, and instructor note that names the old path or relies on the old behavior; add new error-gallery and troubleshooting rows for the new failure modes.",
+      "detection_signals": [
+        "A menu path, button name, or dialog name in the book that does not appear in the documentation for {{release_version}}.",
+        "A documented sentence stating that something is 'now', 'no longer', 'moved', 'renamed', 'replaced', 'default', or 'previous'.",
+        "A prerequisite that the book does not mention, such as 'only available when...'.",
+        "A default that changed, such as the default file format.",
+        "A behavior that changed direction, such as how spaces are treated.",
+        "A shortcut whose key differs from the documentation's shortcut table."
+      ],
+      "search_hints": [
+        "The old menu path written in each way the book uses (for example 'Tools > X', 'Tools menu', 'the X dialog').",
+        "The feature's name in prose, tables, and headings, case-insensitively.",
+        "Words that assume the old behavior: 'standalone', 'by default', 'saves a', 'document-level', 'fully contracted', and similar.",
+        "File names and extensions used in examples (for example .bbx versus .bbz).",
+        "Every place that tells the learner to record, hand off, or check the setting, because where it is stored may have changed."
+      ],
+      "must_check": [
+        "After the fix, is the old path mentioned only in an intentional 'what changed' note?",
+        "Do answer keys still match the new steps?",
+        "Do hand-off and documentation instructions reflect where the setting is actually stored?",
+        "Does the quality checker (scripts/check_book.py) need a new known-bad pattern so the old wording cannot return?"
+      ]
+    },
+    {
+      "id": "new_cli_tools",
+      "title": "Command-line tools were added or changed",
+      "definition": "The release documents commands, launchers, options, formats, profiles, messages, or exit codes that the book does not teach, or teaches with outdated names.",
+      "worked_example": "In 3.3 the command-line launcher is brailleblaster-cli (the plain brailleblaster launcher prints nothing in a Windows terminal), and 'export brf' and 'export pef' convert a file without opening a window, with a --braille-profile option, exit codes 0, 1, and 2, and silent success. The book's eBraille lesson showed an older command, and the documentation lists no eBraille format. Correct handling: add a reference page for the commands; add a hands-on section with practice and an answer key to the lesson where BRF and PEF export is taught; fix the old command and mark anything the documentation does not list as unverified, with the command that checks it (export --help); add batch-safety advice to file-management and accessibility lessons; add glossary, troubleshooting, and instructor-note entries; link the new page from the table of contents, the resources page, and the shortcuts page.",
+      "detection_signals": [
+        "A section or appendix of the documentation about the command line, scripting, headless use, or batch conversion.",
+        "Any command, subcommand, option, profile name, message, or exit code in the documentation.",
+        "A command in the book whose launcher name, subcommand, or format list differs from the documentation.",
+        "Preconditions in the documentation, such as a required Java version, an accepted license, or a desktop session.",
+        "Behavior that matters for automation: replaced output files, silent success, and what the output file's name is used for."
+      ],
+      "search_hints": [
+        "'command line', 'command-line', 'CLI', 'terminal', 'PowerShell', 'bash', 'batch', 'script', 'export', 'headless', and the launcher names.",
+        "Every code block that contains a command that starts the program.",
+        "Lessons about exporting, embossing, file management, privacy, accessibility, and packages."
+      ],
+      "must_check": [
+        "Are all command names, option names, and profile names copied exactly, including capitalization?",
+        "Does the book say what each command does not do, and what the documentation does not state?",
+        "Do batch examples check exit codes and avoid overwriting good files?",
+        "Do examples keep student names out of file names, logs, and any title the output stores?"
+      ]
+    }
+  ],
+  "pass_user_prompt_template": "Audit the training book under {{book_root}} for BrailleBlaster {{release_version}}. The book currently describes {{previous_version}}. Run ONLY the pass '{{pass_id}}': {{pass_title}}.\n\nDefinition: {{pass_definition}}\n\nWorked example from a previous release (use it as a pattern, and do not report it again if it is already fixed): {{pass_worked_example}}\n\nSeed changes the maintainer already knows about (may be empty; also find others): {{known_changes}}\n\nDetection signals:\n{{pass_detection_signals}}\n\nSearch hints:\n{{pass_search_hints}}\n\nChecks before you finish:\n{{pass_must_check}}\n\nProcedure:\n{{shared_procedure}}\n\nReturn one JSON object that matches the output schema. Set 'pass' to '{{pass_id}}'. If you find nothing, return an empty 'findings' array and explain what you searched in 'coverage_notes'.",
+  "output_schema": {
+    "type": "object",
+    "required": ["pass", "release_version", "changes", "findings", "coverage_notes"],
+    "additionalProperties": false,
+    "properties": {
+      "pass": {
+        "type": "string",
+        "enum": ["new_capability", "relocated_or_changed", "new_cli_tools"]
+      },
+      "release_version": { "type": "string" },
+      "changes": {
+        "type": "array",
+        "description": "Each documented change that this pass found, before it is traced into the book.",
+        "items": {
+          "type": "object",
+          "required": ["id", "summary", "evidence", "doc_location"],
+          "additionalProperties": false,
+          "properties": {
+            "id": { "type": "string", "description": "Short stable identifier, such as 'relaxer-moved'." },
+            "summary": { "type": "string" },
+            "evidence": { "type": "string", "description": "The exact label, path, or command from the documentation. Keep it short." },
+            "doc_location": { "type": "string", "description": "Section heading or file in the documentation." }
+          }
+        }
+      },
+      "findings": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["change_id", "file", "line", "status", "current_text", "problem", "proposed_change", "severity"],
+          "additionalProperties": false,
+          "properties": {
+            "change_id": { "type": "string" },
+            "file": { "type": "string", "description": "Path relative to the repository root." },
+            "line": { "type": "integer", "minimum": 1 },
+            "status": { "type": "string", "enum": ["wrong", "incomplete", "unverified"] },
+            "current_text": { "type": "string", "description": "A short excerpt of the book text. Under 25 words." },
+            "problem": { "type": "string" },
+            "proposed_change": { "type": "string", "description": "A plain description of the smallest correct change." },
+            "patch": {
+              "type": ["object", "null"],
+              "description": "An exact-match edit. Use null if no safe exact-match edit exists.",
+              "required": ["old_string", "new_string"],
+              "additionalProperties": false,
+              "properties": {
+                "old_string": { "type": "string", "description": "Text that appears exactly once in the file." },
+                "new_string": { "type": "string" }
+              }
+            },
+            "follow_ons": {
+              "type": "array",
+              "description": "Related places to update, such as an answer key, takeaway, glossary entry, or instructor note.",
+              "items": { "type": "string" }
+            },
+            "verify_by": {
+              "type": ["string", "null"],
+              "description": "For 'unverified' findings, how to check, such as a command to run."
+            },
+            "severity": { "type": "string", "enum": ["high", "medium", "low"], "description": "high: a learner following it fails or gets the wrong result. medium: misleading or incomplete. low: wording or consistency." }
+          }
+        }
+      },
+      "new_content_needed": {
+        "type": "array",
+        "description": "Content that must be created rather than patched, such as a reference page, a practice task, or a section.",
+        "items": {
+          "type": "object",
+          "required": ["kind", "location", "purpose"],
+          "additionalProperties": false,
+          "properties": {
+            "kind": { "type": "string", "enum": ["reference_page", "lesson_section", "practice_task", "answer_key", "glossary_entry", "troubleshooting_row", "error_gallery_row", "instructor_note", "checker_pattern", "toc_entry"] },
+            "location": { "type": "string" },
+            "purpose": { "type": "string" }
+          }
+        }
+      },
+      "coverage_notes": {
+        "type": "string",
+        "description": "What was searched, which files were checked, and anything that could not be read or verified."
+      }
+    }
+  },
+  "post_processing": {
+    "merge": "Combine the three pass outputs. When two findings point to the same file and line, keep the one with the higher severity and merge the 'follow_ons' lists.",
+    "apply_patches": "Apply a patch only if 'old_string' occurs exactly once in the file. Skip and report any patch that does not match.",
+    "after_applying": [
+      "Run scripts/check_book.py and compare the result with the run before the changes. New errors are regressions.",
+      "Add a known-bad pattern to scripts/check_book.py for each old path or command that was removed, written so that an intentional 'what changed' note does not trigger it.",
+      "Add an entry to CHANGELOG.md under Unreleased.",
+      "Re-run the passes. A clean second run should return only 'unverified' items."
+    ],
+    "human_review": "A person who has the release installed should check every 'unverified' finding and every changed numbered step, then confirm menu paths on the real program."
+  },
+  "recommended_settings": {
+    "temperature": 0,
+    "run_passes_separately": true,
+    "give_model_tools": ["fetch URL", "read file", "search files (grep)"],
+    "notes": "Passes are independent, so run them in parallel. Give the model file-search access to the whole book. A model that can only see a few files will miss the hidden places that need updating."
+  }
+}

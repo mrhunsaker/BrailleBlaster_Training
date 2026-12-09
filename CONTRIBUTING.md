@@ -32,7 +32,7 @@ Menu paths and shortcuts change between releases, so the version matters.
 | --- | --- |
 | `my-book/` | The mdBook project: `book.toml`, `src/` (all book content), `theme/`, `custom.css`, and `scripts/` (the preprocessors and LaTeX cleanup that `book.toml` and the PDF build call). |
 | `build_mdbook.sh` | The one build script: forms, mdBook, LaTeX cleanup, and the dated PDF. Run it from the repository root. |
-| `scripts/` | Everything else that generates or checks content: `build_downloadable_forms.py`, `build_samples.py`, `check_book.py`, `instructor_expansion.py`, and the Canvas exporter (see `scripts/CANVAS_EXPORT_README.md`). |
+| `scripts/` | Everything else that generates or checks content: `build_downloadable_forms.py`, `build_samples.py`, `check_book.py`, `update_audit_prompt.json` (an LLM prompt specification for auditing the book against a new BrailleBlaster release; see its `$comment` for how to render it), `instructor_expansion.py`, and the Canvas exporter (see `scripts/CANVAS_EXPORT_README.md`). |
 | `project-docs/` | Project records: the curriculum review, the verification log, findings for the BrailleBlaster project, and the professionalization roadmap. |
 | `.github/` | Workflows and templates. |
 

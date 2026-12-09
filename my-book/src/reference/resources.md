@@ -71,6 +71,7 @@ Use these course aids from the lesson or workflow that calls for them:
 - [Practice drill bank](drill-bank.md) and [extra practice drills](extra-practice-drills.md) — short reinforcement after the relevant unit or lesson.
 - [Job aids](job-aids.md) and [student job aids and logbooks](student-job-aids-and-logbooks.md) — intake, production planning, verification, and recordkeeping.
 - [Pandoc cookbook](pandoc-cookbook.md) and [LaTeX-to-HTML conversion guide](latex-to-html-conversion.md) — import and conversion workflows.
+- [Command-line reference](command-line.md) — `brailleblaster-cli` commands for converting files to BRF or PEF, braille profiles, and exit codes.
 - [Policy and standards background](policy-background.md) — authority, privacy, and production context.
 - [Glossary](glossary.md) — course terminology.
 - [Troubleshooting guide](troubleshooting.md) — diagnosis and recovery.
