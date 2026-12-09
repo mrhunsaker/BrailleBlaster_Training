@@ -1,0 +1,24 @@
+diff --git a/my-book/scripts/admonitions_pre.py b/my-book/scripts/admonitions_pre.py
+index 98d0e4c..12c5c4b 100644
+--- a/my-book/scripts/admonitions_pre.py
++++ b/my-book/scripts/admonitions_pre.py
+@@ -29,8 +29,18 @@ def transform_markdown(md: str) -> str:
+                 body_lines.append(stripped)
+                 i += 1
+             body_text = "".join(body_lines).strip()
++            # A closing marker on the line right after a list, table, or code
++            # block is read as part of that block (a lazy continuation), which
++            # leaves its LaTeX environment open. Separate it with a blank line.
++            last_line = body_text.splitlines()[-1] if body_text else ""
++            ends_in_block = bool(
++                re.match(r"^\s*(?:[-*+]|\d+[.)])\s", last_line)
++                or last_line.lstrip().startswith(("|", "```", "~~~"))
++                or re.match(r"^(?: {4}|\t)", last_line)
++            )
++            closer = "\n\n" if ends_in_block else "\n"
+             out.append(
+-                f"\n\n\\begin{{{env}}}\n{body_text}\n\\end{{{env}}}\n\n"
++                f"\n\n\\begin{{{env}}}\n{body_text}{closer}\\end{{{env}}}\n\n"
+             )
+         else:
+             out.append(lines[i])
