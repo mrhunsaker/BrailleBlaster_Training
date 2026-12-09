@@ -117,11 +117,11 @@ To manually swap out the letter d, a, and y with a dot 5 followed by the letter 
 
 In essence, this manual process does the same thing as selecting every incidence of "day" in the print view and hitting `CTRL+D` or **Tools > Change Translation > Direct**, which returns the now highlighted text as ASCII braille equivalent rather than the UEB Translation.
 
-This is a laborious process, but it is the way a lot of us have had to relax contractions in the past. The Contraction Relaxer group in Translation Settings provides us a more user friendly tool to accomplish this. But it is important to know the old way, as it gives the finest level of granularity for any students learning contractions in a nonstandard order. 
+This is a laborious process, but it is the way a lot of us have had to relax contractions in the past. The Contraction Relaxer group in Translation Settings provides us a more user friendly tool to accomplish this. But it is important to know the old way, as it gives the finest level of granularity for any students learning contractions in a nonstandard order.
 
 ### CHALLENGE
 
-Paste the following into the print view. Then go to **Tools > Change Translation > Uncontracted**, select the entire text and press `CTRL+SHIFT+T`, or go to **Settings > Translation Settings**, choose **UEB-UNCONTRACTED**, and set the Relax Level to **Fully Uncontracted (Grade 1 UEB)**. 
+Paste the following into the print view. Then go to **Tools > Change Translation > Uncontracted**, select the entire text and press `CTRL+SHIFT+T`, or go to **Settings > Translation Settings**, choose **UEB-UNCONTRACTED**, and set the Relax Level to **Fully Uncontracted (Grade 1 UEB)**.
 ```
 today forever forefather here knows landlord motherlode namely honest party questions bright wholesome primetime underground workout younger therefore characteristic throughout whereafter bought
 ```

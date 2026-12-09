@@ -102,7 +102,7 @@ A fictional agency, **Lakeside Braille Services**, records these choices. They a
 | Images | Describe every informative image. Tactile graphics for maps and geometry, by request |
 | Tables | Simple when it fits the page. Otherwise Listed, with the standard note |
 | Volumes | At most 40 sheets, broken at chapter ends |
-| Files | `YYYY-MM-DD_StudentID_Title_vN.bbx`. No student names in file names |
+| Files | `YYYY-MM-DD_StudentID_Title_vN.bbz`. No student names in file names |
 | Proofreading | Two passes by different people for books. One pass plus a spell check for worksheets |
 
 ### The exceptions log

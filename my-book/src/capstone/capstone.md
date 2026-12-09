@@ -16,7 +16,7 @@ You will be given the print source as a plain-text document with a legend (below
 
 ## Deliverables
 
-1. The BrailleBlaster document (`.bbx`).
+1. The BrailleBlaster document (`.bbz`, the 3.3 default save format).
 2. A BRF export of each volume.
 3. A **production log** of no more than one page that records:
    - the page setup and embosser or paper you assumed;

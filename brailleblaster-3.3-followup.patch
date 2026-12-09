@@ -1,0 +1,44 @@
+diff --git a/my-book/src/capstone/capstone.md b/my-book/src/capstone/capstone.md
+index 4516c59..0f60251 100755
+--- a/my-book/src/capstone/capstone.md
++++ b/my-book/src/capstone/capstone.md
+@@ -16,7 +16,7 @@ You will be given the print source as a plain-text document with a legend (below
+ 
+ ## Deliverables
+ 
+-1. The BrailleBlaster document (`.bbx`).
++1. The BrailleBlaster document (`.bbz`, the 3.3 default save format).
+ 2. A BRF export of each volume.
+ 3. A **production log** of no more than one page that records:
+    - the page setup and embosser or paper you assumed;
+diff --git a/my-book/src/lessons/11-contraction-relaxer.md b/my-book/src/lessons/11-contraction-relaxer.md
+index 904b942..f53c4ce 100755
+--- a/my-book/src/lessons/11-contraction-relaxer.md
++++ b/my-book/src/lessons/11-contraction-relaxer.md
+@@ -117,11 +117,11 @@ To manually swap out the letter d, a, and y with a dot 5 followed by the letter
+ 
+ In essence, this manual process does the same thing as selecting every incidence of "day" in the print view and hitting `CTRL+D` or **Tools > Change Translation > Direct**, which returns the now highlighted text as ASCII braille equivalent rather than the UEB Translation.
+ 
+-This is a laborious process, but it is the way a lot of us have had to relax contractions in the past. The Contraction Relaxer group in Translation Settings provides us a more user friendly tool to accomplish this. But it is important to know the old way, as it gives the finest level of granularity for any students learning contractions in a nonstandard order. 
++This is a laborious process, but it is the way a lot of us have had to relax contractions in the past. The Contraction Relaxer group in Translation Settings provides us a more user friendly tool to accomplish this. But it is important to know the old way, as it gives the finest level of granularity for any students learning contractions in a nonstandard order.
+ 
+ ### CHALLENGE
+ 
+-Paste the following into the print view. Then go to **Tools > Change Translation > Uncontracted**, select the entire text and press `CTRL+SHIFT+T`, or go to **Settings > Translation Settings**, choose **UEB-UNCONTRACTED**, and set the Relax Level to **Fully Uncontracted (Grade 1 UEB)**. 
++Paste the following into the print view. Then go to **Tools > Change Translation > Uncontracted**, select the entire text and press `CTRL+SHIFT+T`, or go to **Settings > Translation Settings**, choose **UEB-UNCONTRACTED**, and set the Relax Level to **Fully Uncontracted (Grade 1 UEB)**.
+ ```
+ today forever forefather here knows landlord motherlode namely honest party questions bright wholesome primetime underground workout younger therefore characteristic throughout whereafter bought
+ ```
+diff --git a/my-book/src/lessons/48-job-intake-and-the-agency-style-sheet.md b/my-book/src/lessons/48-job-intake-and-the-agency-style-sheet.md
+index 5c3e0dc..c69a5b6 100644
+--- a/my-book/src/lessons/48-job-intake-and-the-agency-style-sheet.md
++++ b/my-book/src/lessons/48-job-intake-and-the-agency-style-sheet.md
+@@ -102,7 +102,7 @@ A fictional agency, **Lakeside Braille Services**, records these choices. They a
+ | Images | Describe every informative image. Tactile graphics for maps and geometry, by request |
+ | Tables | Simple when it fits the page. Otherwise Listed, with the standard note |
+ | Volumes | At most 40 sheets, broken at chapter ends |
+-| Files | `YYYY-MM-DD_StudentID_Title_vN.bbx`. No student names in file names |
++| Files | `YYYY-MM-DD_StudentID_Title_vN.bbz`. No student names in file names |
+ | Proofreading | Two passes by different people for books. One pass plus a spell check for worksheets |
+ 
+ ### The exceptions log
