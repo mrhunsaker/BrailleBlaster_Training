@@ -261,6 +261,7 @@
 - [Troubleshooting](reference/troubleshooting.md)
 - [Glossary](reference/glossary.md)
 - [Drill Bank](reference/drill-bank.md)
+- [Extra Practice Drills: Complete Collection](reference/extra-practice-drills.md)
 
 # Back Matter
 - [Backmatter](Backmatter/backmatter.md)
