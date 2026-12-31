@@ -19,7 +19,7 @@ By the end of this lesson you will be able to:
 - Apply a teacher decision rule and document which unit you chose and why.
 
 > [!TIP]
-> **More practice:** [Lab 7: Choosing the Right Translation Control](../labs/lab-7-relaxation-plan.md) and the [Translation Control Plan job aid](../reference/job-aids.md).
+> **More practice:** [Lab 7: Choosing the Right Translation Control](../labs/lab-7-relaxation-plan.md) and the [Translation Control Plan job aid (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx).
 
 > [!NOTE]
 > **Changed in BrailleBlaster 3.3.** The Contraction Relaxer is no longer a separate dialog on the **Tools** menu. It is now part of **Settings > Translation Settings**, in a group called **Contraction Relaxer**. It works only when the Braille Standard is **UEB-UNCONTRACTED** or **UEB-UNCONTRACTED-PLUS-NEMETH**, and its list no longer has a "Fully Contracted" entry: for fully contracted braille you choose **UEB** as the Braille Standard. If your notes say **Tools > Contraction Relaxer**, use the steps in this lesson instead.

@@ -20,7 +20,7 @@ By the end of this lesson you will be able to:
 > **Handbook:** [Lesson 45](45-page-geometry-and-volume-sizing.md) shows how to estimate sheets and volumes from a measured sample.
 
 > [!TIP]
-> **More practice:** the [Volume Plan job aid](../reference/job-aids.md).
+> **More practice:** the [Volume Plan job aid (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx).
 
 ---
 

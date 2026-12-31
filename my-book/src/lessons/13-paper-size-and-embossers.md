@@ -21,7 +21,7 @@ By the end of this lesson you will be able to:
 > **Handbook:** [Lesson 45](45-page-geometry-and-volume-sizing.md) covers the arithmetic of page geometry and volume sizing, and [Lesson 50](50-embosser-operation-and-maintenance.md) covers operating and maintaining an embosser.
 
 > [!TIP]
-> **More practice:** [Lab 5: Page Properties and the Test Emboss](../labs/lab-5-test-page-and-embosser.md) and the [Embosser Profile Log](../reference/job-aids.md).
+> **More practice:** [Lab 5: Page Properties and the Test Emboss](../labs/lab-5-test-page-and-embosser.md) and the [Embosser Profile Log (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx).
 
 > [!WARNING]
 > Do not emboss a production job until the document's page geometry, paper stock, interpoint setting, and selected embosser profile agree. A profile that merely connects successfully can still produce unusable pages.

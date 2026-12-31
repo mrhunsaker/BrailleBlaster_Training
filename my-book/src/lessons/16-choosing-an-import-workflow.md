@@ -19,7 +19,7 @@ By the end of this lesson you will be able to:
 > **Handbook:** [Lesson 33](33-what-makes-a-good-source.md) gives the **source ladder** and the ten safety rules, [Lesson 42](42-pdfs-scans-and-ocr.md) covers PDFs and scans, and [Lesson 52](52-decision-trees.md) has an import decision tree.
 
 > [!TIP]
-> **More practice:** the [Import Log job aid](../reference/job-aids.md) and [Lab 2](../labs/lab-2-import-comparison.md).
+> **More practice:** the [Import Log job aid (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx) and [Lab 2](../labs/lab-2-import-comparison.md).
 
 ---
 

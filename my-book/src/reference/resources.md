@@ -69,7 +69,7 @@ Use these course aids from the lesson or workflow that calls for them:
 
 - [Keyboard shortcuts and menu paths](shortcuts.md) — quick lookup while following a lesson.
 - [Practice drill bank](drill-bank.md) and [extra practice drills](../labs/index.md#extra-practice-drills) (one page after each of Lessons 1 to 32) — short reinforcement after the relevant unit or lesson.
-- [Job aids](job-aids.md) and [student job aids and logbooks](student-job-aids-and-logbooks.md) — intake, production planning, verification, and recordkeeping.
+- [Job aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx) and [student job aids and logbooks (DOCX)](../downloads/reference--student-job-aids-and-logbooks.docx) · [XLSX workbook](../downloads/reference--student-job-aids-and-logbooks.xlsx) — intake, production planning, verification, and recordkeeping.
 - [Pandoc cookbook](pandoc-cookbook.md) and [LaTeX-to-HTML conversion guide](latex-to-html-conversion.md) — import and conversion workflows.
 - [Command-line reference](command-line.md) — `brailleblaster-cli` commands for converting files to BRF or PEF, braille profiles, and exit codes.
 - [Policy and standards background](policy-background.md) — authority, privacy, and production context.

@@ -113,7 +113,7 @@ When you can ask for a source, ask for these things:
 2. **Place it on the ladder.** Decide whether to repair it, rebuild it, or ask for a better one.
 3. **Check the safety rules.** Look for stand-alone images, line blocks, metadata, and Title styles.
 4. **Make a copy** and work on the copy.
-5. **Record the decision** on your Import Log ([Job Aids](../reference/job-aids.md)).
+5. **Record the decision** on your Import Log ([Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx)).
 
 ### Write a source request
 

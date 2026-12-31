@@ -163,7 +163,7 @@ Have learners build a short practice volume containing: a T-page title page, a T
 - *Intermediate:* Build and disperse a TOC.
 - *Advanced:* Plan and verify a four-volume set.
 
-**Companion practice:** [Job Aid 6](../reference/job-aids.md).
+**Companion practice:** [Job Aid 6 (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx).
 
 ### Check for understanding
 
@@ -196,7 +196,7 @@ Have learners build a short practice volume containing: a T-page title page, a T
 - *Intermediate:* Generate all pages for one volume.
 - *Advanced:* Generate pages for a multi-volume set and verify each.
 
-**Companion practice:** [Job Aids 7 and 8](../reference/job-aids.md).
+**Companion practice:** [Job Aids 7 and 8 (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx).
 
 ### Check for understanding
 

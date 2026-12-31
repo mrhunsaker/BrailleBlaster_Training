@@ -18,7 +18,7 @@ By the end of this lesson you will be able to:
 - Say why you choose what a block of text *is* instead of typing margins by hand.
 
 > [!TIP]
-> **More practice:** the style items in the [Drill Bank](../reference/drill-bank.md#b-styles-headings-and-lists-lessons-4-to-6) and the [Style Map job aid](../reference/job-aids.md).
+> **More practice:** the style items in the [Drill Bank](../reference/drill-bank.md#b-styles-headings-and-lists-lessons-4-to-6) and the [Style Map job aid (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx).
 
 > [!CAUTION]
 > Do not create layout by typing spaces, tabs, or repeated blank lines. These are fragile visual imitations, not structural styles, and they can fail when text wraps, page geometry changes, or the document is translated.

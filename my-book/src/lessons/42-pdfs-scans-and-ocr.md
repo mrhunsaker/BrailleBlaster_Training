@@ -121,7 +121,7 @@ On an image-only PDF, `pdffonts` listed **no fonts**, and `pdfimages -list` show
 2. **Run `pdffonts`**. If it lists fonts, the PDF has a text layer. If it lists none, it is a scan.
 3. **Open the PDF** and try to select a few words. Search for a word you can see.
 4. **Decide:** tagged or clean text, extract it; a scan, OCR it; anything damaged or math-heavy, ask for the original.
-5. **Record** the decision on your Import Log ([Job Aids](../reference/job-aids.md)).
+5. **Record** the decision on your Import Log ([Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx)).
 
 ### Extract text from a text PDF
 

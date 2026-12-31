@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Edit and delete page numbers deliberately and review them in the Page Change List.
 
 > [!TIP]
-> **More practice:** [Lab 6: Running Heads and Page Numbers](../labs/lab-6-running-heads-and-page-numbers.md) and the [Page Numbering and Running Head Plan](../reference/job-aids.md).
+> **More practice:** [Lab 6: Running Heads and Page Numbers](../labs/lab-6-running-heads-and-page-numbers.md) and the [Page Numbering and Running Head Plan (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx).
 
 > [!CAUTION]
 > Print page numbers, braille page numbers, and ordinal page positions serve different purposes. Never copy one numbering system into another without checking the book's front matter, preliminary pages, and volume plan.

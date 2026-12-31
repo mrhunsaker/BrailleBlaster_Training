@@ -14,7 +14,7 @@ Suggested total time: about 10.5 hours.
 
 **Prerequisites:** Unit 1, plus Lessons 14 and 15 if you will work from NIMAS or other imported sources.
 
-**Practice beyond the lessons:** a page of Extra Practice Drills follows each lesson. [Lab 4](../labs/lab-4-nimas-style-file.md) follows Lesson 20, [Lab 6](../labs/lab-6-running-heads-and-page-numbers.md) follows Lesson 21, and [Lab 7](../labs/lab-7-relaxation-plan.md) follows Lesson 22. See also the [Job Aids](../reference/job-aids.md) and [Policy and Standards Background](../reference/policy-background.md).
+**Practice beyond the lessons:** a page of Extra Practice Drills follows each lesson. [Lab 4](../labs/lab-4-nimas-style-file.md) follows Lesson 20, [Lab 6](../labs/lab-6-running-heads-and-page-numbers.md) follows Lesson 21, and [Lab 7](../labs/lab-7-relaxation-plan.md) follows Lesson 22. See also the [Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx) and [Policy and Standards Background](../reference/policy-background.md).
 
 ## The production sequence
 
@@ -81,7 +81,7 @@ Suggested total time: about 10.5 hours.
 
 **Prerequisites:** Unit 1, plus Lessons 14 and 15 if you will work from NIMAS or other imported sources.
 
-**Practice beyond the lessons:** a page of Extra Practice Drills follows each lesson. [Lab 4](../labs/lab-4-nimas-style-file.md) follows Lesson 20, [Lab 6](../labs/lab-6-running-heads-and-page-numbers.md) follows Lesson 21, and [Lab 7](../labs/lab-7-relaxation-plan.md) follows Lesson 22. See also the [Job Aids](../reference/job-aids.md) and [Policy and Standards Background](../reference/policy-background.md).
+**Practice beyond the lessons:** a page of Extra Practice Drills follows each lesson. [Lab 4](../labs/lab-4-nimas-style-file.md) follows Lesson 20, [Lab 6](../labs/lab-6-running-heads-and-page-numbers.md) follows Lesson 21, and [Lab 7](../labs/lab-7-relaxation-plan.md) follows Lesson 22. See also the [Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx) and [Policy and Standards Background](../reference/policy-background.md).
 
 ## The production sequence
 

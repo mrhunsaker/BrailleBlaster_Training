@@ -36,17 +36,17 @@ Unit 5 is part of the 54-lesson curriculum, but it is designed for just-in-time 
 | 37–39 | Repairable XML, simplified NIMAS/DTBook, EPUB package, and [multi-format source set](../supplemental-practice/source-files/README.md) |
 | 40 | LaTeX source specimens; [Math and Technical Practice](../supplemental-practice/math-practice/README.md) |
 | 41–42 | Lesson practice and source-inspection checklist; preserve original files and record encoding/OCR uncertainty |
-| 43–44 | [Policy and Standards Background](../reference/policy-background.md); [Job Aids](../reference/job-aids.md) |
-| 45 | [Pagination and Volume Planning Lab](../supplemental-practice/production-challenges/pagination-volume-planning-lab.md); [Multi-volume Textbook](../supplemental-practice/production-challenges/multivolume-textbook.md) |
+| 43–44 | [Policy and Standards Background](../reference/policy-background.md); [Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx) |
+| 45 | [Pagination and Volume Planning Lab (DOCX)](../downloads/supplemental-practice--production-challenges--pagination-volume-planning-lab.docx) · [XLSX workbook](../downloads/supplemental-practice--production-challenges--pagination-volume-planning-lab.xlsx); [Multi-volume Textbook](../supplemental-practice/production-challenges/multivolume-textbook.md) |
 | 46 | [Graphics and Image-Description Practice](../supplemental-practice/graphics-practice/README.md) |
 | 47 | Subject-area lesson decision guide; Energy Field Guide source set |
-| 48 | [Capstone Intake Packet](../supplemental-practice/student-assignments/capstone-intake-packet.md); [Production Handoff Template](../supplemental-practice/student-assignments/production-handoff-template.md) |
+| 48 | [Capstone Intake Packet (DOCX)](../downloads/supplemental-practice--student-assignments--capstone-intake-packet.docx) · [XLSX workbook](../downloads/supplemental-practice--student-assignments--capstone-intake-packet.xlsx); [Production Handoff Template (DOCX)](../downloads/supplemental-practice--student-assignments--production-handoff-template.docx) · [XLSX workbook](../downloads/supplemental-practice--student-assignments--production-handoff-template.xlsx) |
 | 49 | Lesson practice and privacy safeguards in the [Student Assignment Workbook](../supplemental-practice/student-assignments/README.md) |
 | 50 | [Lab 5: Test Page and Embosser](../labs/lab-5-test-page-and-embosser.md) |
 | 51 | Accessible-workflow lesson practice; adapt tasks to the learner's screen reader, braille display, and keyboard setup |
 | 52 | Decision-tree lesson practice; use the [Practice Drill Bank](../reference/drill-bank.md) for short review prompts |
 | 53 | [Seeded-Error Exercises](../supplemental-practice/seeded-errors/README.md); error log and proofreading rubric |
-| 54 | [Production Capstone Brief](../supplemental-practice/production-challenges/capstone-production-brief.md); [Production QA Scorecard](../supplemental-practice/production-challenges/production-qa-scorecard.md) |
+| 54 | [Production Capstone Brief (DOCX)](../downloads/supplemental-practice--production-challenges--capstone-production-brief.docx); [Production QA Scorecard (DOCX)](../downloads/supplemental-practice--production-challenges--production-qa-scorecard.docx) · [XLSX workbook](../downloads/supplemental-practice--production-challenges--production-qa-scorecard.xlsx) |
 
 ## Instructor planning notes
 

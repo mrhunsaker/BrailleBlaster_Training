@@ -16,7 +16,7 @@ By the end of this lesson you will be able to:
 - Verify what the generator produced instead of trusting it blindly.
 
 > [!TIP]
-> **More practice:** the [Production Checklist and Production Log](../reference/job-aids.md).
+> **More practice:** the [Production Checklist and Production Log (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx).
 
 ---
 
