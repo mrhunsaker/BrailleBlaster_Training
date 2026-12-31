@@ -58,7 +58,7 @@ The current BrailleBlaster documentation notes an important exception involving 
 
 Therefore:
 
-> \*\*Do not assume that seeing LaTeX source commands in the original file means those commands will remain visible after import.\*\*
+> **Do not assume that seeing LaTeX source commands in the original file means those commands will remain visible after import.**
 
 The mathematics enters BrailleBlaster's math workflow and must be checked there.
 
@@ -250,7 +250,7 @@ NIMAS is an XML-based standard used for accessible instructional materials.
 
 It is important to distinguish:
 
-> \*\*General XML is not automatically NIMAS.\*\*
+> **General XML is not automatically NIMAS.**
 
 NIMAS has a particular structure and intended use, and BrailleBlaster provides specialized tools for NIMAS files.
 

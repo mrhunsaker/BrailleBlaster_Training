@@ -1,5 +1,7 @@
 # Seeded-Error Exercises
 
+**Where each exercise appears.** Each scenario follows the lesson it practices: E03 after Lesson 3, E01 after Lesson 5, E02 after Lesson 6, E05 after Lesson 7, E04 after Lesson 12, E08 after Lesson 21, E10 after Lesson 22, E09 after Lesson 23, E06 after Lesson 25, E07 after Lesson 27, E11 after Lesson 31, and E12 after Lesson 32. The error log template and the combined proofreading set follow Lesson 32.
+
 Twelve individual defect scenarios are provided as student-facing practice files. A [downloadable DOCX packet](seeded-error-practice-pack.docx) presents all 12 in a structured Word document. They can be assigned separately or combined into a proofreading assessment. The repository also includes a [defect blueprint](seeded-error-set.md) and [student error log template](error-log-template.md) ([DOCX](../../downloads/supplemental-practice--seeded-errors--error-log-template.docx) · [XLSX](../../downloads/supplemental-practice--seeded-errors--error-log-template.xlsx)).
 
 - [E01 — Heading hierarchy](E01-heading-hierarchy.md)

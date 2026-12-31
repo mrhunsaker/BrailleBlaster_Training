@@ -27,11 +27,10 @@ The book has **five instructional units**, followed by applied practice and a ca
 | [Unit 3: Transcriber-Focused Lessons](units/unit-3-transcriber.md) | Lessons 20–24. NIMAS production, running heads, page numbering, transcriber's notes, TOCs, and T-pages |
 | [Unit 4: Specialized Content](units/unit-4-specialized.md) | Lessons 25–32. Tables, page control, images, translation editing, technical codes, line numbers, glossaries, indexes, and proofreading |
 | [Unit 5: Handbook](units/unit-5-handbook.md) | Lessons 33–54. Supplemental source-format, standards, job-management, accessibility, and learning-aid lessons; consult them alongside the core units when relevant |
-| [Applied Labs](labs/index.md) and [Sample Files](samples/index.md) | Nine integrated labs and source specimens for realistic practice |
+| [Applied Practice Guide](labs/index.md) and [Sample Files](samples/index.md) | How practice is placed in the course, plus source specimens. Labs, drills, assignments, and seeded-error exercises follow the lessons they support |
 | [Capstone](capstone/capstone.md) | A full transcription project that integrates the course skills |
 | [Appendix A: Instructor Guide](instructor/index.md) | Teaching notes, session plans, cohort administration, answer keys, and assessment tools |
-| [Appendix B: Supplemental Practice Library](supplemental-practice/README.md) | Student assignments, source-file exercises, seeded errors, math and graphics practice, and production challenges |
-| [Appendix C: Reference Desk](reference/resources.md) | External standards, technical references, shortcuts, job aids, troubleshooting, glossary, and drills |
+| [Appendix B: Reference Desk](reference/resources.md) | External standards, technical references, shortcuts, job aids, troubleshooting, glossary, and drills |
 | [Back Matter](Backmatter/backmatter.md) | Completion guidance, production principles, version control, and attribution |
 
 **Reading order:** Work through Units 1–3 in their listed order. Integrate the independent Lessons 25–32 in Unit 4 according to the placement table on the Unit 4 overview; together, Units 1–4 make up the 32-lesson core. Use the 22 lessons in Unit 5 (Lessons 33–54) as a just-in-time handbook rather than as prerequisites. Complete labs after the relevant lessons and use the capstone as the culminating production task. Return to the appendices as needed.
@@ -58,7 +57,7 @@ Every lesson follows the same pattern, so you always know what to expect:
 - **Teaching a group?** Start with [Appendix A: Instructor Guide](instructor/index.md). Keep instructor answer keys and assessment materials separate from student-facing copies when appropriate.
 
 > [!IMPORTANT]
-> BrailleBlaster changes between releases. This course follows the 3.x documentation. When a menu item has moved in your version, the concept and workflow still apply. Use the \*\*BrailleBlaster User Guide\*\* (\*\*Help > BrailleBlaster User Guide\*\*, or `F1`) to find the renamed item.
+> BrailleBlaster changes between releases. This course follows the 3.x documentation. When a menu item has moved in your version, the concept and workflow still apply. Use the **BrailleBlaster User Guide** (**Help > BrailleBlaster User Guide**, or `F1`) to find the renamed item.
 
 ## About the author
 

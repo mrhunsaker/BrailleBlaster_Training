@@ -1,5 +1,7 @@
 # Source-File Practice Pack
 
+**Where the exercises appear.** The written specimens in this pack appear after the lesson they support: the Word source sample after Lesson 2, the emphasis audit after Lesson 3, structured content after Lesson 6, special structures after Lesson 18, the eBraille review checklist after Lesson 19, table examples after Lesson 25, translation-edit cases after Lesson 28, the glossary and index sample after Lesson 31, the Word and OpenDocument comparison lab after Lesson 36, and the Energy Field Guide master source after Lesson 47. The multi-format source-pack lab follows Lesson 17. This page indexes the whole pack, including the downloadable files that have no page of their own.
+
 - [Download the complete source-file practice bundle](brailleblaster-source-practice-bundle.zip) — ZIP containing clean HTML/XML/LaTeX/CSV examples, intentionally flawed HTML/NIMAS teaching specimens, a wetland-zone SVG, and guided math/graphics tasks.
 
 Synthetic text specimens for import, cleanup, and structure exercises. Preserve an untouched original and work from a copy.

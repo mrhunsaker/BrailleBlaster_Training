@@ -73,11 +73,20 @@ show-hidden-lines = true
 output-file = "BrailleBlaster_Training.tex"
 to = "latex"
 file-scope = true
-number-sections = true
+# Parts, chapters, and sections show only their titles ("Unit 1: Universal
+# Lessons", "Lesson 5: Applying Heading Levels"), with no "Part III",
+# "Chapter 5", or "5.1" labels.
+number-sections = false
 standalone = true
 table-of-contents = true
+# With top-level-division = chapter, toc-depth 2 lists parts, chapters, and
+# sections (lessons) and leaves out subsections (labs, drills, assignments).
+toc-depth = 2
 list-tables = true
 include-in-header = ["src/pdf-style.tex"]
+# pdf-tables.lua sizes table columns from their content. pdf-sections.lua
+# starts each section on a new page.
+filters = ["src/pdf-tables.lua", "src/pdf-sections.lua"]
 
 [output.pandoc.profile.tex.variables]
 mainfont = "DejaVu Sans"

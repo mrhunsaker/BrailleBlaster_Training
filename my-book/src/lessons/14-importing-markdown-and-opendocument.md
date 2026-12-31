@@ -54,7 +54,7 @@ These formats are not interchangeable.
 
 #### The most important rule
 
-> \*\*The file extension tells you how the source is encoded; the source structure tells you what BrailleBlaster can preserve.\*\*
+> **The file extension tells you how the source is encoded; the source structure tells you what BrailleBlaster can preserve.**
 
 Opening a source file is only the beginning of the transcription process. After importing, the transcriber must inspect the structure and verify that the resulting braille is correct.
 

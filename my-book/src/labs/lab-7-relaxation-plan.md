@@ -55,7 +55,7 @@ For each, decide which control applies and why.
 3. **For the mathematics.** Flag true math with `Ctrl+M` and choose Inline or Block, using the rule from [Lesson 7](../lessons/07-math-translation-toggle.md).
 
 > [!NOTE]
-> Changing the Translation Settings re-translates the \*\*whole document\*\*, so set the Braille Standard and Relax Level once, first, and then apply the selection-level controls. If you reverse the order, check that the settings change has not altered your selections.
+> Changing the Translation Settings re-translates the **whole document**, so set the Braille Standard and Relax Level once, first, and then apply the selection-level controls. If you reverse the order, check that the settings change has not altered your selections.
 
 ### Pass 4: Verify
 

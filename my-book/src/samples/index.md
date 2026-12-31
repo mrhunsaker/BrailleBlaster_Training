@@ -8,7 +8,7 @@ The lessons give you practice text to copy and paste. Several topics also need *
 - Or choose individual files from the tables on this page.
 
 > [!IMPORTANT]
-> These files were generated for this course by `scripts/build_samples.py` in the repository. They are \*\*practice files\*\*, not production files. We confirmed their structure with other software (for example, that the well-structured Word file really contains Heading 1, 2, and 3 styles), but we have not opened every file in every BrailleBlaster release. When BrailleBlaster does something different from what a lab expects, \*\*record what you see\*\* and treat it as a finding. That is exactly the habit [Lesson 16](../lessons/16-choosing-an-import-workflow.md) teaches.
+> These files were generated for this course by `scripts/build_samples.py` in the repository. They are **practice files**, not production files. We confirmed their structure with other software (for example, that the well-structured Word file really contains Heading 1, 2, and 3 styles), but we have not opened every file in every BrailleBlaster release. When BrailleBlaster does something different from what a lab expects, **record what you see** and treat it as a finding. That is exactly the habit [Lesson 16](../lessons/16-choosing-an-import-workflow.md) teaches.
 
 ## Word documents (Lessons 2 and 12, Lab 1)
 
@@ -43,7 +43,7 @@ Open files 01 and 02 side by side. They hold the same words and look nearly iden
 The content has two chapters, level-2 sections, a nested list, print page numbers, a sidebar, a publisher production note, a figure with a caption, and one MathML fraction.
 
 > [!NOTE]
-> This is a \*\*NIMAS-style\*\* teaching file. It has not been validated as a NIMAC file set. Real NIMAS files come to your agency through the NIMAC or your state. When you have access to one, repeat Lab 4 with it. See [Policy and Standards Background](../reference/policy-background.md).
+> This is a **NIMAS-style** teaching file. It has not been validated as a NIMAC file set. Real NIMAS files come to your agency through the NIMAC or your state. When you have access to one, repeat Lab 4 with it. See [Policy and Standards Background](../reference/policy-background.md).
 
 ## Test cases for import problems (Handbook, Lessons 33 to 40)
 
@@ -70,9 +70,9 @@ The play and the poem were written for this course, so you can reuse them freely
 
 These are optional extension resources and are not required course assignments:
 
-- [Extra Practice Drills](../reference/extra-practice-drills.md) — 20 additional prompts for each of Lessons 1–32. This drill bank has not been extended to Lessons 33–54; those Handbook lessons provide their own integrated practice.
+- [Extra Practice Drills](../labs/index.md#extra-practice-drills) — 20 additional prompts after each of Lessons 1–32. This drill bank has not been extended to Lessons 33–54; those Handbook lessons provide their own integrated practice.
 - [Student Job Aids and Logbooks](../reference/student-job-aids-and-logbooks.md) — intake, import verification, page/embosser setup, production passes, and reusable logs.
-- [Expanded Supplemental Practice Library](../supplemental-practice/README.md) — 16 assignments, source specimens, math and graphics practice, production challenges, and 12 seeded-error exercises.
+- [Practice Library Guide](../supplemental-practice/README.md) — 16 assignments, source specimens, math and graphics practice, production challenges, and 12 seeded-error exercises.
 - [Instructor Answer Keys and Teaching Resources](../instructor/answer-keys/README.md) — separate instructor-facing evaluation guidance; distribute independently when needed.
 
 ## Rebuilding the files

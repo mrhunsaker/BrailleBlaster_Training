@@ -2,6 +2,8 @@
 
 This map directs instructors to supplemental practice that extends the numbered lessons. It does not replace the lesson exercises, integrated practice, or answer keys.
 
+In the course text, this material now appears directly after the lesson it supports, together with the extra practice drills (Lessons 1 to 32) and the integrated labs. Labs follow the last lesson they need: Labs 1 and 8 after Lesson 12, Lab 5 after Lesson 13, Lab 2 after Lesson 16, Lab 3 after Lesson 17, Lab 9 after Lesson 18, Lab 4 after Lesson 20, Lab 6 after Lesson 21, and Lab 7 after Lesson 22. Course-wide records (practical assessment, portfolio, and completion checklist) are in the Capstone part.
+
 ## Core sequence: Lessons 1–32
 
 | Lesson | Supplemental resources |

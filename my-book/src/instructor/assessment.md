@@ -42,7 +42,7 @@ Adjust to suit your program. For a certificate of completion, a capstone total o
 
 ## Supplemental assessment resources
 
-The [expanded supplemental practice library](../supplemental-practice/README.md) includes 16 applied assignments, 12 seeded-error scenarios, math and technical practice, graphics decision exercises, production challenges, and instructor materials. Use the [practice rubric](assessment-rubrics/practice-assignment-rubric.md), [QA rubric](assessment-rubrics/proofreading-qa-rubric.md), and [capstone rubric](capstone-rubric.md) for consistent evaluation. Instructor answer keys should be distributed separately if students can access the repository.
+The [practice library](../supplemental-practice/README.md) (placed after the lessons it supports) includes 16 applied assignments, 12 seeded-error scenarios, math and technical practice, graphics decision exercises, production challenges, and instructor materials. Use the [practice rubric](assessment-rubrics/practice-assignment-rubric.md), [QA rubric](assessment-rubrics/proofreading-qa-rubric.md), and [capstone rubric](capstone-rubric.md) for consistent evaluation. Instructor answer keys should be distributed separately if students can access the repository.
 
 ## Instructor-led practical assessment
 

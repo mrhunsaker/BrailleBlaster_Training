@@ -6,6 +6,21 @@ All notable changes to this curriculum are recorded here. The format follows [Ke
 
 ## [Unreleased]
 
+### Changed (PDF layout)
+- Parts, chapters, and sections show only their titles. The "Part III", "Chapter 5", and "5.1" labels are gone, so a lesson reads "Lesson 5: Applying Heading Levels". The change is `number-sections = false` in `book.toml`.
+- The table of contents lists parts, chapters, and sections (lessons) and no subsections (`toc-depth = 2`).
+- Every section, and every practice item that follows a lesson, starts on a new page (`src/pdf-sections.lua`).
+- Table column widths are computed from the content of the cells instead of the dashes in the Markdown separator row (`src/pdf-tables.lua`). Overfull-box warnings fell from 340 to 140.
+- About the Author is now a regular chapter in the Back Matter part, so it matches every other entry in the table of contents.
+- The five unit overview chapters are retitled "Unit N Overview and Checkpoint" so they no longer repeat the part titles.
+- Fixed backslash-escaped bold and italic markers that printed literal asterisks inside admonitions and callouts, and added a `check_book.py` rule so they cannot return.
+
+### Changed (reading order)
+- Applied labs (Labs 1 to 9), the Extra Practice Drills, and the whole former Appendix B (assignments A01 to A16, seeded-error exercises, source specimens, math, graphics, and production practice) now appear directly after the lesson each one supports. `reference/extra-practice-drills.md` is split into one page per lesson (`extra-drills/`), and the A01 to A16 briefs are split out of the assignment workbook into their own pages. Course-wide records (practical assessment, portfolio, completion checklist) moved into the Capstone part.
+- Appendix B was removed, and the Reference Desk appendix is now Appendix B.
+- The labs index is now the Applied Practice Guide, and the Practice Library Guide and the group overview pages say where each item now appears.
+- Resolved committed merge-conflict markers in `SUMMARY.md`.
+
 ### Added
 - **Command-Line Reference** (`reference/command-line.md`) for BrailleBlaster 3.3: the `brailleblaster-cli` launcher, `export brf` and `export pef`, braille profiles, exit codes, and batch examples. A command-line section with practice and answer key in Lesson 13, and a batch-safety section in Lesson 49.
 - Six Key Mode in the Table Editor (Lesson 25): a table-entry type chart, a how-to, practice Table E, and answer key.

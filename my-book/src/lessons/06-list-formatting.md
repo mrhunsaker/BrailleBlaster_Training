@@ -40,7 +40,7 @@ A list with no subentries is a **simple list**. Per BF2016 Sec. 8.3.1, use **1-3
 
 A **nested list** is a list within a list: it has main entries and at least one level of subentries (BF2016 Sec. 8.5.1). The margin rule, stated in BF2016 Sec. 8.5.1(b), is simple and completely regular:
 
-> The main entry begins in cell 1. Each subentry level begins two cells to the right of the previous level. \*\*All runovers begin two cells to the right of the farthest indented subentry\*\* — the same runover cell is shared by every level in that list.
+> The main entry begins in cell 1. Each subentry level begins two cells to the right of the previous level. **All runovers begin two cells to the right of the farthest indented subentry** — the same runover cell is shared by every level in that list.
 
 This gives a clean formula. For a list nested **n** levels deep:
 

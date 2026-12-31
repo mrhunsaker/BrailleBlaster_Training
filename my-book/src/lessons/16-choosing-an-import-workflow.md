@@ -543,7 +543,7 @@ An EPUB is a packaged electronic publication, not simply another form of XML or 
 
 Whether the source is Markdown, ODT, LaTeX, XML, NIMAS, or EPUB, the transcriber remains responsible for verifying the final braille.
 
-> \*\*The extension tells you how the source is encoded; the source structure tells you what BrailleBlaster can preserve.\*\*
+> **The extension tells you how the source is encoded; the source structure tells you what BrailleBlaster can preserve.**
 
 ---
 

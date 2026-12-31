@@ -1,6 +1,8 @@
-# Expanded Supplemental Practice Library
+# Practice Library Guide
 
-This library extends existing lessons with independent student practice and instructor implementation resources. It complements rather than replaces lesson demonstrations and labs.
+This library extends the lessons with independent student practice and instructor implementation resources. It complements rather than replaces lesson demonstrations and labs.
+
+**Where each piece appears.** Almost everything in the library now sits directly after the lesson it supports, so you can read the lesson and do the practice without turning back. Each overview page below says where its exercises are. Assignments A01 to A16 appear after the lessons they practice. Seeded-error exercises E01 to E12 do the same. The capstone brief, practical assessment, competency portfolio, and completion records are in the [Capstone](../capstone/capstone.md) part. The [lesson-to-resource map](../instructor/lesson-resource-map.md) lists every placement.
 
 ## Student resources
 - [Assignment workbook](student-assignments/README.md)

@@ -112,6 +112,17 @@ for file_path in files:
         if re.search(pattern, text):
             errors.append(f"{file_path}: contains known-bad text /{pattern}/")
 
+    # Admonitions must apply bold and italics. A backslash before an asterisk
+    # shows the asterisk literally in both the HTML book and the PDF.
+    in_admonition = False
+    for number, line in enumerate(text.splitlines(), 1):
+        if re.match(r"^>\s*\[!(?:NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]\s*$", line):
+            in_admonition = True
+        elif not line.startswith(">"):
+            in_admonition = False
+        elif in_admonition and re.search(r"\\\*", line):
+            errors.append(f"{file_path}:{number}: escaped asterisk inside an admonition (bold or italics will not render)")
+
     scan = markdown_scan(text)
     for match in re.finditer(r"\]\(([^)\s]*)\)", scan):
         target = match.group(1)

@@ -1,4 +1,4 @@
-# Unit 3: Transcriber-Focused Lessons
+# Unit 3 Overview and Checkpoint
 
 Unit 3 follows a complete book through the production workflow. These are the tools that separate a good set of braille pages from a finished, professional braille volume: structured imports, correct page numbers, notes to the reader, a table of contents that matches the volumes, and transcriber-generated front matter.
 
@@ -14,7 +14,7 @@ Suggested total time: about 10.5 hours.
 
 **Prerequisites:** Unit 1, plus Lessons 14 and 15 if you will work from NIMAS or other imported sources.
 
-**Practice beyond the lessons:** [Labs 4 and 6](../labs/index.md), the [Job Aids](../reference/job-aids.md), and [Policy and Standards Background](../reference/policy-background.md).
+**Practice beyond the lessons:** a page of Extra Practice Drills follows each lesson. [Lab 4](../labs/lab-4-nimas-style-file.md) follows Lesson 20, [Lab 6](../labs/lab-6-running-heads-and-page-numbers.md) follows Lesson 21, and [Lab 7](../labs/lab-7-relaxation-plan.md) follows Lesson 22. See also the [Job Aids](../reference/job-aids.md) and [Policy and Standards Background](../reference/policy-background.md).
 
 ## The production sequence
 
@@ -28,7 +28,7 @@ The lessons follow the order you will actually work in:
 6. **Proofread,** then emboss or export.
 
 > [!IMPORTANT]
-> \*\*Check where your tools are.\*\* Lessons 23 and 24 use the TOC Builder, Volume Manager, and T-Page Generator. In the current 3.x source these three live in a hidden \*\*Debug\*\* menu (press `Ctrl+Shift+` ` to show it), and the 3.x User Guide does not describe them. Each lesson says how to find them and gives a manual method for when they are missing.
+> **Check where your tools are.** Lessons 23 and 24 use the TOC Builder, Volume Manager, and T-Page Generator. In the current 3.x source these three live in a hidden **Debug** menu (press `Ctrl+Shift+` ` to show it), and the 3.x User Guide does not describe them. Each lesson says how to find them and gives a manual method for when they are missing.
 
 > [!IMPORTANT]
 > A generator or an automatic import saves time but never removes the need to proofread. Every lesson in this unit ends with verification.
@@ -81,7 +81,7 @@ Suggested total time: about 10.5 hours.
 
 **Prerequisites:** Unit 1, plus Lessons 14 and 15 if you will work from NIMAS or other imported sources.
 
-**Practice beyond the lessons:** [Labs 4 and 6](../labs/index.md), the [Job Aids](../reference/job-aids.md), and [Policy and Standards Background](../reference/policy-background.md).
+**Practice beyond the lessons:** a page of Extra Practice Drills follows each lesson. [Lab 4](../labs/lab-4-nimas-style-file.md) follows Lesson 20, [Lab 6](../labs/lab-6-running-heads-and-page-numbers.md) follows Lesson 21, and [Lab 7](../labs/lab-7-relaxation-plan.md) follows Lesson 22. See also the [Job Aids](../reference/job-aids.md) and [Policy and Standards Background](../reference/policy-background.md).
 
 ## The production sequence
 
@@ -95,7 +95,7 @@ The lessons follow the order you will actually work in:
 6. **Proofread,** then emboss or export.
 
 > [!IMPORTANT]
-> \*\*Check where your tools are.\*\* Lessons 23 and 24 use the TOC Builder, Volume Manager, and T-Page Generator. In the current 3.x source these three live in a hidden \*\*Debug\*\* menu (press `Ctrl+Shift+` ` to show it), and the 3.x User Guide does not describe them. Each lesson says how to find them and gives a manual method for when they are missing.
+> **Check where your tools are.** Lessons 23 and 24 use the TOC Builder, Volume Manager, and T-Page Generator. In the current 3.x source these three live in a hidden **Debug** menu (press `Ctrl+Shift+` ` to show it), and the 3.x User Guide does not describe them. Each lesson says how to find them and gives a manual method for when they are missing.
 
 > [!IMPORTANT]
 > A generator or an automatic import saves time but never removes the need to proofread. Every lesson in this unit ends with verification.

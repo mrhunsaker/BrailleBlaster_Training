@@ -36,6 +36,16 @@ Menu paths and shortcuts change between releases, so the version matters.
 | `project-docs/` | Project records: the curriculum review, the verification log, findings for the BrailleBlaster project, and the professionalization roadmap. |
 | `.github/` | Workflows and templates. |
 
+## How the PDF layout is controlled
+
+The PDF is compiled straight from the file that `mdbook-pandoc` writes. Do not edit the generated `.tex`. Change the layout in these places instead:
+
+- `my-book/src/pdf-style.tex` is the LaTeX preamble template: page geometry, fonts, headers, admonition boxes, and table styling.
+- `my-book/book.toml` (`[output.pandoc.profile.tex]`) controls numbering, table-of-contents depth, and which Pandoc filters run.
+- `my-book/src/pdf-tables.lua` sizes table columns from their content. `my-book/src/pdf-sections.lua` starts sections on new pages.
+- `my-book/scripts/admonitions_pre.py` turns `> [!NOTE]`-style blocks into LaTeX environments, and `cleanup_admonition.sh` finishes the conversion.
+- The order and nesting in `my-book/src/SUMMARY.md` decide the reading order. A page nested under a lesson follows that lesson in both the HTML book and the PDF.
+
 ## Standards for content
 
 - Cite *Braille Formats 2016* sections where a rule is stated.

@@ -1,4 +1,4 @@
-# Unit 2: Advanced Lessons
+# Unit 2 Overview and Checkpoint
 
 Unit 2 is for learners who have mastered the basics and now meet the full variety of real source material. It covers the many file formats BrailleBlaster can open, the conversion engine behind them, structures that need special treatment, and the newest braille file format.
 
@@ -15,11 +15,11 @@ Suggested total time: about 11 hours.
 
 **Prerequisite:** Unit 1, or equivalent experience.
 
-**Practice beyond the lessons:** [Labs 2, 3, and 9](../labs/index.md) use the [sample files](../samples/index.md), including a LaTeX file and an EPUB.
+**Practice beyond the lessons:** a page of Extra Practice Drills follows each lesson. [Lab 2](../labs/lab-2-import-comparison.md) follows Lesson 16, [Lab 3](../labs/lab-3-when-latex-misbehaves.md) follows Lesson 17, and [Lab 9](../labs/lab-9-special-structures.md) follows Lesson 18. They use the [sample files](../samples/index.md), including a LaTeX file and an EPUB.
 
 ## The big idea of this unit
 
-> \*\*Importing is not transcribing.\*\* A file that opens is only a starting point. Every format carries a different amount of real structure, and your job is to find out what survived and fix what did not.
+> **Importing is not transcribing.** A file that opens is only a starting point. Every format carries a different amount of real structure, and your job is to find out what survived and fix what did not.
 
 Lessons 14 to 17 build that mindset across seven formats. Lesson 18 applies the same principle to structures that look different in print than they should in braille: you preserve the *function* of boxes, plays, poems, and deep lists, not their appearance. Lesson 19 looks ahead to where braille files are heading.
 
@@ -72,11 +72,11 @@ Suggested total time: about 11 hours.
 
 **Prerequisite:** Unit 1, or equivalent experience.
 
-**Practice beyond the lessons:** [Labs 2, 3, and 9](../labs/index.md) use the [sample files](../samples/index.md), including a LaTeX file and an EPUB.
+**Practice beyond the lessons:** a page of Extra Practice Drills follows each lesson. [Lab 2](../labs/lab-2-import-comparison.md) follows Lesson 16, [Lab 3](../labs/lab-3-when-latex-misbehaves.md) follows Lesson 17, and [Lab 9](../labs/lab-9-special-structures.md) follows Lesson 18. They use the [sample files](../samples/index.md), including a LaTeX file and an EPUB.
 
 ## The big idea of this unit
 
-> \*\*Importing is not transcribing.\*\* A file that opens is only a starting point. Every format carries a different amount of real structure, and your job is to find out what survived and fix what did not.
+> **Importing is not transcribing.** A file that opens is only a starting point. Every format carries a different amount of real structure, and your job is to find out what survived and fix what did not.
 
 Lessons 14 to 17 build that mindset across seven formats. Lesson 18 applies the same principle to structures that look different in print than they should in braille: you preserve the *function* of boxes, plays, poems, and deep lists, not their appearance. Lesson 19 looks ahead to where braille files are heading.
 

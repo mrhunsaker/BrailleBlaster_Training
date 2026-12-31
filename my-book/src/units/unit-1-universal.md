@@ -1,4 +1,4 @@
-# Unit 1: Universal Lessons
+# Unit 1 Overview and Checkpoint
 
 Unit 1 covers the skills that **every** BrailleBlaster user needs, whether you transcribe one worksheet a month or a textbook a week. It moves from finding your way around the program, through formatting text and structure, into mathematics, and ends with the tools that get finished braille onto paper.
 
@@ -20,7 +20,7 @@ Unit 1 covers the skills that **every** BrailleBlaster user needs, whether you t
 
 Suggested total time: about 30 hours.
 
-**Practice beyond the lessons:** the [Drill Bank](../reference/drill-bank.md) has quick items for Lessons 3 to 8, and [Labs 1, 5, 7, and 8](../labs/index.md) put several lessons to work on real files.
+**Practice beyond the lessons:** a page of Extra Practice Drills follows each lesson. The [Drill Bank](../reference/drill-bank.md) has quick items for Lessons 3 to 8. [Lab 1](../labs/lab-1-rescue-word-document.md) and [Lab 8](../labs/lab-8-find-and-replace-cleanup.md) follow Lesson 12, and [Lab 5](../labs/lab-5-test-page-and-embosser.md) follows Lesson 13. They put several lessons to work on real files.
 
 ## How the unit is organized
 
