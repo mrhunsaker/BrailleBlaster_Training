@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Keep a maintenance log, and know when to stop and call the manufacturer or a technician.
 
 > [!TIP]
-> **Template:** the **Embosser Maintenance Log** and **Pre-Flight Checklist** are in the [Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx) as Aid 12.
+> **Template:** the **Embosser Maintenance Log** and **Pre-Flight Checklist** are in the [Job Aids](../reference/job-aids.md) as Aid 12.
 
 > [!CAUTION]
 > Never reach into a powered embosser, bypass an interlock, or attempt an internal repair while the machine is energized. Follow the manufacturer's safety and maintenance instructions, and stop work when a fault requires a qualified technician.

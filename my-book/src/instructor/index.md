@@ -11,11 +11,11 @@ This guide is for anyone teaching the course to a group, whether you are a unive
 - **Teaching notes** for [Unit 1](unit-1.md), [Unit 2](unit-2.md), [Unit 3](unit-3.md), [Unit 4](unit-4.md), and [Unit 5](unit-5.md): a demonstration idea, tips and pitfalls, a check for understanding, and an extension for each lesson.
 - **[Session Plans](session-plans.md):** fifteen ready-to-run sessions that use the drills and labs.
 - **[Cohort Management Toolkit](cohort-management/README.md):** separate reusable templates for pacing, learner progress, attendance, competency review, and end-of-course reporting.
-- **[Consolidated Course Delivery Toolkit (DOCX)](../downloads/instructor--course-delivery-toolkit.docx) · [XLSX workbook](../downloads/instructor--course-delivery-toolkit.xlsx):** combined operating guidance, shared status definitions, calculation rules, privacy safeguards, and copy-ready cohort report.
+- **[Consolidated Course Delivery Toolkit](course-delivery-toolkit.md):** combined operating guidance, shared status definitions, calculation rules, privacy safeguards, and copy-ready cohort report.
 - **[Assessment and Grading](assessment.md):** how to use answer keys, unit checkpoints, and the capstone rubric.
 - **[Practical Assessment Delivery Guide](practical-assessment-delivery-guide.md), [Standardized Evaluator Prompts](practical-assessment-standardized-prompts.md), and [Expected Evidence Reference](practical-assessment-expected-evidence.md):** consistent administration and scoring of the instructor-led practical.
 - **[Lesson-to-Resource Map](lesson-resource-map.md):** where supplemental assignments extend each lesson.
-- **[Assessment Bank](assessment-bank.md)** and [Capstone Rubric (DOCX)](../downloads/instructor--capstone-rubric.docx) · [XLSX workbook](../downloads/instructor--capstone-rubric.xlsx).
+- **[Assessment Bank](assessment-bank.md)** and [Capstone Rubric](capstone-rubric.md).
 - [Instructor Answer Keys](answer-keys/README.md), [Assessment Rubrics](assessment-rubrics/README.md), [Demonstration Guides](demonstration-guides/README.md), and [Troubleshooting Casebook](troubleshooting/README.md).
 
 ## The teaching philosophy

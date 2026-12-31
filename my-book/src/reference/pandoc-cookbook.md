@@ -105,7 +105,7 @@ The official guide names **TeX4HT** as an example of a LaTeX-to-HTML converter t
 
 ## After any conversion
 
-Treat the converted file as a **new import**. Complete an Import Log ([Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx)), check headings, lists, emphasis, and every equation in the Braille View, and keep the original source untouched.
+Treat the converted file as a **new import**. Complete an Import Log ([Job Aids](job-aids.md)), check headings, lists, emphasis, and every equation in the Braille View, and keep the original source untouched.
 
 ## Advanced: preview what BrailleBlaster will receive
 

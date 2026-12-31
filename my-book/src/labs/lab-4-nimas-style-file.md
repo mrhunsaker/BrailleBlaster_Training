@@ -1,6 +1,6 @@
 # Lab 4: A NIMAS-Style File, Start to Finish
 
-**Time:** about 90 minutes. **Needs:** [Lesson 20](../lessons/20-nimas-production-files.md). **Files:** `nimas-style-sample.zip` from the [sample files](../samples/index.md). **Job aids:** the Import Log and the Production Checklist in [Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx).
+**Time:** about 90 minutes. **Needs:** [Lesson 20](../lessons/20-nimas-production-files.md). **Files:** `nimas-style-sample.zip` from the [sample files](../samples/index.md). **Job aids:** the Import Log and the Production Checklist in [Job Aids](../reference/job-aids.md).
 
 > [!WARNING]
 > A well-formed DTBook file is not necessarily a complete or correct NIMAS package. Check the package manifest, referenced resources, and actual textbook content as well as the XML syntax.

@@ -14,7 +14,7 @@ A learner is ready to complete the course when they can independently:
 6. Identify, document, correct, and verify defects.
 7. Hand off the source, deliverables, and quality records so another qualified person can continue the work.
 
-Use the [course completion checklist (DOCX)](../downloads/supplemental-practice--student-assignments--course-completion-checklist.docx) · [XLSX workbook](../downloads/supplemental-practice--student-assignments--course-completion-checklist.xlsx), [capstone assessment](../capstone/capstone.md), and instructor assessment materials to record evidence. Attendance or completion of exercises alone does not establish production competency.
+Use the [course completion checklist](../supplemental-practice/student-assignments/course-completion-checklist.md), [capstone assessment](../capstone/capstone.md), and instructor assessment materials to record evidence. Attendance or completion of exercises alone does not establish production competency.
 
 ## Production and accessibility principles
 

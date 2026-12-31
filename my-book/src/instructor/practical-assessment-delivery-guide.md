@@ -5,7 +5,7 @@
 
 ## Purpose
 
-This guide standardizes delivery of the five-station [Instructor-Led Practical Assessment (DOCX)](../downloads/supplemental-practice--student-assignments--instructor-led-practical-assessment.docx). It aligns the practical with the course's four instructional units and gives evaluators a repeatable sequence for setup, observation, scoring, and feedback.
+This guide standardizes delivery of the five-station [Instructor-Led Practical Assessment](../supplemental-practice/student-assignments/instructor-led-practical-assessment.md). It aligns the practical with the course's four instructional units and gives evaluators a repeatable sequence for setup, observation, scoring, and feedback.
 
 ## Competency map
 
@@ -55,9 +55,9 @@ Total scheduled time: 160 minutes. Allow additional time where accommodations or
 
 ## Scoring and outcome
 
-Use the [Evaluator Score Sheet (DOCX)](../downloads/instructor--assessment-rubrics--evaluator-score-sheet.docx) · [XLSX workbook](../downloads/instructor--assessment-rubrics--evaluator-score-sheet.xlsx) and [Observation Checklist (DOCX)](../downloads/instructor--assessment-rubrics--observation-checklist.docx) · [XLSX workbook](../downloads/instructor--assessment-rubrics--observation-checklist.xlsx). Apply the published passing threshold consistently. The numeric score does not override the critical-defect gate.
+Use the [Evaluator Score Sheet](assessment-rubrics/evaluator-score-sheet.md) and [Observation Checklist](assessment-rubrics/observation-checklist.md). Apply the published passing threshold consistently. The numeric score does not override the critical-defect gate.
 
-A conditional result requires a written [Remediation and Retest Record (DOCX)](../downloads/instructor--assessment-rubrics--remediation-retest-form.docx) · [XLSX workbook](../downloads/instructor--assessment-rubrics--remediation-retest-form.xlsx). Retest with a fresh or equivalent specimen and reassess the competency, rather than merely asking the candidate to correct the original work.
+A conditional result requires a written [Remediation and Retest Record](assessment-rubrics/remediation-retest-form.md). Retest with a fresh or equivalent specimen and reassess the competency, rather than merely asking the candidate to correct the original work.
 
 ## Debrief protocol
 

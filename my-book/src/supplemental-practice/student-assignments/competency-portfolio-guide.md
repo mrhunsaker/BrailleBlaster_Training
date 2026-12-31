@@ -8,12 +8,12 @@ The portfolio is a curated record of demonstrated production judgment. It connec
 
 1. Create a clearly named folder for the course and a subfolder for each unit.
 2. Preserve original source files unchanged. Store working copies separately.
-3. For each substantial task, complete an [evidence log (DOCX)](../../downloads/supplemental-practice--student-assignments--competency-evidence-log.docx) · [XLSX workbook](../../downloads/supplemental-practice--student-assignments--competency-evidence-log.xlsx).
+3. For each substantial task, complete an [evidence log](competency-evidence-log.md).
 4. Keep the source version, BrailleBlaster project version, and exported deliverable identifiable.
 5. Select evidence that demonstrates a competency, not merely that a task was attempted.
-6. Request instructor review and record the decision on the [skills sign-off sheet (DOCX)](../../downloads/supplemental-practice--student-assignments--competency-skills-signoff.docx) · [XLSX workbook](../../downloads/supplemental-practice--student-assignments--competency-skills-signoff.xlsx).
-7. For major assignments and the capstone, complete a [project review record (DOCX)](../../downloads/supplemental-practice--student-assignments--project-review-record.docx) · [XLSX workbook](../../downloads/supplemental-practice--student-assignments--project-review-record.xlsx).
-8. Use the [course-completion checklist (DOCX)](../../downloads/supplemental-practice--student-assignments--course-completion-checklist.docx) · [XLSX workbook](../../downloads/supplemental-practice--student-assignments--course-completion-checklist.xlsx) to identify gaps before final review.
+6. Request instructor review and record the decision on the [skills sign-off sheet](competency-skills-signoff.md).
+7. For major assignments and the capstone, complete a [project review record](project-review-record.md).
+8. Use the [course-completion checklist](course-completion-checklist.md) to identify gaps before final review.
 
 ## What counts as evidence
 

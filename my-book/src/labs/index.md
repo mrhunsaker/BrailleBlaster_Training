@@ -15,13 +15,13 @@ Practice no longer sits in a separate part of the book. It follows the lesson it
 4. **Integrated labs**, which combine several tools on one realistic job.
 5. **Assignments** (A01 to A16), which are the graded or portfolio work.
 
-Course-wide material is gathered at the end of the course. The capstone brief, the practical assessment, the competency portfolio, and the completion checklist are in the [Capstone](../capstone/capstone.md) part. The [Practice Library Guide](../supplemental-practice/README.md), the [Student Assignment Workbook](../supplemental-practice/student-assignments/README.md), the [sample files](../samples/index.md), and the [job aids (DOCX)](../downloads/reference--student-job-aids-and-logbooks.docx) · [XLSX workbook](../downloads/reference--student-job-aids-and-logbooks.xlsx) stay together in this part.
+Course-wide material is gathered at the end of the course. The capstone brief, the practical assessment, the competency portfolio, and the completion checklist are in the [Capstone](../capstone/capstone.md) part. The [Practice Library Guide](../supplemental-practice/README.md), the [Student Assignment Workbook](../supplemental-practice/student-assignments/README.md), the [sample files](../samples/index.md), and the [job aids](../reference/student-job-aids-and-logbooks.md) stay together in this part.
 
 ## How labs differ from lessons
 
 - A lesson has an answer key. A lab has **expected observations** and **debrief questions**, because real files rarely behave in exactly one way.
 - Labs ask you to **record what you see**. If BrailleBlaster does something different from the lab's expectation, that is useful information. Write it down, check the [Troubleshooting](../reference/troubleshooting.md) page, and tell your instructor.
-- Labs use the printable [Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx) for logs and plans.
+- Labs use the printable [Job Aids](../reference/job-aids.md) for logs and plans.
 
 ## The labs
 

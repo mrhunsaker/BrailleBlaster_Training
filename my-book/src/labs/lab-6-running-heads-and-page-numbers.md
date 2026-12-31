@@ -1,6 +1,6 @@
 # Lab 6: Running Heads and Page Numbers
 
-**Time:** about 60 minutes. **Needs:** [Lesson 21](../lessons/21-running-heads-and-page-numbers.md). **File:** `running-heads-multichapter.txt` from the [sample files](../samples/index.md). **Job aid:** the Page Numbering and Running Head Plan in [Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx).
+**Time:** about 60 minutes. **Needs:** [Lesson 21](../lessons/21-running-heads-and-page-numbers.md). **File:** `running-heads-multichapter.txt` from the [sample files](../samples/index.md). **Job aid:** the Page Numbering and Running Head Plan in [Job Aids](../reference/job-aids.md).
 
 > [!IMPORTANT]
 > Keep print-page references and braille-page numbering separate throughout the exercise. Verify preliminary pages and page changes before judging the running head or page-number sequence.

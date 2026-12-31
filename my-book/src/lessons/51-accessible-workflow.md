@@ -18,7 +18,7 @@ By the end of this lesson you will be able to:
 - Report an accessibility barrier so that it can be fixed.
 
 > [!TIP]
-> **Template:** the **Accessibility Test Log** is in the [Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx) as Aid 13.
+> **Template:** the **Accessibility Test Log** is in the [Job Aids](../reference/job-aids.md) as Aid 13.
 
 > [!IMPORTANT]
 > Do not assume that one person's assistive-technology setup represents every learner's setup. Test the actual operating system, screen reader, braille display, and BrailleBlaster release together, and provide an equivalent route when a control is inaccessible.

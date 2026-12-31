@@ -21,7 +21,7 @@ By the end of this lesson you will be able to:
 > **Handbook:** [Lesson 53](53-error-gallery.md) is a gallery of common errors by symptom, [Lesson 51](51-accessible-workflow.md) covers proofreading by sight, speech, and touch, and [Lesson 54](54-a-model-job-capstone-walkthrough.md) shows a completed error log.
 
 > [!TIP]
-> **More practice:** the **Proofreading Error Log** in the [Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx), and the [Production Checklist (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx).
+> **More practice:** the **Proofreading Error Log** in the [Job Aids](../reference/job-aids.md), and the [Production Checklist](../reference/job-aids.md).
 
 > [!WARNING]
 > A clean-looking Print View or a successful export does not establish that the braille is correct. Proofread the source, structure, translation, page layout, and final BRF in separate passes; a single pass tends to miss errors outside its immediate focus.

@@ -32,7 +32,7 @@ Because the lessons are independent, instructors often **interleave** them with 
 | [27: Images and Tactile Graphics](../lessons/27-images-and-tactile-graphics.md) | Lesson 22 | It needs Transcriber's Notes and page control |
 | [32: Proofreading and Quality Assurance](../lessons/32-proofreading-and-quality-assurance.md) | Lesson 24, and before the Capstone | It brings every earlier skill together |
 
-**Practice beyond the lessons:** a page of Extra Practice Drills follows each lesson, and Lesson 32 is followed by the seeded-error proofreading exercises and Assignment A15. The [Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx) include a Proofreading Error Log.
+**Practice beyond the lessons:** a page of Extra Practice Drills follows each lesson, and Lesson 32 is followed by the seeded-error proofreading exercises and Assignment A15. The [Job Aids](../reference/job-aids.md) include a Proofreading Error Log.
 
 ## A note on tools that are hidden in 3.x
 

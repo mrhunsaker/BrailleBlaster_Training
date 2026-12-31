@@ -1,6 +1,6 @@
 # Lab 2: Import Comparison Lab
 
-**Time:** about 90 minutes. **Needs:** [Lessons 14](../lessons/14-importing-markdown-and-opendocument.md), [15](../lessons/15-importing-latex-xml-nimas-epub.md), and [16](../lessons/16-choosing-an-import-workflow.md). **Files:** `word-01-well-structured.docx`, `sample.odt`, `markdown-samples.zip` (unzip it first), `sample.tex`, and `sample.epub`. **Job aid:** the Import Log in [Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx).
+**Time:** about 90 minutes. **Needs:** [Lessons 14](../lessons/14-importing-markdown-and-opendocument.md), [15](../lessons/15-importing-latex-xml-nimas-epub.md), and [16](../lessons/16-choosing-an-import-workflow.md). **Files:** `word-01-well-structured.docx`, `sample.odt`, `markdown-samples.zip` (unzip it first), `sample.tex`, and `sample.epub`. **Job aid:** the Import Log in [Job Aids](../reference/job-aids.md).
 
 > [!IMPORTANT]
 > Compare every imported result against the same authoritative source, not just against the other imports. A format that looks cleaner may still have lost a figure, caption, equation, or reading-order relationship.

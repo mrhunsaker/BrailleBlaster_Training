@@ -17,7 +17,7 @@ By the end of this lesson you will be able to:
 - Keep a log of exceptions, so that a decision made once is not made again from scratch.
 
 > [!TIP]
-> **Templates:** the blank **Job Intake Ticket** and **Agency Style Sheet** are in the [Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx), as Aids 10 and 11.
+> **Templates:** the blank **Job Intake Ticket** and **Agency Style Sheet** are in the [Job Aids](../reference/job-aids.md), as Aids 10 and 11.
 
 > [!IMPORTANT]
 > Do not begin production on an ambiguous request by silently choosing defaults. Resolve the intended code, audience, source authority, deliverables, deadlines, and approval path; record unresolved items as questions or assumptions in the intake ticket.

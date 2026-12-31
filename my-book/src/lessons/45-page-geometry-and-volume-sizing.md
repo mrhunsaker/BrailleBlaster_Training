@@ -140,7 +140,7 @@ Place volume breaks at **natural boundaries**, such as the end of a chapter, eve
 2. Set **Settings > Page Properties** and the embosser to the final values.
 3. Transcribe a **five-page sample** and compute the **ratio**.
 4. Run the **estimator** with your agency's sheets per volume and an allowance for front matter.
-5. Compare the estimated **volumes** with the volume plan ([Job Aids (DOCX)](../downloads/reference--job-aids.docx) · [XLSX workbook](../downloads/reference--job-aids.xlsx)).
+5. Compare the estimated **volumes** with the volume plan ([Job Aids](../reference/job-aids.md)).
 6. **Tell the requester** the number of volumes, the time, and any concern, before you start the long work.
 
 ---
