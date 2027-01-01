@@ -82,6 +82,8 @@ A style whose **name** is two odd numbers joined by a hyphen sets the braille ma
 
 You create the style in Word like any other, and name it exactly. This is rarely needed. Use it for something unusual, such as a block with margins no ordinary style gives.
 
+These numbered styles (`1-1`, `1-3`, and so on up to `11-11`) are the one set of style names that import from Word and not from OpenDocument. A `.odt` file is read without style names, so the same style in LibreOffice has no effect. Everything standard imports well from both formats ([Lesson 36](36-libreoffice-openoffice-and-google-docs.md)).
+
 ---
 
 ## Keyboard shortcuts for structure
@@ -198,7 +200,7 @@ Use the three Word files from the [sample files](../samples/index.md).
 
 - **Apply a style. Never fake one.** BrailleBlaster sees styles and not appearance.
 - Heading 1, 2, and 3 to 6 become Centered, Cell 5, and Cell 7 headings. The Word Title style is not a heading.
-- Style names such as `3-1`, `BB Empty Paragraph`, and the List family are recognized. They work in **`.docx` only**.
+- The numbered margin styles (`1-1`, `1-3`, up to `11-11`, such as `3-1`) are recognized from Word files. They do **not** import from ODT. Everything standard, including the List family, imports well from both.
 - A picture alone in its paragraph, and its caption, can be lost. Keep pictures **in line with text**, with alt text.
 - Inspect with the Navigation Pane, the Styles pane, formatting marks, Reveal Formatting, and Check Accessibility.
 

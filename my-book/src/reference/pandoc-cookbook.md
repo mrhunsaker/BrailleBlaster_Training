@@ -13,7 +13,7 @@ You will only need Pandoc yourself when you want a **fallback**: a file BrailleB
 
 BrailleBlaster ships with **its own copy of Pandoc** (version 3.12.1 in the source examined), so you do **not** need to install Pandoc for BrailleBlaster to open `.md`, `.tex`, `.docx`, `.odt`, `.epub`, or `.html` files. The copy on your computer is only for the fallback recipes below, and for previewing.
 
-It calls Pandoc with these readers: `docx+styles+empty_paragraphs` (with two extra Word filters), `markdown`, `latex`, `odt`, `epub`, and `html+empty_paragraphs`. The output is written by BrailleBlaster's own **Lua writer**, `bbx.lua`, which decides what each element becomes. What it does not recognize is dropped. See [Lesson 33](../lessons/33-what-makes-a-good-source.md).
+It calls Pandoc with these readers: `docx+styles+empty_paragraphs` (with two extra Word filters), `markdown`, `latex`, `odt`, `epub`, and `html+empty_paragraphs`. Only the Word reader has the *styles* option, so style **names** reach the script from `.docx` files and not from `.odt` files. In practice that means one thing: BrailleBlaster's **numbered margin styles** (`1-1`, `1-3`, up to `11-11`) import from Word and not from ODT. Everything standard imports well from both. The output is written by BrailleBlaster's own **Lua writer**, `bbx.lua`, which decides what each element becomes. What it does not recognize is dropped. See [Lesson 33](../lessons/33-what-makes-a-good-source.md).
 
 ## When to reach for Pandoc
 

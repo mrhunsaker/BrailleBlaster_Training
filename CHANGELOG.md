@@ -6,6 +6,11 @@ All notable changes to this curriculum are recorded here. The format follows [Ke
 
 ## [Unreleased]
 
+### Corrected (verified against the program source)
+- The Miscellaneous style loadout has no keyboard shortcut, even though the User Guide lists one. The shortcuts page and Lesson 4 now say to choose it from the Styles menu.
+- Unwrap Element no longer exists in the program (the User Guide still describes it). Lesson 4 already says so and teaches the Breadcrumbs replacement.
+- Everything standard imports well from both Word and ODT. The only styles that import from Word and not from ODT are BrailleBlaster's numbered margin styles, `1-1`, `1-3`, up to `11-11`. Lessons 14, 33, 35, 36, 44, and 53, Lab 2, the Pandoc cookbook, and the instructor notes no longer say that ODT loses styles in general. ODT also does not recognize Word page breaks or empty paragraphs, and those lessons say so plainly.
+
 ### Changed (PDF layout)
 - Parts, chapters, and sections show only their titles. The "Part III", "Chapter 5", and "5.1" labels are gone, so a lesson reads "Lesson 5: Applying Heading Levels". The change is `number-sections = false` in `book.toml`.
 - The table of contents lists parts, chapters, and sections (lessons) and no subsections (`toc-depth = 2`).
@@ -32,7 +37,7 @@ All notable changes to this curriculum are recorded here. The format follows [Ke
 - **Contraction Relaxer** moved from a standalone Tools dialog into **Settings > Translation Settings**. Lesson 11, Lab 7, Lessons 1, 17, 28, and 29, Job Aid 5, drills F1 to F4, the decision trees, the error gallery, the glossary, the shortcuts page, and the instructor notes now describe the new path, the uncontracted-standard requirement, the removal of a "Fully Contracted" entry, and that the relax level is a BrailleBlaster setting and is not saved in the document.
 - **Command line.** Lesson 19 no longer shows `brailleblaster export ebraille`. The launcher is `brailleblaster-cli`, and the guide lists only `brf` and `pef`, so the eBraille command is marked unverified.
 - **BBZ is the default save format** and up to 10 documents can be open (Lesson 1, Lesson 49, glossary). The checker no longer bans that claim and now flags the old BBX-default and old-launcher wording.
-- ASCII Math spacing note in Lesson 8, and `Ctrl+Shift+0`, `F3`/`Shift+F3`, and `F6`/`Shift+F6` on the shortcuts page.
+- ASCII Math spacing note in Lesson 8, and `F3`/`Shift+F3` and `F6`/`Shift+F6` on the shortcuts page.
 
 ### Changed
 - **Repository reorganized.** The duplicate root-level `src/`, `theme/`, `scripts/`, `book.toml`, `SUMMARY.md`, `custom.css`, `catpuccin-latte.css`, and `BrailleBlaster_Training.pdf` were removed; `my-book/` is the single mdBook project.

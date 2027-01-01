@@ -186,7 +186,7 @@ The full 64-cell table is in [Lesson 41](41-text-encoding-and-braille-characters
 | Formatting marks | `Ctrl+F10` | not available |
 | Bullets / numbers | `Shift+F12` / `F12` | `Ctrl+Shift+8` / `Ctrl+Shift+7` |
 
-**Save as `.docx`** to keep margin style names, empty paragraphs, and page breaks.
+**Save as `.docx`** to keep the numbered margin styles (`1-1` to `11-11`), empty paragraphs, and page breaks. Everything standard imports well from `.odt` too, but ODT does not recognize empty paragraphs or page breaks.
 
 ### Card 9: XML and XPath ([Lessons 37](37-reading-xml.md) and [38](38-dtbook-nimas-and-mathml.md))
 

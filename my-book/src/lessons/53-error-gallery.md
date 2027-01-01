@@ -50,7 +50,7 @@ These lose or alter content **silently**. The Braille View looks fine.
 | A6 | A **struck-out word** is not struck out | Strikethrough is dropped, and the text stays | Mark it another way, with a **note** | [34](34-markdown-syntax-guide.md) |
 | A7 | `H~2~O` appears as the **literal** `H_2O` | Subscript and superscript become literal characters outside math | Use a **math expression** | [34](34-markdown-syntax-guide.md) |
 | A8 | A **sentence is broken** around a code word | Inline code becomes its own displayed block | Remove the code style, or fix after import | [34](34-markdown-syntax-guide.md) |
-| A9 | A **style named `3-1` has no effect** | `.odt` files are read without style names. Only `.docx` carries them | Save as **`.docx`** | [36](36-libreoffice-openoffice-and-google-docs.md) |
+| A9 | A **numbered margin style such as `3-1` has no effect** | The numbered styles (`1-1` to `11-11`) import from Word and not from ODT, because `.odt` files are read without style names | Save as **`.docx`** | [36](36-libreoffice-openoffice-and-google-docs.md) |
 | A10 | **Four levels of headings** all look the same below level two | Levels 3 to 6 all become **Cell 7 Headings** | Decide the mapping, then apply it ([Lesson 5](05-heading-levels.md)) | [33](33-what-makes-a-good-source.md) |
 | A11 | A **TikZ drawing has vanished** | TikZ pictures are silently dropped | Ask for a **description**, and write a note | [40](40-latex-for-transcribers.md) |
 | A12 | A **book's chapters come in the wrong order** (EPUB) | The reading order is the package file's **spine** | Read the spine, and fix the source | [39](39-inside-the-packages.md) |
@@ -207,7 +207,7 @@ Name the case (for example, A1) and the fix for each.
 6. **A3.** The title block does not import. Build the title page yourself.
 7. **B5.** Use Listed, Stairstep, or Linear, with a Transcriber's Note.
 8. **F1.** Edits made outside the generator are lost. Make them inside it.
-9. **A9.** `.odt` is read without style names. Save as `.docx`.
+9. **A9.** The numbered margin styles (`1-1` to `11-11`) import from Word and not from ODT. Save as `.docx`. Everything standard imports well from either.
 10. **E4.** Delete the entry in **View Corrections**, and save such corrections locally.
 
 ---

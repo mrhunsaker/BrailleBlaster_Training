@@ -12,7 +12,7 @@
 By the end of this lesson you will be able to:
 
 - Apply real styles in LibreOffice Writer, Apache OpenOffice Writer, and Google Docs using the keyboard.
-- Explain which BrailleBlaster features work for `.odt` files and which need `.docx`.
+- Explain what an `.odt` file imports as well as a `.docx` does, and which BrailleBlaster style names need `.docx`.
 - Inspect a file from any of these programs for fake structure.
 - Export each program's file in the form BrailleBlaster reads best.
 
@@ -26,7 +26,7 @@ By the end of this lesson you will be able to:
 
 Many schools and agencies use free office software, and many teachers write in Google Docs. All of these can produce well-structured files, and all of them can produce flat ones. The commands differ from Word, but the principle from [Lesson 35](35-word-structure-with-styles.md) is the same: **apply a style, and never fake one**.
 
-They also differ in one way that matters for braille: the OpenDocument format (`.odt`) that LibreOffice and OpenOffice save loses some of what a `.docx` can carry into BrailleBlaster.
+They also differ in one way that matters for braille. Everything standard imports well from the OpenDocument format (`.odt`) that LibreOffice and OpenOffice save: headings, lists, emphasis, tables, and the ordinary styles. The exception is BrailleBlaster's **numbered margin styles**, named `1-1`, `1-3`, and so on up to `11-11`. A `.docx` file carries those style names into BrailleBlaster, and an `.odt` file does not.
 
 {HB}
 
@@ -42,19 +42,18 @@ Read the section for the program you use, and the section on **ODT versus DOCX**
 
 ### ODT versus DOCX in BrailleBlaster
 
-BrailleBlaster reads the two formats differently. It reads `.docx` with Pandoc's *styles* option, so style **names** reach its script. It reads `.odt` **without** it, and Pandoc does not support that option for ODT at all. Tested results:
+BrailleBlaster reads the two formats almost identically. **Everything standard imports well from both**: headings, lists, emphasis, tables, and the ordinary paragraph styles. The one difference in styles is how BrailleBlaster sees style **names**. It reads `.docx` with Pandoc's *styles* option, so style names reach its script. It reads `.odt` without that option, and Pandoc does not offer the option for ODT at all. The style names that matter to BrailleBlaster are its **numbered margin styles**, `1-1`, `1-3`, up to `11-11`. Those import from Word and not from ODT.
 
 | Feature | `.docx` | `.odt` |
 | ------- | ------- | ------ |
 | Heading 1, 2, 3 | Centered, Cell 5, Cell 7 | The same |
-| Lists | Kept | Kept |
+| Lists, including the Word list styles | Kept | Kept |
 | Bold, italic, underline | Kept | Kept |
-| Margin styles named `3-1`, `1-3`, and so on | **Recognized** | **Ignored** |
-| `BB Empty Paragraph`, the List style family | **Recognized** | **Ignored** |
-| Word page breaks (`Ctrl+Enter`) | **Kept**, by a dedicated filter | Not handled by that filter |
-| Empty paragraphs | Kept | Not kept by that filter |
+| Numbered margin styles `1-1`, `1-3`, up to `11-11` (for example `3-1`) | **Recognized** | **Not recognized** |
+| Word page breaks (`Ctrl+Enter`) | **Kept**, by a dedicated filter | **Not recognized** |
+| Empty paragraphs | **Kept** | **Not recognized** |
 
-So: **if you only need headings, lists, and emphasis, ODT is fine. If you need margin styles, empty paragraphs, or page breaks, save as DOCX.** Every program in this lesson can.
+So: **ODT is fine for almost everything. If you use the numbered margin styles (`1-1` to `11-11`), or you need empty paragraphs or page breaks, save as DOCX, because ODT does not recognize them.** Every program in this lesson can.
 
 ### Three programs, one idea
 
@@ -100,7 +99,7 @@ So: **if you only need headings, lists, and emphasis, ODT is fine. If you need m
 ### Saving
 
 - **File > Save As**, and choose **Word 2007-365 (.docx)** for the most features in BrailleBlaster.
-- Choose **ODF Text Document (.odt)** only if headings, lists, and emphasis are all you need.
+- Choose **ODF Text Document (.odt)** if you do not use the numbered margin styles (`1-1` to `11-11`) and do not need empty paragraphs or page breaks, which ODT does not recognize.
 - **File > Export As > Export directly as EPUB** makes an EPUB.
 
 ### Math
@@ -169,7 +168,7 @@ Mac users replace `Ctrl` with `Cmd` and `Alt` with `Option`.
 
 1. Apply real heading and list styles, and remove typed bullets and layout spaces.
 2. Put pictures in line with text, and add alt text.
-3. Save as `.docx` (or `.odt` if you need only the basics).
+3. Save as `.docx` (or `.odt` if you do not use the numbered margin styles).
 4. Open the result in BrailleBlaster and compare the heading structure with the original outline.
 
 ---
@@ -187,7 +186,7 @@ Mac users replace `Ctrl` with `Cmd` and `Alt` with `Option`.
 ### Answer Key
 
 1. The Navigator should list *Chapter 1* and *Section 1.1*. The list items use a list paragraph style.
-2. From the test: **it does not apply**. BrailleBlaster reads `.odt` without style names, so the paragraph arrives as ordinary body text.
+2. From the test: **it does not apply**. `3-1` is one of the numbered margin styles (`1-1` to `11-11`), and BrailleBlaster reads `.odt` without style names, so the paragraph arrives as ordinary body text. The same style in a `.docx` file works.
 3. From the test: it **should apply**, because `.docx` is read with style names. Confirm in your copy, and report a difference.
 4. The keys are `Ctrl+Alt+1`, `Ctrl+Shift+8`, and `Ctrl+Shift+7`. Check the outline, then download from **File > Download**.
 5. Empty paragraphs are not kept by the filter that handles them for `.docx`, and that filter does not run for `.odt`. Ask her to save as `.docx`, or to mark the stanza breaks another way.
@@ -197,7 +196,7 @@ Mac users replace `Ctrl` with `Cmd` and `Alt` with `Option`.
 ## Key takeaways
 
 - The principle is the same in every program: **apply a style, never fake one**.
-- **`.docx` carries more into BrailleBlaster than `.odt`**: margin styles, empty paragraphs, the List family, and page breaks. Save as DOCX when you need them.
+- **Everything standard imports well from `.odt`.** The numbered margin styles (`1-1`, `1-3`, up to `11-11`) import from Word and not from ODT. A `.docx` file also keeps empty paragraphs and page breaks that the `.odt` route does not. Save as DOCX when you need them.
 - LibreOffice: `Ctrl+1/2/3`, `F11`, `F5`, `Ctrl+F10`. Google Docs: `Ctrl+Alt+1` to `6`, the document outline.
 - Inspect with the outline view and the style box, not by eye.
 

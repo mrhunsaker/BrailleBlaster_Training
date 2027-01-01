@@ -90,7 +90,7 @@ These notes support Lessons 33 to 54. The Handbook is **supplemental and indepen
 
 **Common pitfalls and fixes**
 
-- Saving as ODT and expecting margin styles to work.
+- Saving as ODT and expecting the numbered margin styles (`1-1` to `11-11`) to work. They import from Word and not from ODT. Standard styles import well from both.
 - Sending a PDF from Google Docs when the original exists.
 
 ### Check for understanding

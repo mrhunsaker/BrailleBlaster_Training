@@ -95,8 +95,10 @@ A **loadout** (see [Lesson 4](../lessons/04-layout-styles.md)) is a set of style
 | `Ctrl+Shift+C` | Caption |
 | `Ctrl+Shift+N` | Notes |
 | `Ctrl+Shift+U` | Numeric |
-| `Ctrl+Shift+0` | Miscellaneous (the 3.3 User Guide lists `0`. Earlier editions of this page listed `M`, so verify on your build) |
 | `Alt+1` to `Alt+8` | Apply the style level for the current loadout |
+
+> [!NOTE]
+> The **Miscellaneous** loadout has **no keyboard shortcut**. The User Guide lists one, but the program's code does not define it. Choose those styles from the **Styles** menu or the Styles toolbar (for example **Styles > Miscellaneous > Page**, used in [Lesson 21](../lessons/21-running-heads-and-page-numbers.md)).
 
 ## Where tools live
 

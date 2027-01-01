@@ -60,7 +60,7 @@ The **File > Open** dialog recognizes these types. Most are read by the bundled 
 | Extension | How it is read |
 | --------- | -------------- |
 | `.docx` | Pandoc, as `docx` with the *styles* and *empty paragraphs* options, plus two extra filters that keep Word page breaks and empty paragraphs |
-| `.odt` | Pandoc, as `odt` (no style names, no page breaks) |
+| `.odt` | Pandoc, as `odt` (no style names, so the numbered margin styles `1-1` to `11-11` do not carry; page breaks and empty paragraphs are not recognized) |
 | `.md` | Pandoc, as `markdown` (Pandoc's own flavor, with its default extensions) |
 | `.tex` | Pandoc, as `latex` |
 | `.epub` | Pandoc, as `epub` |

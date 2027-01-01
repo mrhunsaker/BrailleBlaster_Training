@@ -38,7 +38,7 @@ For each file:
 ### Format-specific checks
 
 - **Word:** compare with Lab 1. This file has real styles, so most of the structure should arrive.
-- **ODT:** check the same things as Word, and note whether the style names differ.
+- **ODT:** check the same things as Word. Standard structure should import just as well. The difference to look for is BrailleBlaster's numbered margin styles (`1-1`, `1-3`, up to `11-11`), which import from Word but not from ODT. If the sample has none, note that you could not test them.
 - **Markdown:** look closely at the **nested list**. List handling is the most common Markdown surprise, and the markup around the list is easy to misread. Check the inline math (`$E = mc^2$`) and the displayed fraction, and note what happened to the **code block**.
 - **LaTeX:** the official documentation says LaTeX mathematics is converted to **ASCII Math** when the file opens. Check each equation in the Braille View. Do not assume that LaTeX commands you saw in the source remain visible after import.
 - **EPUB:** note how the two chapters arrive, and whether you can navigate between them.

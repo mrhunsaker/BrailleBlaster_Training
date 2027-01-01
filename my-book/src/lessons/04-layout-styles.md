@@ -90,7 +90,7 @@ Converting the selected container to Body Text removes the List, Poetic Stanza, 
 
 **Change how many style levels you see.** Some styles, such as headings and lists, have numbered levels. BrailleBlaster shows five by default but supports up to eight. Go to **Styles > Configure > Style Levels** and choose the number that fits the document. A heavily nested textbook chapter may need more than the default five.
 
-**Use a loadout for speed.** There are not enough shortcut keys for every style, so BrailleBlaster groups styles into **loadouts**. Press `Ctrl+Shift` plus a letter to choose a loadout (for example `Ctrl+Shift+H` for headings, `Ctrl+Shift+L` for lists, or `Ctrl+Shift+B` for basic styles). Then press `Alt+1` to `Alt+8` to apply the style level in that loadout. The full list is on the [Shortcuts page](../reference/shortcuts.md#style-loadouts).
+**Use a loadout for speed.** There are not enough shortcut keys for every style, so BrailleBlaster groups styles into **loadouts**. Press `Ctrl+Shift` plus a letter to choose a loadout (for example `Ctrl+Shift+H` for headings, `Ctrl+Shift+L` for lists, or `Ctrl+Shift+B` for basic styles). Then press `Alt+1` to `Alt+8` to apply the style level in that loadout. The full list is on the [Shortcuts page](../reference/shortcuts.md#style-loadouts). The Miscellaneous loadout has no shortcut, so choose it from the **Styles** menu.
 
 > [!NOTE]
 > If a style does not seem to give the margins you expect, do not fix it by typing spaces or numbers. Look it up in the style specification tables in Appendix A of the User Guide, which gives the margins and spacing for each style, and check Breadcrumbs to confirm which style is really applied.
