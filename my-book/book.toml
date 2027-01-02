@@ -12,9 +12,11 @@ create-missing = false
 use-default-preprocessors = true
 
 [output.html]
-additional-css = ["custom.css"]
-default-theme = "Rust"
-preferred-dark-theme = "Navy"
+# Catppuccin flavors (https://github.com/catppuccin/mdBook): Latte is light; Frappé,
+# Macchiato, and Mocha are dark. theme/index.hbs lists them in the theme menu.
+additional-css = ["theme/catppuccin.css", "custom.css"]
+default-theme = "latte"
+preferred-dark-theme = "mocha"
 site-url = "/BrailleBlaster_Training/"
 git-repository-url = "https://github.com/mrhunsaker/BrailleBlaster_Training"
 no-section-label = false
@@ -43,6 +45,11 @@ level = 1
 [preprocessor.admonitions]
 command = "python3 scripts/admonitions_pre.py"
 renderers = ["pandoc"]
+
+# Adds the lesson work submission form to pages with drills or exercises (see the
+# page rules in scripts/work_submission_pre.py).
+[preprocessor.work-submission]
+command = "python3 scripts/work_submission_pre.py"
 
 [output.pandoc]
 path = "scripts/pandoc-admonitions.sh"
@@ -85,8 +92,9 @@ toc-depth = 2
 list-tables = true
 include-in-header = ["src/pdf-style.tex"]
 # pdf-tables.lua sizes table columns from their content. pdf-sections.lua
-# starts each section on a new page.
-filters = ["src/pdf-tables.lua", "src/pdf-sections.lua"]
+# starts each section on a new page. pdf-links.lua turns links to downloadable
+# files into addresses on the published site.
+filters = ["src/pdf-tables.lua", "src/pdf-sections.lua", "src/pdf-links.lua"]
 
 [output.pandoc.profile.tex.variables]
 mainfont = "DejaVu Sans"

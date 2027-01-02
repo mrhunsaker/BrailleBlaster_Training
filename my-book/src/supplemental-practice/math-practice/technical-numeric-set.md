@@ -1,5 +1,8 @@
 # UEB Technical and Numeric Practice Set
 
+> [!IMPORTANT]
+> **Download the practice file:** [technical-numeric-set.docx](technical-numeric-set.docx) (Microsoft Word document). It contains the ten practice items only. The instructions stay on this page. Save it to your computer and open it in BrailleBlaster with **File > Open**, as described in [Lesson 2](../../lessons/02-opening-word-documents.md).
+
 For each item, identify context, consult applicable current code guidance, produce the translation, and document verification. This is a practice list, not a transcription key.
 
 1. Measurement: 0.075 millimeters.

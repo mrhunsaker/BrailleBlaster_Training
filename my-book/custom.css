@@ -61,20 +61,12 @@ main h3::before {
     padding: 0.5rem 0.75rem;
 }
 
-/* Light themes (including Rust) */
+/* Striping follows the active Catppuccin flavor (Latte, Frappé, Macchiato,
+   or Mocha) through the theme's own --table-alternate-bg color. */
 .content table tbody tr:nth-child(odd) {
-    background-color: #ffffff;
-}
-
-.content table tbody tr:nth-child(even) {
-    background-color: #eaf3fb;
-}
-
-/* Dark themes (such as Navy, Coal, Ayu) */
-:is(.navy, .coal, .ayu) .content table tbody tr:nth-child(odd) {
     background-color: transparent;
 }
 
-:is(.navy, .coal, .ayu) .content table tbody tr:nth-child(even) {
-    background-color: rgba(120, 175, 225, 0.14);
+.content table tbody tr:nth-child(even) {
+    background-color: var(--table-alternate-bg);
 }

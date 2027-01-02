@@ -1,4 +1,11 @@
-# Translation-Edit Decision Cases
+# Translation Edit Cases
+
+> [!IMPORTANT]
+> **Download the practice file:** [translation-edit-cases.docx](translation-edit-cases.docx) (Microsoft Word document). It also has a blank table where you can record each decision. Save it to your computer and open it in BrailleBlaster with **File > Open**, as described in [Lesson 2](../../lessons/02-opening-word-documents.md). Work from the file. The text below is only a preview of what the file contains.
+
+**Preview of the file.** The file contains the following.
+
+## Translation-Edit Decision Cases
 
 For each case, identify context, applicable guidance, least-invasive corrective action, and verification step. Do not apply a global change to solve a local problem without evidence.
 

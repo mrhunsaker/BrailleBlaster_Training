@@ -34,3 +34,6 @@ jobs:
         run: |
           pip install python-docx pypandoc_binary
           python3 scripts/build_samples.py
+
+      - name: Check the Word source specimens match their pages
+        run: python3 scripts/build_source_specimens.py --check

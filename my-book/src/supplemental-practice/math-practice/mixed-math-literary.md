@@ -1,5 +1,8 @@
 # Mixed Literary and Mathematical Passage
 
+> [!IMPORTANT]
+> **Download the practice file:** [mixed-math-literary.docx](mixed-math-literary.docx) (Microsoft Word document). It contains the passage only. The tasks and analysis questions stay on this page. Save it to your computer and open it in BrailleBlaster with **File > Open**, as described in [Lesson 2](../../lessons/02-opening-word-documents.md).
+
 ## Student task
 Mark each mathematical expression and identify where mathematical context starts and ends. Translate or recreate the passage using the lesson workflow. Compare output with source character by character.
 

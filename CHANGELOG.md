@@ -6,6 +6,15 @@ All notable changes to this curriculum are recorded here. The format follows [Ke
 
 ## [Unreleased]
 
+### Added (site)
+- **Catppuccin color themes.** The theme menu now offers Latte (light), Frappé, Macchiato, and Mocha, in place of the built-in Light, Rust, Coal, Navy, and Ayu. Latte is the default, and a dark operating-system setting starts on Mocha. The stylesheet is `my-book/theme/catppuccin.css` (MIT License, kept with `CATPPUCCIN-LICENSE`). `theme/index.hbs`, `book.toml`, and `custom.css` were updated to match, and table striping now follows the active flavor.
+- **Real Word files for the source specimens.** The Word source sample, structured content, emphasis audit, special structures, table examples, glossary and index sample, and translation-edit cases pages, and the two math practice passages, each now have a clearly labelled **Download the practice file** box linking a real `.docx`. The page text stays as a preview. The files use genuine Word styles (Heading 1 to 3, list numbering that restarts and nests, Strong and Emphasis, real tables with header rows). They are produced by `scripts/build_source_specimens.py`, and `--check` (run in the quality workflow) confirms each file still matches its page.
+- **Lesson work submission form.** Pages with drills or exercises (53 lessons, the 32 extra-drill pages, the labs, the assignments, and the practice pages) end with a "Submit your work" section that embeds the OpnForm form in an iframe with a title, a heading, and a plain link. The PDF prints the form's address instead. The page rules are in `my-book/scripts/work_submission_pre.py`. The floating popup widget was not used because its button cannot be reached by keyboard or named by a screen reader.
+
+### Fixed (PDF)
+- Links to downloadable files (`.docx`, `.zip`, and so on) now point to the published site instead of a path inside the build folder (`src/pdf-links.lua`).
+- The two deepest heading levels are now ordinary display headings instead of run-in headings, which matters for practice pages nested under a lesson.
+
 ### Corrected (verified against the program source)
 - The Miscellaneous style loadout has no keyboard shortcut, even though the User Guide lists one. The shortcuts page and Lesson 4 now say to choose it from the Styles menu.
 - Unwrap Element no longer exists in the program (the User Guide still describes it). Lesson 4 already says so and teaches the Breadcrumbs replacement.

@@ -167,6 +167,18 @@
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
+% Deep headings
+% LaTeX's \paragraph and \subparagraph are "run-in": the heading sits in the first line of the
+% text that follows it. Practice pages that are nested under a lesson (drills, labs,
+% assignments) reach those levels, and a run-in heading there looks like a bold first word.
+% A positive after-skip turns them into ordinary display headings on their own line.
+\makeatletter
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}%
+  {1.75ex \@plus 1ex \@minus .2ex}{0.5ex \@plus .2ex}{\normalfont\normalsize\bfseries}}
+\renewcommand\subparagraph{\@startsection{subparagraph}{5}{\z@}%
+  {1.5ex \@plus 1ex \@minus .2ex}{0.5ex \@plus .2ex}{\normalfont\normalsize\itshape\bfseries}}
+\makeatother
+
 % ------------------------------------------------------------
 % End custom styling
 % ------------------------------------------------------------
